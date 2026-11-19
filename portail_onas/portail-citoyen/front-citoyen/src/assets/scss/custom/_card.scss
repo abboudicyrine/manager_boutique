@@ -1,0 +1,19 @@
+//
+// Cards
+//
+
+@import "../core/cards/card";
+@import "../core/cards/card-profile";
+@import "../core/cards/card-blockquote";
+@import "../core/cards/card-animations";
+@import "../core/cards/card-stats";
+
+.hover-card {
+    cursor: pointer !important;
+ 
+    transition: transform 250ms;
+
+    &:hover {
+       transform: translateY( -5px );
+    }
+}

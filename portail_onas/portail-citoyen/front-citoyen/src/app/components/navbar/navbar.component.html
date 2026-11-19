@@ -1,0 +1,67 @@
+<!-- Header section -->
+<nav class="navbar navbar-top navbar-expand-md navbar-dark" id="navbar-main">
+  <div class="container-fluid">
+    <!-- LOGO ONAS -->
+    <a class="h4 mb-0 text-white text-uppercase d-none d-lg-inline-block" routerLinkActive="active"
+      [routerLink]="['/dashboard']">
+      <img id="brand-img" src="./assets/img/brand/logo_onas_white.png" class="navbar-brand-img" style="width: 200px;"
+        alt="...">
+    </a>
+
+    <!-- Login  -->
+    <ul class="navbar-nav align-items-center d-none d-md-flex">
+      <!--Lang dropdown-->
+      <li id="lang-nav" class="nav-item" ngbDropdown placement="bottom-right">
+        <a class="nav-link pr-0" role="button" ngbDropdownToggle>
+          <div class="media align-items-center">
+            <i class="ni ni-world-2" style="font-size: small;"></i>
+            <div class="media-body ml-2 d-none d-lg-block">
+              <span class="mb-0 text-sm  font-weight-bold">{{currentlang}}</span>
+            </div>
+          </div>
+        </a>
+        <div id="langDropdown" class="dropdown-menu-arrow dropdown-menu-right" ngbDropdownMenu>
+          <a (click)="onChangeLang('fr')" class="dropdown-item">
+            <span style="margin-right: 5px;">FRANÇAIS</span>
+            <img src="./assets/img/icons/france.png" alt="Flag Icon TN" class="flag-icon">
+          </a>
+          <div class="dropdown-divider"></div>
+          <a (click)="onChangeLang('ar')" class="dropdown-item">
+            <span style="margin-right: 5px;">العربية</span>
+            <img src="./assets/img/icons/tunisia.png" alt="Flag Icon TN" class="flag-icon">
+          </a>
+        </div>
+      </li>
+      <!--profile dropdown-->
+      <li id="avatardrop" class="nav-item" ngbDropdown placement="bottom-right" *ngIf="logged$|async">
+        <a class="nav-link pr-0" role="button" ngbDropdownToggle>
+          <div id="avatar-nav" class="media align-items-center">
+            <span class="avatar avatar-sm rounded-circle">
+              <img ngxGravatar [email]="currentUser ? currentUser.login : 'example@gmail.com'" src="" />
+            </span>
+            <div class="media-body ml-2 d-none d-lg-block">
+              <span class="mb-0 text-sm  font-weight-bold">{{currentUser.name}}</span>
+            </div>
+          </div>
+        </a>
+        <div id="avatDropdown" class="dropdown-menu-arrow dropdown-menu-right" ngbDropdownMenu>
+          <div class=" dropdown-header noti-title">
+            <h6 class="text-overflow m-0"></h6>
+          </div>
+          <div class="dropdown-divider"></div>
+          <h6 style="text-align: center;">{{currentUser.login}}</h6>
+          <div class="dropdown-divider"></div>
+          <a (click)="null" class="dropdown-item">
+            <i class="fa fa-cog"></i>
+            <span>{{'btn_param_profile'|translate}}</span>
+          </a>
+          <a (click)="logout()" class="dropdown-item">
+            <i class="fas fa-sign-out-alt"></i>
+            <span>{{'btn_deconecter'|translate}}</span>
+          </a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</nav>
+<!-- End Header section -->

@@ -1,0 +1,152 @@
+<!-- Section of contact  -->
+<section id="contacts-wrap" class="contact-form-wrap p-t-b-120">
+  <div class="container">
+    <div class="row">
+      <!-- Form of search by Direction -->
+      <div class="form-wrap col-md-12 mb-4">
+        <div class="section-header">
+          <h1 class="font-weight-bold title">
+            <i class="bi bi-chat-square-text mr-3 ml-3"></i
+            >{{ "contacter_trt_nous_contact" | translate }}
+          </h1>
+          <h2 class="font-weight-bold numvert">
+            <i class="bi bi-telephone-inbound mr-3 ml-3"></i
+            >{{ "contacter_trt_nvert" | translate }}
+          </h2>
+        </div>
+        <h4 class="font-weight-bold">
+          {{ "contacter_lbl_direction" | translate }}
+        </h4>
+        <form class="row form">
+          <div class="form-group mb-4 col-md-12">
+            <label for="dg">
+              <i class="eva eva-pin-outline"></i>
+            </label>
+            <ng-select
+              class="custom"
+              placeholder="{{ 'contacter_col_direction' | translate }}"
+              name="dg"
+              id="dg"
+              [items]="removeDuplicatesArrayByDirection"
+              bindLabel="Direction"
+              bindValue="Direction"
+              [(ngModel)]="selectedDirectionGenerale"
+              (change)="searchByDirection($event)"
+            >
+            </ng-select>
+          </div>
+          <div class="form-group mb-4 col-md-12">
+            <label for="Name">
+              <i class="eva eva-home-outline"></i>
+            </label>
+            <input
+              type="text"
+              required
+              name="rue"
+              id="rue"
+              [(ngModel)]="
+                currentLanguage === 'fr'
+                  ? selectedDirectionObjet.Adresse
+                  : selectedDirectionObjet.AdresseAr
+              "
+              class="form-control"
+              placeholder="{{ 'contacter_col_adresse' | translate }}"
+              aria-describedby="helpId"
+              disabled="true"
+            />
+          </div>
+          <div class="form-group mb-4 col-md-6">
+            <label for="">
+              <i class="eva eva-phone-outline"></i>
+            </label>
+            <input
+              type="text"
+              required
+              name="telephone"
+              id="telephone"
+              [dir]="getDirAttribute()"
+              [(ngModel)]="selectedDirectionObjet.telephone"
+              class="form-control"
+              placeholder="{{ 'contacter_col_tel' | translate }}"
+              aria-describedby="helpId"
+              disabled="true"
+            />
+          </div>
+          <div class="form-group mb-4 col-md-6">
+            <label for="">
+              <i class="eva eva-printer-outline"></i>
+            </label>
+            <input
+              type="text"
+              required
+              name="fax"
+              id="fax"
+              [dir]="getDirAttribute()"
+              [(ngModel)]="selectedDirectionObjet.fax"
+              class="form-control"
+              [placeholder]="'contacter_col_fax' | translate"
+              aria-describedby="helpId"
+              disabled="true"
+            />
+          </div>
+
+          <div class="form-group mb-4 col-md-12">
+            <label for="">
+              <i class="eva eva-at-outline"></i>
+            </label>
+            <input
+              type="email"
+              required
+              name="mail"
+              id="mail"
+              [(ngModel)]="selectedDirectionObjet.mail"
+              class="form-control"
+              placeholder="{{ 'contacter_col_mail' | translate }}"
+              aria-describedby="helpId"
+              disabled="true"
+            />
+          </div>
+        </form>
+      </div>
+      <!-- End Form of search by Direction -->
+      <!-- Table  Arrondissement -->
+      <div class="form-group mb-1 col-md-12">
+        <ng-container *ngIf="filtredDG && filtredDG.length > 0">
+          <h4 class="font-weight-bold">
+            {{ "contacter_lbl_arrondissement" | translate }}
+          </h4>
+          <table class="table arrondissement">
+            <thead class="thead-dark">
+              <tr>
+                <th scope="col">
+                  {{ "contacter_col_arrondissement" | translate }}
+                </th>
+                <th scope="col">{{ "contacter_col_adresse" | translate }}</th>
+                <th scope="col">{{ "contacter_col_tel" | translate }}</th>
+                <th scope="col">{{ "contacter_col_fax" | translate }}</th>
+              </tr>
+            </thead>
+            <tbody >
+              <tr *ngFor="let dg of filtredDG">
+                <td>
+                  {{
+                    currentLanguage === "fr"
+                      ? dg.Arrondissement
+                      : dg.ArrondissementAr
+                  }}
+                </td>
+                <td>
+                  {{ currentLanguage === "fr" ? dg.Adresse : dg.AdresseAr }}
+                </td>
+                <td dir="ltr">{{ dg.telephone }}</td>
+                <td dir="ltr">{{ dg.fax }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </ng-container>
+      </div>
+      <!-- End Table  Arrondissement -->
+    </div>
+  </div>
+</section>
+<!-- End Section of contact  -->

@@ -1,0 +1,59 @@
+<section id="hero" class="relative min-h-[500px] md:min-h-screen py-16 md:py-0 flex items-center overflow-hidden">
+    <!-- Background Image with Professional Overlay -->
+    <div class="absolute inset-0 z-0">
+        <img src="assets/images/background_onas_blue_green_dashbored.png" alt="Hero Background" class="w-full h-full object-cover scale-105 animate-subtle-zoom opacity-75" />
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-900/40 via-onas-primary/20 to-onas-accent/10 rtl:bg-gradient-to-bl"></div>
+        <div class="absolute inset-0 backdrop-blur-[0.5px]"></div>
+    </div>
+
+    <!-- Content Container -->
+    <div class="section-container relative z-10 w-full pt-10 md:pt-16 xl:pt-20">
+        <div class="max-w-4xl mx-auto text-center" [@fadeInUp]>
+            <div class="section-header-badge !mb-6">
+                {{ 'header_menu_accueil' | translate }}
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl 2xl:text-8xl font-black text-white mb-6 md:mb-8 xl:mb-10 leading-[1.1] tracking-tight drop-shadow-2xl">
+                {{ 'intro_crm_onas' | translate }}
+            </h1>
+
+            <p class="text-base sm:text-lg md:text-xl 2xl:text-2xl text-white/90 mb-10 md:mb-12 xl:mb-14 leading-relaxed font-medium max-w-2xl mx-auto drop-shadow-md opacity-90">
+                {{ 'intro_crm_onas_off_nat_ass' | translate }}
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-5 md:gap-8 justify-center px-6 sm:px-0">
+                <p-button
+                    [label]="'intro_btn_authentifier' | translate"
+                    icon="pi pi-sign-in"
+                    severity="primary"
+                    styleClass="!rounded-full !px-10 md:!px-12 !py-5 md:!py-6 !text-lg md:!text-xl !font-black !shadow-[0_20px_50px_rgba(0,74,153,0.3)] !transition-all !duration-500 hover:!scale-105 active:!scale-95 focus:!ring-4 focus:!ring-white/20"
+                    (onClick)="redirectService.redirectToPortal('login')"
+                >
+                </p-button>
+
+                <p-button
+                    [label]="'intro_btn_enregistrer' | translate"
+                    icon="pi pi-user-plus"
+                    [text]="true"
+                    styleClass="!rounded-full !px-10 md:!px-12 !py-5 md:!py-6 !text-lg md:!text-xl !font-black !text-white !bg-white/10 !backdrop-blur-xl !border-2 !border-white/30 !shadow-2xl !transition-all !duration-500 hover:!bg-white/20 hover:!scale-105 active:!scale-95 focus:!ring-4 focus:!ring-white/20"
+                    (onClick)="redirectService.redirectToPortal('register')"
+                >
+                </p-button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <button
+        class="absolute bottom-12 left-1/2 -translate-x-1/2 cursor-pointer flex flex-col items-center gap-3 group transition-all duration-500 hover:bottom-14 focus:outline-none focus-visible:ring-4 focus-visible:ring-onas-accent/30 rounded-full p-2"
+        scrollTo="about-wrap"
+        [aria-label]="'global_scroll_down' | translate"
+        [pTooltip]="'global_exploration' | translate"
+        tooltipPosition="top"
+    >
+        <span class="text-[9px] text-white/40 uppercase tracking-[0.4em] font-black group-hover:text-onas-accent transition-colors duration-300">{{ 'global_exploration' | translate }}</span>
+        <div class="w-6 h-10 rounded-full border-2 border-white/10 flex items-start justify-center p-1.5 group-hover:border-onas-accent/30 transition-colors duration-300 bg-black/5 backdrop-blur-sm">
+            <div class="w-1 h-2 bg-onas-accent rounded-full animate-mouse-wheel shadow-[0_0_10px_rgba(0,166,81,0.5)]"></div>
+        </div>
+    </button>
+</section>

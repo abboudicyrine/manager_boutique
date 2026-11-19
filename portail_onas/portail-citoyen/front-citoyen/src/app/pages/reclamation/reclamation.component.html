@@ -1,0 +1,187 @@
+<!-- Form reclamation -->
+<div class="card bg-secondary shadow" style="margin-bottom: 10px">
+  <div class="card-header bg-white border-0">
+    <div class="row align-items-center">
+      <div class="col-8">
+        <a target="_blank" href="https://portail.sonede.com.tn">
+          <h1 class="mb-0" style="display: flex; color: #0071ce; text-decoration: underline;">
+            {{ "reclamation.trt-portail-sonede" | translate }}
+          </h1>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card bg-secondary shadow">
+  <div class="card-header bg-white border-0">
+    <div class="row align-items-center">
+      <div class="col-8">
+        <h1 class="mb-0" style="display: flex">
+          {{ "reclamation.crd-tlt-rec" | translate }}
+        </h1>
+      </div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="pl-lg-4">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="form-group">
+            <label class="form-control-label" for="input-username">
+              {{ "reclamation.lbl-input-name" | translate }}
+            </label>
+            <input
+              type="text"
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.nomPrenom"
+            />
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <!--    <div class="form-group">
+            <label class="form-control-label" for="input-email">
+              {{ 'reclamation.lbl-input-ville' | translate }}
+            </label>
+            <input type="text" class="form-control form-control-alternative" [(ngModel)]="reclamation.ville" />
+          </div> -->
+          <div class="form-group">
+            <label class="form-control-label" for="input-ville">
+              {{ "reclamation.lbl-input-ville" | translate }}
+            </label>
+            <ng-select
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.ville"
+            >
+              <ng-container *ngFor="let city of cities[currentLanguage]">
+                <ng-option [value]="city">{{ city }}</ng-option>
+              </ng-container>
+            </ng-select>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="form-group">
+            <label class="form-control-label" for="input-first-name">
+              {{ "reclamation.lbl-input-code" | translate }}
+            </label>
+            <input
+              type="text"
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.rueCodePostal"
+            />
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="form-group">
+            <label class="form-control-label" for="input-last-name">
+              {{ "reclamation.lbl-input-ref" | translate }}
+            </label>
+            <input
+              type="text"
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.referenceSonede"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="form-group">
+            <label class="form-control-label" for="input-first-name">
+              {{ "reclamation.lbl-input-lieu" | translate }}
+            </label>
+            <input
+              type="text"
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.lieuReclamation"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="form-group">
+            <label class="form-control-label" for="input-first-name">
+              {{ "reclamation.lbl-input-fixe" | translate }}
+            </label>
+            <input
+              type="text"
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.telFixe"
+            />
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="form-group">
+            <label class="form-control-label" for="input-last-name">
+              {{ "reclamation.lbl-input-mob" | translate }}
+            </label>
+            <input
+              type="text"
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.telMobile"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="form-group">
+            <label class="form-control-label" for="input-email">
+              {{ "reclamation.lbl-input-email" | translate }}
+            </label>
+            <input
+              type="email"
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.usr"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="form-group">
+            <label class="form-control-label" for="input-list-typeReclamation">
+              {{ "reclamation.lbl-input-rec" | translate }}
+            </label>
+            <ng-select
+              class="form-control form-control-alternative"
+              [items]="listTypePrestation"
+              bindLabel="libTypPrt"
+              [(ngModel)]="selectedTypePrs"
+            ></ng-select>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="form-group">
+            <label class="form-control-label">
+              {{ "reclamation.lbl-input-com" | translate }}
+            </label>
+            <textarea
+              rows="4"
+              class="form-control form-control-alternative"
+              [(ngModel)]="reclamation.commentaire"
+            ></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="my-4" />
+    <div class="row">
+      <div class="col-6 text-right">
+        <a class="btn btn-danger" (click)="clearReclamation()">
+          {{ "btn_annuler" | translate }}
+        </a>
+      </div>
+      <div class="col-6 text-left">
+        <a class="btn btn-primary" (click)="addreclamation()">
+          {{ "btn_valider" | translate }}
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Form reclamation -->

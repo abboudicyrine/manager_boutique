@@ -1,0 +1,265 @@
+2026-08-26 09:28:30.093 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-26 09:28:32.035 +01:00 [Information] Starting CodeArrondissement seed synchronization...
+2026-08-26 09:28:32.380 +01:00 [Information] CodeArrondissement seed synchronization completed successfully.
+2026-08-26 09:32:02.845 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - -
+2026-08-26 09:32:02.949 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-08-26 09:32:03.014 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:03.029 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - - - 204 - - 198.5647ms
+2026-08-26 09:32:03.045 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 59
+2026-08-26 09:32:03.061 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:03.078 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-08-26 09:32:03.159 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-08-26 09:32:03.757 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType23`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Utilisateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:03.911 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)" in 733.9919ms
+2026-08-26 09:32:03.912 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-08-26 09:32:03.912 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 59 - 200 - application/json;+charset=utf-8 867.1414ms
+2026-08-26 09:32:04.255 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:32:04.256 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:32:04.257 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.257 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.257 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 0.8016ms
+2026-08-26 09:32:04.257 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 2.7180ms
+2026-08-26 09:32:04.259 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:32:04.270 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-08-26 09:32:04.271 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.271 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.5011ms
+2026-08-26 09:32:04.272 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-08-26 09:32:04.272 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.273 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.3457ms
+2026-08-26 09:32:04.273 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-08-26 09:32:04.275 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-08-26 09:32:04.275 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-08-26 09:32:04.275 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.276 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.276 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-08-26 09:32:04.276 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 2.5569ms
+2026-08-26 09:32:04.276 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 1.4262ms
+2026-08-26 09:32:04.277 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-08-26 09:32:04.278 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.278 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 0.6535ms
+2026-08-26 09:32:04.278 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-08-26 09:32:04.279 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-08-26 09:32:04.279 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-08-26 09:32:04.374 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.375 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.375 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.375 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.376 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.377 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.385 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-08-26 09:32:04.385 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-08-26 09:32:04.385 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:32:04.385 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-08-26 09:32:04.385 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-08-26 09:32:04.386 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-08-26 09:32:04.389 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-08-26 09:32:04.389 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-08-26 09:32:04.389 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-08-26 09:32:04.390 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-08-26 09:32:04.389 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-08-26 09:32:04.417 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.425 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:32:04.427 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 36.3848ms
+2026-08-26 09:32:04.427 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-08-26 09:32:04.428 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 149.5914ms
+2026-08-26 09:32:04.452 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.453 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.454 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 63.9791ms
+2026-08-26 09:32:04.454 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-08-26 09:32:04.454 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 175.1346ms
+2026-08-26 09:32:04.455 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-08-26 09:32:04.456 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.456 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-08-26 09:32:04.456 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-08-26 09:32:04.458 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.458 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 2.266ms
+2026-08-26 09:32:04.459 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-08-26 09:32:04.459 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 3.9172ms
+2026-08-26 09:32:04.460 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-08-26 09:32:04.461 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 70.2628ms
+2026-08-26 09:32:04.461 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.461 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-08-26 09:32:04.461 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 181.8481ms
+2026-08-26 09:32:04.461 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-08-26 09:32:04.462 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-08-26 09:32:04.463 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.463 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 1.4927ms
+2026-08-26 09:32:04.463 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-08-26 09:32:04.464 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 3.3767ms
+2026-08-26 09:32:04.464 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.468 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.472 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 82.4831ms
+2026-08-26 09:32:04.472 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-08-26 09:32:04.473 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 197.5268ms
+2026-08-26 09:32:04.474 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-08-26 09:32:04.475 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.475 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-08-26 09:32:04.476 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-08-26 09:32:04.479 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.479 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 3.3379ms
+2026-08-26 09:32:04.479 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-08-26 09:32:04.479 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 5.9093ms
+2026-08-26 09:32:04.480 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-08-26 09:32:04.481 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.481 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-08-26 09:32:04.482 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-08-26 09:32:04.484 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.485 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:32:04.485 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 59.3741ms
+2026-08-26 09:32:04.485 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 3.2904ms
+2026-08-26 09:32:04.485 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-08-26 09:32:04.485 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.485 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:32:04.485 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 5.0151ms
+2026-08-26 09:32:04.486 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:32:04.486 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:32:04.487 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-08-26 09:32:04.488 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 228.7526ms
+2026-08-26 09:32:04.489 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.490 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 3.173ms
+2026-08-26 09:32:04.490 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:32:04.490 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 5.5159ms
+2026-08-26 09:32:04.491 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:32:04.492 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.492 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:32:04.493 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:32:04.494 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 103.6824ms
+2026-08-26 09:32:04.494 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-08-26 09:32:04.494 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 218.6634ms
+2026-08-26 09:32:04.496 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:32:04.496 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 3.3558ms
+2026-08-26 09:32:04.497 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:32:04.497 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 5.7501ms
+2026-08-26 09:32:04.498 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-08-26 09:32:04.498 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:04.499 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-08-26 09:32:04.499 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-08-26 09:32:04.505 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-08-26 09:32:04.506 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 6.5276ms
+2026-08-26 09:32:04.506 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-08-26 09:32:04.506 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 7.9317ms
+2026-08-26 09:32:30.067 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-08-26 09:32:30.067 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:30.068 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 1.4754ms
+2026-08-26 09:32:30.069 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-08-26 09:32:30.070 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:32:30.070 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-08-26 09:32:30.070 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-08-26 09:32:30.077 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-08-26 09:32:30.078 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 7.9008ms
+2026-08-26 09:32:30.078 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-08-26 09:32:30.078 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 9.0728ms
+2026-08-26 09:33:04.262 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:33:04.262 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:33:04.263 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 0.8916ms
+2026-08-26 09:33:04.268 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:33:04.269 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:33:04.269 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:33:04.270 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:33:04.272 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:33:04.273 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 2.9344ms
+2026-08-26 09:33:04.273 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:33:04.273 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 5.6971ms
+2026-08-26 09:33:22.897 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:33:22.898 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:33:22.899 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 1.3086ms
+2026-08-26 09:33:22.901 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:33:22.902 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:33:22.902 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:33:22.902 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:33:22.905 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:33:22.906 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 3.1383ms
+2026-08-26 09:33:22.906 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:33:22.906 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 5.4156ms
+2026-08-26 09:33:28.969 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche-sonede/25016147 - -
+2026-08-26 09:33:28.969 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:33:28.970 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche-sonede/25016147 - - - 204 - - 0.8786ms
+2026-08-26 09:33:28.971 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/recherche-sonede/25016147 - -
+2026-08-26 09:33:28.978 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:33:28.979 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Branchement.BranchementController.RechercheReferenceSonede (PortailWebApi)"'
+2026-08-26 09:33:28.982 +01:00 [Information] Route matched with "{action = \"RechercheReferenceSonede\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.ActionResult`1[ObjetMetier.Branchement.ProprietaireSonedeInfo] RechercheReferenceSonede(System.String)" on controller "PortailWebApi.Controllers.Branchement.BranchementController" ("PortailWebApi").
+2026-08-26 09:33:31.648 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Branchement.ProprietaireSonedeInfo"'.
+2026-08-26 09:33:31.661 +01:00 [Information] Executed action "PortailWebApi.Controllers.Branchement.BranchementController.RechercheReferenceSonede (PortailWebApi)" in 2678.9383ms
+2026-08-26 09:33:31.661 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Branchement.BranchementController.RechercheReferenceSonede (PortailWebApi)"'
+2026-08-26 09:33:31.661 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/recherche-sonede/25016147 - - - 200 - application/json;+charset=utf-8 2690.0373ms
+2026-08-26 09:34:04.261 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:34:04.261 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:34:04.262 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 1.4840ms
+2026-08-26 09:34:04.265 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:34:04.266 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:34:04.267 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:34:04.267 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:34:04.271 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:34:04.271 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 3.6ms
+2026-08-26 09:34:04.272 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:34:04.272 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 6.7537ms
+2026-08-26 09:34:07.012 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/draft - -
+2026-08-26 09:34:07.013 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:34:07.013 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/draft - - - 204 - - 0.7682ms
+2026-08-26 09:34:07.015 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/draft application/json 512
+2026-08-26 09:34:07.017 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:34:07.017 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Branchement.BranchementController.SaveDraft (PortailWebApi)"'
+2026-08-26 09:34:07.022 +01:00 [Information] Route matched with "{action = \"SaveDraft\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult SaveDraft(PortailWebApi.Controllers.Branchement.BranchementDto)" on controller "PortailWebApi.Controllers.Branchement.BranchementController" ("PortailWebApi").
+2026-08-26 09:34:08.528 +01:00 [Information] Executing "OkObjectResult", writing value of type '"PortailWebApi.Controllers.Branchement.BranchementDto"'.
+2026-08-26 09:34:08.555 +01:00 [Information] Executed action "PortailWebApi.Controllers.Branchement.BranchementController.SaveDraft (PortailWebApi)" in 1533.2534ms
+2026-08-26 09:34:08.555 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Branchement.BranchementController.SaveDraft (PortailWebApi)"'
+2026-08-26 09:34:08.555 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/draft application/json 512 - 200 - application/json;+charset=utf-8 1540.0928ms
+2026-08-26 09:35:05.251 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:35:05.251 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:35:05.251 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 0.3315ms
+2026-08-26 09:35:05.254 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:35:05.255 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:35:05.255 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:35:05.255 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:35:05.257 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:35:05.257 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 2.0927ms
+2026-08-26 09:35:05.257 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:35:05.257 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 2.8970ms
+2026-08-26 09:35:22.340 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:35:22.340 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:35:22.340 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 0.8071ms
+2026-08-26 09:35:22.342 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:35:22.342 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:35:22.342 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:35:22.342 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:35:22.343 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:35:22.344 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 1.3395ms
+2026-08-26 09:35:22.344 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:35:22.344 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 2.1030ms
+2026-08-26 09:36:05.248 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:36:05.248 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:36:05.248 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 0.2575ms
+2026-08-26 09:36:05.249 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:36:05.250 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:36:05.250 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:36:05.250 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:36:05.251 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:36:05.252 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 1.7022ms
+2026-08-26 09:36:05.252 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:36:05.252 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 2.3853ms
+2026-08-26 09:37:25.620 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-26 09:37:25.846 +01:00 [Information] Starting CodeArrondissement seed synchronization...
+2026-08-26 09:37:25.918 +01:00 [Information] CodeArrondissement seed synchronization completed successfully.
+2026-08-26 09:37:26.918 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:37:26.937 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-08-26 09:37:26.954 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:37:26.958 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 42.4182ms
+2026-08-26 09:37:26.961 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:37:27.069 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:37:27.076 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:37:27.099 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:37:27.135 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:37:27.229 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 125.4712ms
+2026-08-26 09:37:27.229 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:37:27.230 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 269.2087ms
+2026-08-26 09:38:05.247 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:38:05.251 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:38:05.252 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 5.5980ms
+2026-08-26 09:38:05.255 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-26 09:38:05.257 +01:00 [Information] CORS policy execution successful.
+2026-08-26 09:38:05.260 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:38:05.261 +01:00 [Information] Route matched with "{action = \"GetUnifiedNotifications\", controller = \"Notification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnifiedNotifications(Int32, Int32, System.Nullable`1[System.Boolean])" on controller "PortailWebApi.Controllers.Notifications.NotificationController" ("PortailWebApi").
+2026-08-26 09:38:05.269 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Notifications.PagedResult`1[[ObjetMetier.Notifications.UnifiedNotificationDto, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-26 09:38:05.270 +01:00 [Information] Executed action "PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)" in 6.9902ms
+2026-08-26 09:38:05.270 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.Notifications.NotificationController.GetUnifiedNotifications (PortailWebApi)"'
+2026-08-26 09:38:05.270 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 200 - application/json;+charset=utf-8 14.7147ms

@@ -1,0 +1,2 @@
+2026-07-01 12:55:35.381 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-01 12:56:15.164 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.

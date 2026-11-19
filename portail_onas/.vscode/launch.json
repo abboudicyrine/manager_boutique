@@ -1,0 +1,46 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Admin Web API",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-admin-api",
+            "program": "${workspaceFolder}/portail-admin/rest-api-admin/AdminWebApi/bin/Debug/net6.0/AdminWebApi.dll",
+            "cwd": "${workspaceFolder}/portail-admin/rest-api-admin/AdminWebApi",
+            "args": [],
+            "stopAtEntry": false,
+            "justMyCode": true,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            }
+        },
+        {
+            "name": "Portail Web API",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-portail-api",
+            "program": "${workspaceFolder}/portail-citoyen/rest-api-citoyen/PortailWebApi/bin/Debug/net6.0/PortailWebApi.dll",
+            "cwd": "${workspaceFolder}/portail-citoyen/rest-api-citoyen/PortailWebApi",
+            "args": [],
+            "stopAtEntry": false,
+            "justMyCode": true,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            }
+        },
+        {
+            "name": ".NET Core Attach",
+            "type": "coreclr",
+            "request": "attach"
+        }
+    ]
+}

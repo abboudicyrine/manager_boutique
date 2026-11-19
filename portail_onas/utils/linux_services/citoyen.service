@@ -1,0 +1,12 @@
+[Unit]  
+Description=PORTAIL ONAS
+[Service]  
+WorkingDirectory=/home/onas/portail/citoyen/back  
+ExecStart=/home/onas/install/dotnet /home/onas/portail/citoyen/back/PortailWebApi.dll --urls http://0.0.0.0:8085
+Restart=always  
+RestartSec=10  
+SyslogIdentifier=netcore-portail  
+User=root  
+Environment=ASPNETCORE_ENVIRONMENT=Production  
+[Install]  
+WantedBy=multi-user.target 

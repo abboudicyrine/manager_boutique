@@ -1,0 +1,164 @@
+/* Custom styles for ng-select dropdown */
+.ng-select.custom {
+  border: 0;
+  min-height: 0;
+  border-radius: 0;
+}
+
+.ng-select.custom ::ng-deep .ng-select-container {
+  min-height: 0;
+  border-radius: 20px;
+  border: 0;
+}
+
+.ng-select.ng-select-single ::ng-deep .ng-select-container {
+  height: 45px;
+}
+
+.ng-select.custom ::ng-deep .ng-select-container .ng-value-container {
+  align-items: center;
+  padding-left: 65px !important;
+}
+
+/* Style for ng-dropdown-panel */
+::ng-deep .ng-dropdown-panel {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
+  left: 57px;
+  width: 86% !important;
+}
+
+/* Table styles */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px; /* Adjust margin as needed */
+}
+
+.table th,
+.table td {
+  padding: 8px; /* Adjust padding as needed */
+  text-align: center; /* Adjust alignment as needed */
+  border-bottom: 1px solid #ddd; /* Add bottom border for cells */
+}
+
+.table th {
+  background-color: #004a8a; /* Dark background color for header */
+  color: #fff; /* Text color for header */
+}
+
+/* Animation */
+@keyframes slideInFromLeft {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Define animation for smaller screens */
+@media screen and (max-width: 768px) {
+  @keyframes slideInFromLeft {
+    0% {
+      transform: translateX(-50%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+}
+
+/* Apply animation to table rows */
+tbody tr {
+  animation: slideInFromLeft 0.5s ease-in-out;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* Ensure all columns have the same width */
+}
+
+.table th,
+.table td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  width: 25%; /* Set each column to occupy 25% of the table width */
+}
+
+.table th {
+  background-color: #004a8a;
+  color: #fff;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  border-radius: 10px; /* Add rounded edges */
+  overflow: hidden; /* Ensure rounded edges are applied */
+}
+
+.table th,
+.table td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  width: 25%;
+}
+
+.table th {
+  background-color: #004a8a;
+  color: #fff;
+}
+
+/* Define styles for table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Define styles for table header */
+.table th,
+.table td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  width: 25%;
+}
+
+/* Define styles for table header */
+.table th {
+  background-color: #004a8a;
+  color: #fff;
+}
+
+/* Define styles for table cells on hover */
+.table tbody tr:hover td {
+  background-color: #cce5ff; /* Change background color on hover */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* Scale animation on hover */
+img:hover {
+  transform: scale(1.1);
+}

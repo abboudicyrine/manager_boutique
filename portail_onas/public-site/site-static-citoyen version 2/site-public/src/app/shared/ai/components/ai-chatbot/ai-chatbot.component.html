@@ -1,0 +1,126 @@
+<div class="ai-chatbot-container" [class.is-open]="isOpen()">
+    <!-- FAB (Floating Action Button) - Locked Bottom Left -->
+    <button
+        pButton
+        type="button"
+        class="p-button-rounded fab-button shadow-2xl animate-soft-pulse"
+        (click)="toggleChat()"
+        [attr.aria-label]="(isOpen() ? 'ai.tooltip_close' : 'ai.tooltip_open') | translate"
+        [pTooltip]="(isOpen() ? 'ai.tooltip_close' : 'ai.tooltip_open') | translate"
+        tooltipPosition="right"
+    >
+        <div class="fab-content">
+            @if (isOpen()) {
+                <i class="pi pi-times text-xl"></i>
+            } @else {
+                <i class="pi pi-sparkles text-xl"></i>
+            }
+        </div>
+    </button>
+
+    <!-- Chat Window -->
+    @if (isOpen()) {
+        <div class="chat-window shadow-2xl flex flex-col overflow-hidden glass-effect">
+            <!-- Header Redesign: Grouped Brand (Left) & Actions (Right) -->
+            <div class="chat-header flex align-items-center justify-content-between p-3 text-white px-4">
+                <div class="flex align-items-center gap-3 header-brand">
+                    <div class="avatar-container shadow-inner">
+                        <i class="pi pi-sparkles"></i>
+                        <span class="status-indicator"></span>
+                    </div>
+                    <div class="flex flex-col brand-text">
+                        <span class="font-bold text-base line-height-1">{{ 'ai.title' | translate }}</span>
+                        <small class="text-[10px] opacity-90 font-medium uppercase tracking-wider">{{ 'ai.subtitle' | translate }}</small>
+                    </div>
+                </div>
+
+                <div class="flex gap-1 header-actions items-center">
+                    <button pButton icon="pi pi-trash" class="p-button-text p-button-rounded text-white p-button-sm action-btn" [pTooltip]="'ai.tooltip_clear' | translate" tooltipPosition="top" (click)="clearChat()"></button>
+                    <button pButton icon="pi pi-times" class="p-button-text p-button-rounded text-white p-button-sm action-btn" [pTooltip]="'ai.tooltip_close' | translate" tooltipPosition="top" (click)="toggleChat()"></button>
+                </div>
+            </div>
+
+            <!-- Messages Area -->
+            <p-scrollPanel #scrollPanel [style]="{ width: '100%', height: '100%' }" styleClass="messages-panel flex-1">
+                <div class="p-4 flex flex-col gap-4 overflow-x-hidden">
+                    @for (msg of messages(); track msg.id; let first = $first) {
+                        <div
+                            class="flex flex-col w-full"
+                            [ngClass]="{
+                                'items-end user-row': (msg.role === 'user' && !layoutService.isRTL()) || (msg.role === 'assistant' && layoutService.isRTL()),
+                                'items-start assistant-row': (msg.role === 'assistant' && !layoutService.isRTL()) || (msg.role === 'user' && layoutService.isRTL())
+                            }"
+                        >
+                            <div
+                                class="message-bubble p-3 shadow-sm transition-all duration-300"
+                                [dir]="layoutService.isRTL() ? 'rtl' : 'ltr'"
+                                [ngClass]="msg.role === 'user' ? 'user-bubble text-white' : 'assistant-bubble bg-white dark:bg-surface-800 text-surface-900 dark:text-surface-50 border-1 border-surface-100 dark:border-surface-700'"
+                            >
+                                <div class="message-content leading-relaxed text-sm whitespace-pre-wrap" [ngClass]="layoutService.isRTL() ? 'text-right' : 'text-left'">{{ msg.content }}</div>
+
+                                <!-- Quick Actions (Embedded in FIRST assistant message) -->
+                                @if (first && msg.role === 'assistant' && messages().length === 1 && !loading()) {
+                                    <div class="quick-actions-container flex flex-wrap gap-2 mt-3 w-full" [ngClass]="layoutService.isRTL() ? 'justify-end' : 'justify-start'">
+                                        @for (action of quickActions; track action.label) {
+                                            <button type="button" class="quick-action-chip px-3 py-1 rounded-full text-xs font-semibold border-1 transition-all duration-200" (click)="useAction(action)">
+                                                {{ action.label | translate }}
+                                            </button>
+                                        }
+                                    </div>
+                                }
+
+                                <div class="text-[9px] opacity-40 mt-1 flex timestamp" [ngClass]="msg.role === 'user' ? (layoutService.isRTL() ? 'justify-start' : 'justify-end') : layoutService.isRTL() ? 'justify-end' : 'justify-start'">
+                                    {{ msg.timestamp | date: 'HH:mm' }}
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+                    @if (loading()) {
+                        <div class="flex w-full" [ngClass]="layoutService.isRTL() ? 'justify-end' : 'justify-start'">
+                            <div class="assistant-bubble p-3 bg-white dark:bg-surface-800 shadow-sm border-1 border-surface-100 dark:border-surface-700">
+                                <div class="flex gap-1 items-center px-1">
+                                    <span class="typing-dot"></span>
+                                    <span class="typing-dot delay-100"></span>
+                                    <span class="typing-dot delay-200"></span>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </p-scrollPanel>
+
+            <!-- Input Area Redesign: Professional Composer -->
+            <div class="chat-footer p-3 bg-white/50 dark:bg-surface-900/50 backdrop-blur-md border-top-1 border-surface-100 dark:border-surface-800">
+                <div
+                    class="input-wrapper flex items-center gap-2 bg-white dark:bg-surface-800 rounded-full px-3 shadow-sm border-1 border-surface-200 dark:border-surface-700 focus-within:border-blue-500 focus-within:shadow-md transition-all h-[48px]"
+                    [dir]="layoutService.isRTL() ? 'rtl' : 'ltr'"
+                >
+                    <input
+                        type="text"
+                        [(ngModel)]="userInput"
+                        (keyup.enter)="sendMessage()"
+                        [placeholder]="'ai.placeholder' | translate"
+                        class="flex-1 bg-transparent border-none outline-none text-sm px-2 text-surface-900 dark:text-surface-50 h-full"
+                        [ngClass]="layoutService.isRTL() ? 'text-right' : 'text-left'"
+                        [attr.aria-label]="'ai.placeholder' | translate"
+                    />
+                    <button
+                        type="button"
+                        class="send-btn flex items-center justify-center transition-all duration-300 disabled:opacity-30 disabled:grayscale shrink-0"
+                        (click)="sendMessage()"
+                        [disabled]="loading() || !userInput.trim()"
+                        [pTooltip]="'ai.tooltip_send' | translate"
+                        tooltipPosition="top"
+                        [attr.aria-label]="'ai.tooltip_send' | translate"
+                    >
+                        <i class="pi pi-send text-white text-sm" [class.rotate-180]="layoutService.isRTL()"></i>
+                    </button>
+                </div>
+                <div class="flex justify-center mt-2 pb-1">
+                    <small class="text-[8px] font-bold opacity-30 text-surface-500 uppercase tracking-tighter">Powered by ONAS AI</small>
+                </div>
+            </div>
+        </div>
+    }
+</div>

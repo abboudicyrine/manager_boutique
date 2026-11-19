@@ -1,0 +1,30 @@
+export class Facture{
+    idBase? : string;
+    idPayeur? : string;
+    usr?:string;
+    idAbn? : string;
+    idPdl? : string;
+    reference? : string;
+    contrat?:string;
+    train?:string;
+    codetype? : string;
+    type? : string;
+    namePayeur? : string;
+    adressPai? : string;
+    dateCalc? : string;
+    dateOff? : string;
+    dateExig? : string;
+    idFactBase? : string;
+    mntHT? : string;
+    mntTVA?: string;
+    mntTTC? : string;
+    mntRST? : string;
+    lot? : string;
+    impayee? : string;
+    netAPayer?:number;
+    mntHTFormated?:string;
+    mntTVAFormated?:string;
+    mntTTCFormated?:string;
+    mntRSTFormated?:string;
+    nameProp?:string;
+}

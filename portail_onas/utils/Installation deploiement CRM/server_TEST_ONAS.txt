@@ -1,0 +1,4 @@
+siccrm-dev IP : 172.16.53.24
+root : root@onas
+172.16.53.24:27017/ng2_potail arabsoft/arabsoft
+10.4.3.20:1521@DBSIC gmf_crm/gmf_crm

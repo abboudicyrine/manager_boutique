@@ -1,0 +1,12 @@
+[Unit]  
+Description=PORTAIL SONEDE
+[Service]  
+WorkingDirectory=/portail  
+ExecStart=/usr/bin/dotnet /portail/PortailWebApi.dll --urls http://0.0.0.0
+Restart=always  
+RestartSec=10  
+SyslogIdentifier=netcore-portail  
+User=root  
+Environment=ASPNETCORE_ENVIRONMENT=Production  
+[Install]  
+WantedBy=multi-user.target 

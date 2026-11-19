@@ -1,0 +1,50 @@
+<!-- Table  listNotifications -->
+<div class="row">
+  <div class="col">
+    <div class="card bg-primary shadow">
+      <div class="table-responsive">
+        <table class="table align-items-center table-primary table-flush">
+          <thead class="thead-primary">
+            <tr>
+              <th scope="col">{{ 'stats.notification.col-demande' | translate }}</th>
+              <th scope="col">{{ 'stats.notification.col-date' | translate }}</th>
+              <th scope="col">{{ 'stats.notification.col-message' | translate }}</th>
+              <th scope="col">{{ 'stats.notification.col-dos' | translate }}</th>
+              <th scope="col">{{ 'stats.notification.col-lu' | translate }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngIf="listNotification.length === 0">
+              <td colspan="6">
+                <div class="d-flex justify-content-center">
+                  <img src="./assets/img/icons/no_data.png" alt="No data available" width="100" height="100" />
+                </div>
+                <div class="d-flex justify-content-center">
+                  <strong>{{'lbl_no_data'| translate }}</strong>
+                </div>
+              </td>
+            </tr>
+            <tr *ngFor="let notif of listNotification">
+              <td>
+                {{ notif.demande }}
+              </td>
+              <td>
+                {{ notif.date }}
+              </td>
+              <td>
+                {{ notif.message }}
+              </td>
+              <td>
+                {{ notif.doc }}
+              </td>
+              <td>
+                {{ notif.lu }}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Table  listNotifications -->

@@ -1,0 +1,38 @@
+2026-07-24 11:32:20.899 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-07-24 11:32:20.955 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 11:32:22.933 +01:00 [Information] Début synchro : 11:32:22
+2026-07-24 11:32:23.193 +01:00 [Information] Début synchro des utilisateurs à :11:32:23
+2026-07-24 11:32:23.499 +01:00 [Information] Fin synchro des utilisateurs avec 8 utilisateurs à : 11:32:23
+2026-07-24 11:32:23.500 +01:00 [Information] Début synchro des roles utilisateur à :11:32:23
+2026-07-24 11:32:23.574 +01:00 [Error] Error synchronizing module 'UTL'.
+System.InvalidCastException: Specified cast is not valid.
+   at Oracle.ManagedDataAccess.Client.OracleDataReader.GetInt32(Int32 i)
+   at GMF.GestionMetierGmf.OutilData.GetIntFromReader(IDataReader reader, String col) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\OutilData.cs:line 61
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.CreateFromReader(OracleDataReader reader) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 66
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.ListHistoRoleClientDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 24
+   at AdminWebApi.Synchronisation.SynchroniserRolesUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 206
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 140
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 80
+2026-07-24 11:32:23.574 +01:00 [Information] Fin synchro : 11:32:23
+2026-07-24 11:40:33.883 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-07-24 11:40:34.003 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 11:40:34.790 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:5000/ - -
+2026-07-24 11:40:35.121 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:5000/ - - - 307 0 - 336.8839ms
+2026-07-24 11:40:35.326 +01:00 [Information] Request starting HTTP/2 GET https://localhost:5001/ - -
+2026-07-24 11:40:35.487 +01:00 [Information] Request finished HTTP/2 GET https://localhost:5001/ - - - 404 0 - 156.1344ms
+2026-07-24 11:40:37.605 +01:00 [Information] Début synchro : 11:40:37
+2026-07-24 11:40:56.360 +01:00 [Information] Début synchro des abonnements pdl à :11:40:56
+2026-07-24 11:41:40.341 +01:00 [Information] Fin synchro des des abonnements pdl avec 14 Contrat-PDLs à : 11:41:40
+2026-07-24 11:41:51.670 +01:00 [Information] Début synchro des utilisateurs à :11:41:51
+2026-07-24 11:41:51.690 +01:00 [Information] Fin synchro des utilisateurs avec 8 utilisateurs à : 11:41:51
+2026-07-24 11:41:51.694 +01:00 [Information] Début synchro des roles utilisateur à :11:41:51
+2026-07-24 11:41:51.755 +01:00 [Error] Error synchronizing module 'UTL'.
+System.InvalidCastException: Specified cast is not valid.
+   at Oracle.ManagedDataAccess.Client.OracleDataReader.GetInt32(Int32 i)
+   at GMF.GestionMetierGmf.OutilData.GetIntFromReader(IDataReader reader, String col) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\OutilData.cs:line 61
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.CreateFromReader(OracleDataReader reader) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 66
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.ListHistoRoleClientDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 24
+   at AdminWebApi.Synchronisation.SynchroniserRolesUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 206
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 140
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 80
+2026-07-24 11:41:51.759 +01:00 [Information] Fin synchro : 11:41:51

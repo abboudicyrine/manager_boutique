@@ -1,0 +1,386 @@
+@import 'tailwindcss';
+
+@plugin 'tailwindcss-primeui';
+
+@custom-variant dark (&:where([class*="app-dark"], [class*="app-dark"] *));
+
+@theme {
+    --breakpoint-*: initial;
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1200px;
+    --breakpoint-2xl: 1920px;
+
+    --color-onas-primary: var(--onas-primary);
+    --color-onas-accent: var(--onas-accent);
+    --color-onas-bg-card: var(--onas-bg-card);
+    --color-onas-bg-soft: var(--onas-bg-soft);
+    --color-onas-border-card: var(--onas-border-card);
+    --color-onas-border-subtle: var(--onas-border-subtle);
+    --color-onas-text-title: var(--onas-text-title);
+    --color-onas-text-body: var(--onas-text-body);
+    --color-onas-text-muted: var(--onas-text-muted);
+    --color-onas-text-muted-alt: var(--onas-text-muted-alt);
+
+    --color-onas-ui-hover: var(--onas-ui-hover);
+    --color-onas-ui-border-hover: var(--onas-ui-border-hover);
+    --color-onas-ui-bg-pill: var(--onas-ui-bg-pill);
+    --color-onas-ui-text-accent: var(--onas-ui-text-accent);
+    --color-onas-ui-text-title: var(--onas-ui-text-title);
+}
+
+@layer base {
+    :root {
+        /* Official ONAS Premium Palette */
+        --onas-primary: #004a99; /* Deep ONAS Blue */
+        --onas-accent: #00a651; /* Vibrant ONAS Green */
+        --onas-secondary: #e29b53;
+        --onas-third: #39889e;
+        --onas-bg-card: #ffffff;
+        --onas-bg-soft: #f8fafc;
+        --onas-border-card: #e2e8f0;
+        --onas-border-subtle: #f1f5f9;
+        --onas-text-title: #0f172a;
+        --onas-text-body: #334155;
+        --onas-text-muted: #64748b;
+        --onas-text-muted-alt: #94a3b8;
+
+        /* Adaptive UI Elements */
+        --onas-ui-hover: #f0f7ff;
+        --onas-ui-border-hover: #cbd5e1;
+        --onas-ui-bg-pill: #f1f5f9;
+        --onas-ui-text-accent: #004a99;
+        --onas-ui-text-title: #1e3a8a;
+    }
+
+    .app-dark {
+        --onas-bg-card: #0f172a;
+        --onas-bg-soft: #111827;
+        --onas-border-card: #1e293b;
+        --onas-border-subtle: #1e293b;
+        --onas-text-title: #f8fafc;
+        --onas-text-body: #cbd5e1;
+        --onas-text-muted: #94a3b8;
+        --onas-text-muted-alt: #64748b;
+
+        --onas-ui-hover: #1e293b;
+        --onas-ui-border-hover: #334155;
+        --onas-ui-bg-pill: #1e293b;
+        --onas-ui-text-accent: #38bdf8;
+        --onas-ui-text-title: #e2e8f0;
+    }
+
+    html {
+        height: 100%;
+        font-size: 14px;
+        line-height: 1.2;
+        transition: background-color 0.5s ease;
+    }
+
+    body {
+        font-family: 'Lato', sans-serif;
+        color: var(--onas-text-body);
+        background-color: var(--onas-bg-soft);
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        transition:
+            background-color 0.5s ease,
+            color 0.5s ease;
+    }
+
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--onas-border-card, currentcolor);
+    }
+}
+
+@layer components {
+    .app-shell-background-layer {
+        @apply fixed inset-0 -z-10 overflow-hidden pointer-events-none transition-all duration-700;
+        background: radial-gradient(circle at 50% -10%, #f0f9ff 0%, #ffffff 100%);
+    }
+
+    .app-dark .app-shell-background-layer {
+        background: radial-gradient(circle at 50% -10%, #0f172a 0%, #020617 100%);
+    }
+
+    .section-container {
+        @apply py-12 md:py-24 px-4 sm:px-8 md:px-12 lg:px-20 max-w-[1600px] mx-auto overflow-hidden;
+    }
+
+    .glass-card {
+        @apply bg-white/80 dark:bg-slate-900/60 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-2xl md:rounded-[2rem] transition-all duration-500 ease-out;
+    }
+
+    .glass-card-hover {
+        @apply hover:shadow-[0_20px_50px_rgba(0,74,153,0.1)] dark:hover:shadow-[0_20px_50px_rgba(0,0,0,0.5)] hover:-translate-y-1.5 hover:bg-white/95 dark:hover:bg-slate-900/80;
+    }
+
+    .section-header-badge {
+        @apply text-onas-accent font-black uppercase tracking-[0.25em] text-[10px] mb-6 inline-flex items-center px-5 py-2 bg-onas-ui-bg-pill rounded-full border border-onas-ui-border-hover shadow-sm transition-all duration-300 hover:border-onas-accent/30 hover:scale-105;
+    }
+
+    .section-title {
+        @apply text-3xl md:text-5xl lg:text-6xl font-black text-onas-text-title mb-8 leading-[1.15] tracking-tight drop-shadow-sm;
+    }
+
+    .section-subtitle {
+        @apply text-lg md:text-xl text-onas-text-body max-w-3xl mb-14 font-medium leading-relaxed opacity-90;
+    }
+
+    .onas-divider {
+        @apply h-1.5 w-24 bg-gradient-to-r from-onas-accent to-onas-primary rounded-full mb-10 shadow-sm;
+    }
+
+    .onas-btn-primary {
+        @apply !rounded-full !px-8 !py-4 !text-lg !font-black !shadow-xl !transition-all !duration-500 hover:!scale-105 active:!scale-95 focus:!ring-4 focus:!ring-onas-primary/20;
+    }
+}
+
+@keyframes subtle-zoom {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes mouse-wheel {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    70% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(12px);
+        opacity: 0;
+    }
+}
+
+.animate-subtle-zoom {
+    animation: subtle-zoom 20s ease-in-out infinite alternate;
+}
+
+.animate-mouse-wheel {
+    animation: mouse-wheel 1.5s ease-in-out infinite;
+}
+
+/* Focus Mode: Header/Footer Hidden and Scroll Locked */
+body.image-preview-open {
+    overflow: hidden !important;
+    height: 100vh !important;
+    padding-right: 0 !important; /* Prevent layout shift if scrollbar disappears */
+
+    app-header,
+    app-footer {
+        display: none !important;
+    }
+}
+
+/* Scrollbar styling to match enterprise feel */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-onas-bg-soft;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-onas-text-muted-alt/30 rounded-full hover:bg-onas-text-muted-alt/50 transition-colors;
+}
+
+/* Custom Table Polish */
+.custom-onas-table {
+    .p-datatable-thead > tr > th {
+        @apply border-none shadow-sm;
+    }
+    .p-datatable-tbody > tr {
+        @apply border-b border-onas-border-card/30 last:border-none;
+    }
+}
+
+/* Footer Styles */
+.footer-title {
+    @apply relative text-sm font-black text-onas-text-title uppercase tracking-[0.3em] flex items-center gap-4;
+}
+.footer-title .title-line {
+    @apply w-10 h-1 bg-onas-primary rounded-full;
+}
+.footer-link {
+    @apply flex items-center gap-4 text-onas-text-body font-bold hover:text-onas-primary transition-all duration-300 cursor-pointer;
+}
+
+/* PrimeNG Image Preview Fixes */
+.p-image-mask {
+    z-index: 100000 !important;
+    position: fixed !important;
+    inset: 0 !important;
+    background-color: rgba(15, 23, 42, 0.95) !important;
+    backdrop-filter: blur(24px) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.p-image-preview-container {
+    z-index: 100001 !important;
+    transition: all 0.5s ease-in-out !important;
+}
+
+.p-image-preview {
+    max-width: 95vw !important;
+    max-height: 95vh !important;
+    object-contain: contain !important;
+    border-radius: 1.5rem !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+    z-index: 100002 !important;
+}
+
+.p-image-toolbar {
+    top: 2rem !important;
+    right: 2rem !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(12px) !important;
+    padding: 0.75rem !important;
+    border-radius: 9999px !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    z-index: 100003 !important;
+    display: flex !important;
+    gap: 1rem !important;
+}
+
+.p-image-action {
+    color: white !important;
+    border-radius: 9999px !important;
+    transition: all 0.3s !important;
+    width: 2.5rem !important;
+    height: 2.5rem !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.p-image-action:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.p-image-action i {
+    font-size: 1.25rem !important;
+}
+
+/* Premium Select/Dropdown Fixes */
+/*
+.premium-select, .onas-premium-select {
+    @apply !bg-white/50 dark:!bg-slate-800/50 !backdrop-blur-md !border-slate-200 dark:!border-slate-700 !rounded-2xl !transition-all !duration-300;
+    
+    &.p-focus {
+        @apply !ring-4 !ring-onas-primary/20 !border-onas-primary;
+    }
+
+    .p-select-label {
+        @apply !text-onas-text-title !font-bold !truncate !max-w-full;
+    }
+}
+
+.premium-select-panel, .onas-premium-select-panel {
+    @apply !bg-white/95 dark:!bg-slate-900/95 !backdrop-blur-xl !border !border-slate-200/90 dark:!border-white/10 !shadow-2xl !rounded-[20px] !p-2.5 !mt-2;
+    min-width: var(--p-select-overlay-width) !important;
+    max-width: 500px !important;
+
+    .p-select-header {
+        @apply !p-0 !mb-2.5 !bg-transparent;
+        
+        .p-select-filter-container {
+            @apply !relative !w-full;
+            
+            .p-select-filter {
+                @apply !w-full !h-11 !rounded-xl !bg-slate-50 dark:!bg-white/5 !border-slate-200 dark:!border-white/10 !text-sm !font-bold !px-4 !transition-all !duration-300;
+                
+                &:focus {
+                    @apply !ring-2 !ring-onas-primary !border-onas-primary !bg-white dark:!bg-slate-800;
+                }
+            }
+
+            .p-select-filter-icon {
+                @apply !text-onas-text-muted;
+            }
+        }
+    }
+
+    .p-select-list-container {
+        @apply !max-h-[350px] !overflow-y-auto;
+        
+        &::-webkit-scrollbar {
+            width: 6px;
+        }
+        &::-webkit-scrollbar-track {
+            @apply !bg-transparent;
+        }
+        &::-webkit-scrollbar-thumb {
+            @apply !bg-slate-200 dark:!bg-white/10 !rounded-full hover:!bg-onas-primary/30;
+        }
+    }
+
+    .p-select-option {
+        @apply !rounded-xl !px-5 !py-0 !mb-1 !transition-all !duration-300 !border !border-transparent !flex !items-center !min-h-[56px];
+        
+        .p-select-option-label {
+            @apply !text-[15px] !font-bold !whitespace-normal !leading-relaxed !text-slate-700 dark:!text-slate-200;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        &:hover {
+            @apply !bg-[#eef6ff] dark:!bg-onas-primary/10 !border-onas-primary/10 !text-[#0057A8] dark:!text-onas-primary;
+            
+            .p-select-option-label {
+                @apply !text-[#0057A8] dark:!text-onas-primary;
+            }
+        }
+
+        &.p-select-option-selected {
+            @apply !bg-[#0057A8] !text-white !shadow-lg shadow-[#0057A8]/20;
+            
+            .p-select-option-label {
+                @apply !text-white !font-semibold;
+            }
+
+            &:hover {
+                @apply !bg-[#004a99];
+            }
+        }
+    }
+}
+*/
+
+/* RTL Specific fixes for Select */
+[dir='rtl'] {
+    .premium-select-panel,
+    .onas-premium-select-panel {
+        .p-select-option {
+            @apply !text-right;
+
+            .p-select-option-label {
+                @apply !text-right;
+            }
+        }
+
+        .p-select-filter {
+            @apply !text-right;
+        }
+    }
+}

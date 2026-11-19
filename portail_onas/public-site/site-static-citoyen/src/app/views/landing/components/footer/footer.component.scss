@@ -1,0 +1,43 @@
+/* Footer copyright */
+.copyright {
+  font-size: 14px;
+  margin-top: 10px;
+  transition: transform 0.3s ease; /* Add transition for smooth animation */
+}
+
+.copyright:hover {
+  transform: scale(1.1); /* Enlarge the element on hover */
+}
+
+/* Footer wrapper */
+.footer_wrap {
+  background-color: #f8f9fa; /* Set background color */
+  padding: 50px 0; /* Add padding */
+}
+
+/* Footer links */
+.footer_wrap a {
+  color: #004a8a; /* Set link color to blue */
+  transition: color 0.3s ease; /* Add transition for smooth color change */
+}
+
+.footer_wrap a:hover {
+  color: #0056b3; /* Change link color on hover */
+}
+
+/* Social icons animation */
+.social-btns-wrap .social-btn {
+  transition: transform 0.3s ease; /* Add transition for smooth animation */
+}
+
+.social-btns-wrap .social-btn:hover {
+  transform: scale(1.2); /* Scale up the social icons on hover */
+}
+.link-animation {
+  transition: transform 0.3s ease, color 0.3s ease; /* Add transition for smooth animation */
+}
+
+.link-animation:hover {
+  color: #fff; /* Change text color on hover */
+  transform: translateY(-2px); /* Move the link up slightly on hover */
+}

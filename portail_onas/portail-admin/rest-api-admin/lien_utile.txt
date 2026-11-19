@@ -1,0 +1,23 @@
+MONGODB CRUD
+http://blog.aspcore.net/post/2017/07/19/mongodb-crud-operations-in-asp-net-core-with-c
+
+publishing:
+dotnet publish -f net6.0 -c Release --self-contained false
+
+NGINX
+https://wiki.genexus.com/commwiki/servlet/wiki?37908,Host+ASP.NET+Core+application+on+Linux+with+Nginx
+https://subscription.packtpub.com/book/application_development/9781787283688/16/ch16lvl1sec137/nginx
+https://medium.com/@setu677/how-to-host-asp-net-core-on-linux-using-nginx-85339560e929
+
+PROBLEME 502 NGINX
+https://confluence.atlassian.com/bitbucketserverkb/13-permission-denied-while-connecting-to-upstream-while-configuring-ngnix-803374014.html
+sudo cat /var/log/audit/audit.log | grep nginx | grep denied | audit2allow -M mynginx
+sudo semodule -i mynginx.pp
+
+invalidate JWT token:
+https://piotrgankiewicz.com/2018/04/25/canceling-jwt-tokens-in-net-core/
+https://github.com/spetz/tokenmanager-sample/
+
+cnd5062kk6
+
+db.getCollection('encaissements').update({},{$set:{"OrderStatus":null}},{ multi: true })

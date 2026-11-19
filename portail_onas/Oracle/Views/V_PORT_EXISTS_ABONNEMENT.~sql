@@ -1,0 +1,20 @@
+CREATE OR REPLACE VIEW V_PORT_EXISTS_ABONNEMENT AS
+SELECT 'SND_SAG_'||sag.sag_refe_sonede sag_id,
+       'SND_SPT_'||sag.spt_refe_sonede spt_id,
+       sag.sag_refe_sonede sag_refe,
+       '0' type_onas 
+FROM   repl_pdl_tournee sag
+UNION ALL
+SELECT sag.sag_id sag_id,
+       spt.spt_id spt_id,
+       sag.sag_refe sag_refe,
+       '1' type_onas 
+FROM   v_port_pdl_onas spt,
+       agrserviceagr sag
+WHERE  spt.spt_id = sag.spt_id
+AND    sag.sag_enddt IS NULL
+;
+
+comment on table V_PORT_EXISTS_ABONNEMENT is 'Vue pour vérifier si le numéro du contrat saisie est valide';
+
+

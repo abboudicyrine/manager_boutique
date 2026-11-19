@@ -1,0 +1,130 @@
+/* You can add global styles to this file, and also import other style files */
+.big-text-light
+{
+    font-size: 32px;
+    text-decoration: underline;
+}
+
+.ng-select .ng-select-container {
+    min-height: 45.5px !important;
+    margin-top: -15px !important;
+    box-shadow: none !important;
+}
+
+.main-content-cost {
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.205), rgb(19 78 117 / 24%)), url(/assets/img/pxfuel.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  background-attachment: fixed;
+
+}
+.main-content-cost-2 {
+  background-image:linear-gradient(to bottom, rgba(0, 0, 0, 0.205), rgba(19, 78, 117, 0.73)),
+  url("/assets/img/cover.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  background-attachment: fixed;
+
+}
+.main-content-cost .navbar-top
+{
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+
+    background-color: transparent;
+}
+@media (min-width: 768px)
+{
+    .main-content-cost .container-fluid
+    {
+        padding-right: 39px !important;
+        padding-left: 39px !important;
+    }
+}
+
+.navbar-vertical.navbar-expand-xs.fixed-left + .main-content-cost
+{
+    margin-left: 250px;
+}
+
+.navbar-vertical.navbar-expand-xs.fixed-right + .main-content-cost
+{
+    margin-right: 250px;
+}
+
+@media (min-width: 576px)
+{
+    .navbar-vertical.navbar-expand-sm.fixed-left + .main-content-cost
+    {
+        margin-left: 250px;
+    }
+    .navbar-vertical.navbar-expand-sm.fixed-right + .main-content-cost
+    {
+        margin-right: 250px;
+    }
+}
+
+@media (min-width: 768px)
+{
+    .navbar-vertical.navbar-expand-md.fixed-left + .main-content-cost
+    {
+        margin-left: 250px;
+    }
+    .navbar-vertical.navbar-expand-md.fixed-right + .main-content-cost
+    {
+        margin-right: 250px;
+    }
+}
+
+@media (min-width: 992px)
+{
+    .navbar-vertical.navbar-expand-lg.fixed-left + .main-content-cost
+    {
+        margin-left: 250px;
+    }
+    .navbar-vertical.navbar-expand-lg.fixed-right + .main-content-cost
+    {
+        margin-right: 250px;
+    }
+}
+
+@media (min-width: 1200px)
+{
+    .navbar-vertical.navbar-expand-xl.fixed-left + .main-content-cost
+    {
+        margin-left: 250px;
+    }
+    .navbar-vertical.navbar-expand-xl.fixed-right + .main-content-cost
+    {
+        margin-right: 250px;
+    }
+}
+
+.welcome-text {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0; /* Set initial opacity to 0 */
+  color: #fff; /* Set the text color to white */
+  animation: fadeInUp 1.5s ease-in-out forwards; /* Add forwards to keep the final state */
+}
+.lbl-text {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0; /* Set initial opacity to 0 */
+  color: #000000; /* Set the text color to white */
+  animation: fadeInUp 1.5s ease-in-out forwards; /* Add forwards to keep the final state */
+}
+
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

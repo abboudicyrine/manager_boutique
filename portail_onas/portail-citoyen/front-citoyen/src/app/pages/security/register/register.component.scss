@@ -1,0 +1,62 @@
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: #888; /* You can adjust the color as needed */
+}
+
+.mb-4 {
+  margin-bottom: 1rem; /* You can adjust the margin as needed */
+}
+
+.style-text {
+  font-size: 20px;
+  color: #333;
+  font-weight: bold;
+}
+.form-reg {
+  color: #f5f5f5;
+  font-size: 30px;
+  margin-bottom: 4px;
+  position: relative;
+  /*   animation:animate 1.5s;
+  animation-iteration-count: initial; */
+  animation: fadeInUp 1.5s ease-in-out forwards; /* Add forwards to keep the final state */
+}
+
+/* Scroll Animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.bg-gradient-costume {
+  //background: linear-gradient(87deg, #268da7 0, #072e62 100%) !important;
+}
+
+.py-lg-6 {
+  padding-bottom: 5.5rem !important;
+}
+.input-group.input-group-alternative:hover {
+  box-shadow: 0 0 10px rgba(0, 89, 255, 0.1); /* Add shadow effect on hover */
+  border-color: #004b95; /* Change border color on hover */
+}
+.link-animation {
+  transition: transform 0.3s ease, color 0.3s ease; /* Add transition for smooth animation */
+}
+
+.link-animation:hover {
+  color: #fff; /* Change text color on hover */
+  transform: translateY(-2px); /* Move the link up slightly on hover */
+}
+.bold-text {
+  font-size: 16px;
+  font-weight: bold;
+}

@@ -1,0 +1,61 @@
+<!-- Table  listReclamenAnnulees -->
+<div class="row">
+  <div class="col">
+    <div class="card bg-primary shadow">
+      <div class="table-responsive">
+        <table class="table align-items-center table-primary table-flush">
+          <thead class="thead-primary">
+            <tr>
+              <th scope="col">{{ 'stats.dossiersrejetes.col-num' | translate }}</th>
+              <th scope="col">{{ 'stats.dossiersrejetes.col-contrat' | translate }}</th>
+              <th scope="col">{{ 'stats.dossiersrejetes.col-type' | translate }}</th>
+              <th scope="col">{{ 'stats.dossiersrejetes.col-datecreation' | translate }}</th>
+              <th scope="col">{{ 'stats.dossiersrejetes.col-datecloture' | translate }}</th>
+              <th scope="col">{{ 'stats.dossiersrejetes.col-etatLib' | translate }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngIf="listReclamenAnnulees.length === 0">
+              <td colspan="6">
+                <div class="d-flex justify-content-center">
+                  <img src="./assets/img/icons/no_data.png" alt="No data available" width="100" height="100" />
+                </div>
+                <div class="d-flex justify-content-center">
+                  <strong>{{'lbl_no_data'| translate }}</strong>
+                </div>
+              </td>
+            </tr>
+            <tr *ngFor="let recAnnulees of listReclamenAnnulees ">
+    <!--           <th scope="row">
+                <div class="media align-items-center">
+                  <div class="media-body">
+                    <span class="mb-0 text-sm">{{ recAnnulees.idBase }}</span>
+                  </div>
+                </div>
+              </th> -->
+              <td>
+                {{ recAnnulees.numero }}
+              </td>
+              <td>
+                {{ recAnnulees.contrat }}
+              </td>
+              <td>
+                {{ recAnnulees.type }}
+              </td>
+              <td>
+                {{ recAnnulees.datecreation }}
+              </td>
+              <td>
+                {{ recAnnulees.datecloture }}
+              </td>
+              <td>
+                {{ recAnnulees.commentaire }}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Table  listReclamenAnnulees -->

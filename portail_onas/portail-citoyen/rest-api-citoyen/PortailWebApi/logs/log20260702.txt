@@ -1,0 +1,1200 @@
+2026-07-02 12:12:38.291 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-02 12:14:03.099 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - -
+2026-07-02 12:14:03.184 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-07-02 12:14:03.245 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:03.257 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - - - 204 - - 170.5568ms
+2026-07-02 12:14:03.271 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 53
+2026-07-02 12:14:03.286 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:03.300 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 12:14:03.363 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:14:07.712 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType9`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-07-02 12:14:07.794 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)" in 4412.5348ms
+2026-07-02 12:14:07.795 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 12:14:07.796 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 53 - 200 - application/json;+charset=utf-8 4525.0045ms
+2026-07-02 12:14:42.216 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - -
+2026-07-02 12:14:42.220 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.220 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - - - 204 - - 4.6988ms
+2026-07-02 12:14:42.222 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 53
+2026-07-02 12:14:42.222 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.222 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 12:14:42.223 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:14:42.516 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType7`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Utilisateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:14:42.574 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)" in 350.3348ms
+2026-07-02 12:14:42.574 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 12:14:42.574 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 53 - 200 - application/json;+charset=utf-8 352.1630ms
+2026-07-02 12:14:42.719 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:14:42.720 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.721 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 1.2566ms
+2026-07-02 12:14:42.725 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 12:14:42.725 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.726 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 0.8205ms
+2026-07-02 12:14:42.726 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 12:14:42.726 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:14:42.729 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:14:42.731 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 12:14:42.732 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.732 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 1.3726ms
+2026-07-02 12:14:42.733 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:14:42.734 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:14:42.734 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.735 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 8.7279ms
+2026-07-02 12:14:42.736 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.736 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.736 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 2.6333ms
+2026-07-02 12:14:42.736 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.736 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 2.1729ms
+2026-07-02 12:14:42.736 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 7.1325ms
+2026-07-02 12:14:42.736 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.736 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 12:14:42.737 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 10.5248ms
+2026-07-02 12:14:42.738 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 12:14:42.738 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 12:14:42.738 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:14:42.739 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:14:42.740 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:14:42.852 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.852 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.854 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.855 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.855 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.856 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.860 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:14:42.860 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 12:14:42.860 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:14:42.860 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 12:14:42.860 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:14:42.860 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 12:14:42.862 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 12:14:42.863 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:14:42.862 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:14:42.863 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:14:42.863 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 12:14:42.863 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 12:14:42.885 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:14:42.889 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 26.1844ms
+2026-07-02 12:14:42.889 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:14:42.890 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 151.1252ms
+2026-07-02 12:14:42.891 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:14:42.891 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.892 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:14:42.893 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:14:42.910 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:14:42.911 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 47.2505ms
+2026-07-02 12:14:42.911 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 12:14:42.911 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 173.0708ms
+2026-07-02 12:14:42.913 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:14:42.915 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 52.4064ms
+2026-07-02 12:14:42.915 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 12:14:42.915 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 178.7941ms
+2026-07-02 12:14:42.916 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:14:42.916 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 23.0946ms
+2026-07-02 12:14:42.916 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:14:42.916 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 25.7303ms
+2026-07-02 12:14:42.977 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:14:42.982 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 119.2976ms
+2026-07-02 12:14:42.982 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:14:42.983 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 244.0264ms
+2026-07-02 12:14:42.984 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:14:42.984 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:42.985 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:14:42.985 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:14:43.030 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:14:43.030 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 45.3105ms
+2026-07-02 12:14:43.030 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:14:43.031 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 47.0467ms
+2026-07-02 12:14:45.983 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:14:46.037 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 3173.9174ms
+2026-07-02 12:14:46.037 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 12:14:46.037 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 3299.5636ms
+2026-07-02 12:14:48.040 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 12:14:48.056 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 5193.1026ms
+2026-07-02 12:14:48.056 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:14:48.056 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 5316.5191ms
+2026-07-02 12:14:48.059 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:14:48.060 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:14:48.061 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:14:48.061 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:14:51.035 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 12:14:51.035 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 2974.3761ms
+2026-07-02 12:14:51.036 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:14:51.036 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 2976.8289ms
+2026-07-02 12:15:26.437 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/modifmpd - -
+2026-07-02 12:15:26.437 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:26.438 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/modifmpd - - - 204 - - 1.2307ms
+2026-07-02 12:15:26.440 +01:00 [Information] Request starting HTTP/1.1 PUT http://localhost:50640/api/utilisateur/modifmpd application/json 794
+2026-07-02 12:15:26.441 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:26.441 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.ModifMdp (PortailWebApi)"'
+2026-07-02 12:15:26.445 +01:00 [Information] Route matched with "{action = \"ModifMdp\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ModifMdp(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:15:26.641 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType12`1[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-07-02 12:15:26.655 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.ModifMdp (PortailWebApi)" in 209.2214ms
+2026-07-02 12:15:26.655 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.ModifMdp (PortailWebApi)"'
+2026-07-02 12:15:26.656 +01:00 [Information] Request finished HTTP/1.1 PUT http://localhost:50640/api/utilisateur/modifmpd application/json 794 - 200 - application/json;+charset=utf-8 215.9808ms
+2026-07-02 12:15:40.708 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - -
+2026-07-02 12:15:40.708 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.709 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - - - 204 - - 0.6804ms
+2026-07-02 12:15:40.711 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 55
+2026-07-02 12:15:40.712 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.712 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 12:15:40.712 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:15:40.736 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType7`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Utilisateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:15:40.736 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)" in 24.1833ms
+2026-07-02 12:15:40.737 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 12:15:40.737 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 55 - 200 - application/json;+charset=utf-8 25.6080ms
+2026-07-02 12:15:40.759 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:15:40.759 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.759 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 12:15:40.759 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.4871ms
+2026-07-02 12:15:40.759 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.759 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 0.3775ms
+2026-07-02 12:15:40.760 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:15:40.760 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:15:40.760 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 12:15:40.760 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.760 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.760 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.5881ms
+2026-07-02 12:15:40.760 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.761 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:15:40.761 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:15:40.762 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 12:15:40.762 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.763 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 3.1736ms
+2026-07-02 12:15:40.763 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 12:15:40.764 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 12:15:40.764 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 12:15:40.764 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:15:40.764 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.764 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:15:40.764 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.764 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 0.7234ms
+2026-07-02 12:15:40.764 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:15:40.764 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.764 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.5933ms
+2026-07-02 12:15:40.764 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.765 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.7304ms
+2026-07-02 12:15:40.765 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.4153ms
+2026-07-02 12:15:40.766 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:15:40.766 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:15:40.767 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 2.8472ms
+2026-07-02 12:15:40.767 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.767 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 12:15:40.767 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 12:15:40.767 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 5.6671ms
+2026-07-02 12:15:40.767 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 12:15:40.767 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.5663ms
+2026-07-02 12:15:40.767 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:15:40.768 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.768 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.768 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.768 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 12:15:40.768 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 12:15:40.768 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 12:15:40.768 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:15:40.768 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:15:40.768 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 12:15:40.769 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:15:40.769 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.769 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:15:40.769 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:15:40.771 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:15:40.771 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 2.481ms
+2026-07-02 12:15:40.771 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 12:15:40.771 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 3.8964ms
+2026-07-02 12:15:40.771 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:15:40.771 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 1.7525ms
+2026-07-02 12:15:40.771 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:15:40.772 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 3.3233ms
+2026-07-02 12:15:40.773 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:15:40.773 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.774 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:15:40.774 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:15:40.775 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:15:40.775 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 1.4758ms
+2026-07-02 12:15:40.775 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:15:40.776 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 2.6835ms
+2026-07-02 12:15:40.781 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:15:40.781 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 12.3016ms
+2026-07-02 12:15:40.781 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:15:40.781 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 13.8729ms
+2026-07-02 12:15:40.782 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:15:40.783 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:40.783 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:15:40.784 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:15:40.793 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:15:40.793 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 9.1864ms
+2026-07-02 12:15:40.793 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:15:40.793 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 10.5673ms
+2026-07-02 12:15:42.314 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:15:42.316 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 1546.9045ms
+2026-07-02 12:15:42.316 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 12:15:42.316 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 1549.4427ms
+2026-07-02 12:15:43.952 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 12:15:43.953 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 3191.1316ms
+2026-07-02 12:15:43.953 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:15:43.953 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 3193.2735ms
+2026-07-02 12:15:43.957 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:15:43.959 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:15:43.960 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:15:43.961 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:15:47.676 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 12:15:47.676 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 3714.9053ms
+2026-07-02 12:15:47.676 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:15:47.676 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 3719.2690ms
+2026-07-02 12:25:29.141 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:25:29.141 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.142 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 12:25:29.142 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.142 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.7661ms
+2026-07-02 12:25:29.142 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 0.1865ms
+2026-07-02 12:25:29.143 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:25:29.143 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.143 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.2014ms
+2026-07-02 12:25:29.143 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:25:29.143 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 12:25:29.143 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.144 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 12:25:29.144 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.144 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.144 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:25:29.144 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 0.2766ms
+2026-07-02 12:25:29.144 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 12:25:29.144 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:25:29.144 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 12:25:29.145 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 12:25:29.145 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.145 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 0.2548ms
+2026-07-02 12:25:29.145 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:25:29.145 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:25:29.146 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.146 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 1.3758ms
+2026-07-02 12:25:29.146 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.1805ms
+2026-07-02 12:25:29.146 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 12:25:29.146 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 2.4543ms
+2026-07-02 12:25:29.146 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 12:25:29.146 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.146 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 12:25:29.146 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 12:25:29.146 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 12:25:29.147 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.147 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:25:29.147 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 12:25:29.147 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.147 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 12:25:29.147 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.3236ms
+2026-07-02 12:25:29.148 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:25:29.148 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.148 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:25:29.148 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:25:29.148 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:25:29.148 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.148 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:25:29.149 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.7245ms
+2026-07-02 12:25:29.149 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:25:29.149 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 2.03ms
+2026-07-02 12:25:29.149 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 12:25:29.149 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.149 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 3.0299ms
+2026-07-02 12:25:29.150 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:25:29.150 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:25:29.151 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:25:29.152 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 1.9773ms
+2026-07-02 12:25:29.152 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:25:29.152 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 3.0343ms
+2026-07-02 12:25:29.153 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 12:25:29.153 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.154 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:25:29.154 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:25:29.155 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:25:29.156 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 1.8036ms
+2026-07-02 12:25:29.156 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 12:25:29.156 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 2.9048ms
+2026-07-02 12:25:29.157 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:25:29.158 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 9.3568ms
+2026-07-02 12:25:29.158 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:25:29.158 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 10.3531ms
+2026-07-02 12:25:29.159 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 12:25:29.159 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:29.159 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:25:29.160 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 12:25:29.167 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:25:29.167 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 7.2504ms
+2026-07-02 12:25:29.167 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 12:25:29.167 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 8.1698ms
+2026-07-02 12:25:30.810 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:25:30.811 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 1664.563ms
+2026-07-02 12:25:30.811 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 12:25:30.811 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 1665.5230ms
+2026-07-02 12:25:32.144 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 12:25:32.145 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 3000.76ms
+2026-07-02 12:25:32.145 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:25:32.145 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 3002.0412ms
+2026-07-02 12:25:32.147 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:25:32.147 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:25:32.148 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:25:32.148 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:25:35.207 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 12:25:35.208 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 3059.053ms
+2026-07-02 12:25:35.208 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:25:35.208 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 3060.7780ms
+2026-07-02 12:28:13.889 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/addbranchement - -
+2026-07-02 12:28:13.890 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:28:13.890 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/addbranchement - - - 204 - - 0.4624ms
+2026-07-02 12:28:13.892 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/addbranchement application/json 41
+2026-07-02 12:28:13.893 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:28:13.893 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)"'
+2026-07-02 12:28:13.896 +01:00 [Information] Route matched with "{action = \"AddBranchement\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult AddBranchement(ObjetMetier.HistoRoleClient)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:28:18.289 +01:00 [Error] Numéro du client/contrat saisi est erronné
+System.Exception: Numéro du client/contrat saisi est erronné
+   at GestionMetier.GestionUtilisateur.AddContrat(HistoRoleClient histoRoleClient) in C:\ARABSOFT\portail_onas\portail-citoyen\rest-api-citoyen\GestionMetier\GestionUtilisateur.cs:line 173
+   at PortailWebApi.Controllers.UtilisateurController.AddBranchement(HistoRoleClient histoRoleClient) in C:\ARABSOFT\portail_onas\portail-citoyen\rest-api-citoyen\PortailWebApi\Controllers\UtilisateurController.cs:line 158
+2026-07-02 12:28:18.292 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType11`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-07-02 12:28:18.296 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)" in 4399.3772ms
+2026-07-02 12:28:18.296 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)"'
+2026-07-02 12:28:18.296 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/addbranchement application/json 41 - 200 - application/json;+charset=utf-8 4404.5568ms
+2026-07-02 12:28:32.419 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/addbranchement - -
+2026-07-02 12:28:32.419 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:28:32.420 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/addbranchement - - - 204 - - 0.5010ms
+2026-07-02 12:28:32.421 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/addbranchement application/json 42
+2026-07-02 12:28:32.422 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:28:32.422 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)"'
+2026-07-02 12:28:32.422 +01:00 [Information] Route matched with "{action = \"AddBranchement\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult AddBranchement(ObjetMetier.HistoRoleClient)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:28:32.661 +01:00 [Error] ORA-02291: violation de contrainte d'intégrité (GMF_CRM.PRTUSERPDL_PRTUSER_FK1) - clé parent introuvable
+ORA-06512: à "GMF_CRM.PK_PRTUSERPDL", ligne 44
+ORA-06512: à ligne 1
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-02291: violation de contrainte d'intégrité (GMF_CRM.PRTUSERPDL_PRTUSER_FK1) - clé parent introuvable
+ORA-06512: à "GMF_CRM.PK_PRTUSERPDL", ligne 44
+ORA-06512: à ligne 1
+   at GestionMetier.GestionUtilisateur.AddContrat(HistoRoleClient histoRoleClient) in C:\ARABSOFT\portail_onas\portail-citoyen\rest-api-citoyen\GestionMetier\GestionUtilisateur.cs:line 199
+   at PortailWebApi.Controllers.UtilisateurController.AddBranchement(HistoRoleClient histoRoleClient) in C:\ARABSOFT\portail_onas\portail-citoyen\rest-api-citoyen\PortailWebApi\Controllers\UtilisateurController.cs:line 158
+2026-07-02 12:28:32.662 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType11`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-07-02 12:28:32.662 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)" in 240.0971ms
+2026-07-02 12:28:32.662 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)"'
+2026-07-02 12:28:32.663 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/addbranchement application/json 42 - 200 - application/json;+charset=utf-8 241.5525ms
+2026-07-02 12:28:47.403 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/enleverbranchement - -
+2026-07-02 12:28:47.404 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:28:47.404 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/enleverbranchement - - - 204 - - 0.6337ms
+2026-07-02 12:28:47.405 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/enleverbranchement application/json 560
+2026-07-02 12:28:47.406 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:28:47.406 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.EnleverBranchement (PortailWebApi)"'
+2026-07-02 12:28:47.408 +01:00 [Information] Route matched with "{action = \"EnleverBranchement\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult EnleverBranchement(ObjetMetier.HistoRoleClient)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:28:54.116 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType10`1[[ObjetMetier.Utilisateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:28:54.118 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.EnleverBranchement (PortailWebApi)" in 6710.442ms
+2026-07-02 12:28:54.119 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.EnleverBranchement (PortailWebApi)"'
+2026-07-02 12:28:54.119 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/enleverbranchement application/json 560 - 200 - application/json;+charset=utf-8 6713.6899ms
+2026-07-02 12:28:54.124 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:28:54.124 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:28:54.124 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.6078ms
+2026-07-02 12:28:54.126 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:28:54.128 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:28:54.128 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:28:54.128 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:28:57.311 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 12:28:57.311 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 3182.5675ms
+2026-07-02 12:28:57.311 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:28:57.311 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 3184.6504ms
+2026-07-02 12:29:06.086 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/enleverbranchement - -
+2026-07-02 12:29:06.086 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:29:06.086 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/enleverbranchement - - - 204 - - 0.3014ms
+2026-07-02 12:29:06.090 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/enleverbranchement application/json 615
+2026-07-02 12:29:06.091 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:29:06.091 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.EnleverBranchement (PortailWebApi)"'
+2026-07-02 12:29:06.091 +01:00 [Information] Route matched with "{action = \"EnleverBranchement\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult EnleverBranchement(ObjetMetier.HistoRoleClient)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:29:12.548 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType10`1[[ObjetMetier.Utilisateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 12:29:12.548 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.EnleverBranchement (PortailWebApi)" in 6456.5411ms
+2026-07-02 12:29:12.548 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.EnleverBranchement (PortailWebApi)"'
+2026-07-02 12:29:12.548 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/enleverbranchement application/json 615 - 200 - application/json;+charset=utf-8 6458.2548ms
+2026-07-02 12:29:12.552 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:29:12.552 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:29:12.552 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.5083ms
+2026-07-02 12:29:12.553 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 12:29:12.554 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:29:12.554 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:29:12.554 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:29:15.790 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 12:29:15.790 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 3235.9533ms
+2026-07-02 12:29:15.790 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 12:29:15.790 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 3236.7601ms
+2026-07-02 12:30:08.787 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/addbranchement - -
+2026-07-02 12:30:08.788 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:30:08.788 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/addbranchement - - - 204 - - 0.7292ms
+2026-07-02 12:30:08.790 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/addbranchement application/json 42
+2026-07-02 12:30:08.791 +01:00 [Information] CORS policy execution successful.
+2026-07-02 12:30:08.791 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)"'
+2026-07-02 12:30:08.792 +01:00 [Information] Route matched with "{action = \"AddBranchement\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult AddBranchement(ObjetMetier.HistoRoleClient)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 12:30:08.809 +01:00 [Error] ORA-02291: violation de contrainte d'intégrité (GMF_CRM.PRTUSERPDL_PRTUSER_FK1) - clé parent introuvable
+ORA-06512: à "GMF_CRM.PK_PRTUSERPDL", ligne 44
+ORA-06512: à ligne 1
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-02291: violation de contrainte d'intégrité (GMF_CRM.PRTUSERPDL_PRTUSER_FK1) - clé parent introuvable
+ORA-06512: à "GMF_CRM.PK_PRTUSERPDL", ligne 44
+ORA-06512: à ligne 1
+   at GestionMetier.GestionUtilisateur.AddContrat(HistoRoleClient histoRoleClient) in C:\ARABSOFT\portail_onas\portail-citoyen\rest-api-citoyen\GestionMetier\GestionUtilisateur.cs:line 199
+   at PortailWebApi.Controllers.UtilisateurController.AddBranchement(HistoRoleClient histoRoleClient) in C:\ARABSOFT\portail_onas\portail-citoyen\rest-api-citoyen\PortailWebApi\Controllers\UtilisateurController.cs:line 158
+2026-07-02 12:30:08.810 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType11`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-07-02 12:30:08.810 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)" in 18.0244ms
+2026-07-02 12:30:08.810 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.AddBranchement (PortailWebApi)"'
+2026-07-02 12:30:08.810 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/addbranchement application/json 42 - 200 - application/json;+charset=utf-8 20.3076ms
+2026-07-02 20:00:03.444 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-02 20:00:03.874 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:00:03.908 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:00:03.912 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:00:03.943 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-07-02 20:00:03.967 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:03.967 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:03.967 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:03.974 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 65.4582ms
+2026-07-02 20:00:03.974 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 61.1975ms
+2026-07-02 20:00:03.974 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 104.8592ms
+2026-07-02 20:00:03.982 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:00:03.982 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:00:04.168 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-07-02 20:00:04.168 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-07-02 20:00:04.174 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'."
+2026-07-02 20:00:04.174 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'."
+2026-07-02 20:00:04.178 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:04.178 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:04.181 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-07-02 20:00:04.181 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-07-02 20:00:04.187 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-07-02 20:00:04.187 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-07-02 20:00:04.188 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 401 0 - 206.4181ms
+2026-07-02 20:00:04.188 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 401 0 - 206.4169ms
+2026-07-02 20:00:20.690 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - -
+2026-07-02 20:00:20.690 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:20.691 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - - - 204 - - 0.5103ms
+2026-07-02 20:00:20.692 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 55
+2026-07-02 20:00:20.694 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:20.700 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 20:00:20.724 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:00:21.079 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType9`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-07-02 20:00:21.102 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)" in 371.739ms
+2026-07-02 20:00:21.102 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 20:00:21.102 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 55 - 200 - application/json;+charset=utf-8 410.0041ms
+2026-07-02 20:00:29.112 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/mdpoublie - -
+2026-07-02 20:00:29.112 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:29.113 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/mdpoublie - - - 204 - - 0.6209ms
+2026-07-02 20:00:29.114 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/mdpoublie application/json 36
+2026-07-02 20:00:29.114 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:00:29.115 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.MotPasseOublieeAsync (PortailWebApi)"'
+2026-07-02 20:00:29.116 +01:00 [Information] Route matched with "{action = \"MotPasseOubliee\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult MotPasseOublieeAsync(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:00:32.875 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType12`1[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-07-02 20:00:32.880 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.MotPasseOublieeAsync (PortailWebApi)" in 3763.0741ms
+2026-07-02 20:00:32.880 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.MotPasseOublieeAsync (PortailWebApi)"'
+2026-07-02 20:00:32.880 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/mdpoublie application/json 36 - 200 - application/json;+charset=utf-8 3765.4977ms
+2026-07-02 20:01:42.483 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/changempd - -
+2026-07-02 20:01:42.484 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:42.485 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/changempd - - - 204 - - 1.4495ms
+2026-07-02 20:01:42.489 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/changempd application/json 131
+2026-07-02 20:01:42.489 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:42.490 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.ChangeMdp (PortailWebApi)"'
+2026-07-02 20:01:42.497 +01:00 [Information] Route matched with "{action = \"ChangeMdp\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ChangeMdp(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:01:42.567 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType12`1[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-07-02 20:01:42.568 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.ChangeMdp (PortailWebApi)" in 70.1616ms
+2026-07-02 20:01:42.568 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.ChangeMdp (PortailWebApi)"'
+2026-07-02 20:01:42.568 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/changempd application/json 131 - 200 - application/json;+charset=utf-8 80.2536ms
+2026-07-02 20:01:52.589 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - -
+2026-07-02 20:01:52.589 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.590 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - - - 204 - - 1.1364ms
+2026-07-02 20:01:52.593 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 55
+2026-07-02 20:01:52.593 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.594 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 20:01:52.594 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Utilisateur)" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:01:52.709 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType7`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Utilisateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:01:52.804 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)" in 209.433ms
+2026-07-02 20:01:52.804 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.Authentification (PortailWebApi)"'
+2026-07-02 20:01:52.805 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 55 - 200 - application/json;+charset=utf-8 212.2142ms
+2026-07-02 20:01:52.960 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:01:52.961 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.961 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 1.1227ms
+2026-07-02 20:01:52.962 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:01:52.963 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.964 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:01:52.964 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 1.9801ms
+2026-07-02 20:01:52.966 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:01:52.967 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:01:52.967 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.967 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 1.2161ms
+2026-07-02 20:01:52.968 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.975 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:01:52.976 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 9.0505ms
+2026-07-02 20:01:52.976 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.977 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:01:52.977 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.977 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.7878ms
+2026-07-02 20:01:52.977 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 1.2644ms
+2026-07-02 20:01:52.978 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:01:52.978 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:01:52.979 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:01:52.979 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.979 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:01:52.980 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 1.3251ms
+2026-07-02 20:01:52.982 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:01:52.985 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:01:52.986 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:52.986 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 1.1479ms
+2026-07-02 20:01:52.988 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:01:53.017 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.017 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.017 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.017 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.020 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.021 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:01:53.021 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:01:53.021 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:01:53.021 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:01:53.021 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.021 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:01:53.023 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:01:53.024 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 20:01:53.025 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 20:01:53.025 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:01:53.025 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:01:53.025 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:01:53.025 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 20:01:53.054 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:01:53.065 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 40.2558ms
+2026-07-02 20:01:53.065 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:01:53.066 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 87.0219ms
+2026-07-02 20:01:53.111 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:01:53.115 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 90.8557ms
+2026-07-02 20:01:53.115 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:01:53.115 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 136.1575ms
+2026-07-02 20:01:53.116 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:01:53.119 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 93.7319ms
+2026-07-02 20:01:53.119 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:01:53.119 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 137.6001ms
+2026-07-02 20:01:53.120 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:01:53.121 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.122 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:01:53.122 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:01:53.126 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:01:53.127 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 4.4183ms
+2026-07-02 20:01:53.127 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:01:53.127 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 7.0486ms
+2026-07-02 20:01:53.130 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:01:53.147 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 121.7508ms
+2026-07-02 20:01:53.148 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:01:53.148 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 169.9924ms
+2026-07-02 20:01:53.176 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:01:53.183 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 158.0024ms
+2026-07-02 20:01:53.184 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:01:53.184 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 195.7983ms
+2026-07-02 20:01:53.185 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:01:53.186 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.187 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:01:53.187 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:01:53.194 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:01:53.195 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 7.3486ms
+2026-07-02 20:01:53.195 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:01:53.195 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 9.9331ms
+2026-07-02 20:01:53.218 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:01:53.239 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 213.9781ms
+2026-07-02 20:01:53.239 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:01:53.239 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 275.4349ms
+2026-07-02 20:01:53.241 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:01:53.242 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:01:53.242 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:01:53.243 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:01:53.253 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:01:53.254 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 10.9065ms
+2026-07-02 20:01:53.254 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:01:53.254 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 13.2579ms
+2026-07-02 20:07:14.501 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:07:14.501 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.501 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.6046ms
+2026-07-02 20:07:14.503 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:07:14.503 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.503 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 0.3620ms
+2026-07-02 20:07:14.504 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:07:14.504 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.505 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:07:14.505 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:07:14.505 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:07:14.505 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.505 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:07:14.506 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 20:07:14.508 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:14.508 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 2.2932ms
+2026-07-02 20:07:14.508 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:07:14.508 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 3.3004ms
+2026-07-02 20:07:14.509 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:07:14.509 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.509 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 0.5491ms
+2026-07-02 20:07:14.512 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:07:14.513 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.513 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 0.5784ms
+2026-07-02 20:07:14.513 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:07:14.513 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:07:14.513 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 8.1231ms
+2026-07-02 20:07:14.513 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:07:14.513 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.513 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 9.4045ms
+2026-07-02 20:07:14.513 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.4476ms
+2026-07-02 20:07:14.514 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:07:14.514 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.515 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:07:14.515 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 20:07:14.515 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:07:14.515 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.515 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.2903ms
+2026-07-02 20:07:14.517 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:07:14.517 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:14.517 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.517 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 2.0773ms
+2026-07-02 20:07:14.517 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:07:14.517 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:07:14.517 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 3.1891ms
+2026-07-02 20:07:14.517 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 20:07:14.517 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:07:14.518 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.518 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:07:14.518 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:07:14.518 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:07:14.519 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.519 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:14.519 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 1.41ms
+2026-07-02 20:07:14.519 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:07:14.519 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:07:14.519 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 2.3205ms
+2026-07-02 20:07:14.519 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:07:14.519 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:07:14.520 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.520 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:07:14.520 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:07:14.520 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:14.521 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 1.7744ms
+2026-07-02 20:07:14.521 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:07:14.521 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:14.521 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 2.5849ms
+2026-07-02 20:07:14.521 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 1.0307ms
+2026-07-02 20:07:14.521 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:07:14.521 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 1.6940ms
+2026-07-02 20:07:14.522 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:07:14.522 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 3.9099ms
+2026-07-02 20:07:14.522 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:07:14.522 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 4.9742ms
+2026-07-02 20:07:14.524 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:07:14.524 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:07:14.524 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.525 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:14.525 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:07:14.525 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:07:14.525 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:07:14.525 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:07:14.527 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:14.527 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 1.94ms
+2026-07-02 20:07:14.527 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:07:14.527 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 3.0524ms
+2026-07-02 20:07:14.528 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:14.528 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 2.991ms
+2026-07-02 20:07:14.528 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:07:14.528 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 4.3547ms
+2026-07-02 20:07:19.338 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:07:19.338 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:19.339 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:07:19.339 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:07:19.346 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:07:19.347 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 7.3448ms
+2026-07-02 20:07:19.347 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:07:19.347 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 9.3571ms
+2026-07-02 20:07:25.178 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:07:25.179 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:25.179 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 1.1418ms
+2026-07-02 20:07:25.180 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:07:25.180 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:25.181 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.9060ms
+2026-07-02 20:07:25.181 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:07:25.182 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:25.182 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 1.0295ms
+2026-07-02 20:07:25.186 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:07:25.186 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:07:25.187 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:07:25.187 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:25.188 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:25.188 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:07:25.188 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:07:25.188 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:07:25.189 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:07:25.189 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 20:07:25.189 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:07:25.190 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:07:25.194 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:25.194 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:25.195 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:07:25.195 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 5.284ms
+2026-07-02 20:07:25.196 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:07:25.196 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 6.8474ms
+2026-07-02 20:07:25.196 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:07:25.196 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 6.3191ms
+2026-07-02 20:07:25.196 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 10.5635ms
+2026-07-02 20:07:25.196 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 9.1139ms
+2026-07-02 20:07:25.197 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:07:25.197 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 11.2152ms
+2026-07-02 20:08:46.302 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:08:46.302 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.303 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.6612ms
+2026-07-02 20:08:46.303 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:08:46.303 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.303 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.5503ms
+2026-07-02 20:08:46.303 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:08:46.304 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.304 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 0.5512ms
+2026-07-02 20:08:46.307 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:08:46.308 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:08:46.308 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.308 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:08:46.308 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.309 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:08:46.309 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.309 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 1.0324ms
+2026-07-02 20:08:46.309 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:08:46.309 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:08:46.309 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:08:46.310 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.310 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 1.0618ms
+2026-07-02 20:08:46.310 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 20:08:46.313 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:08:46.313 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.314 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 1.0318ms
+2026-07-02 20:08:46.315 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:08:46.315 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:08:46.315 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.315 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:46.316 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.9576ms
+2026-07-02 20:08:46.317 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.319 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:08:46.319 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 20:08:46.320 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:08:46.321 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.321 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 1.0790ms
+2026-07-02 20:08:46.322 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 11.029ms
+2026-07-02 20:08:46.322 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:08:46.322 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 14.1579ms
+2026-07-02 20:08:46.323 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:08:46.324 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 14.4842ms
+2026-07-02 20:08:46.324 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:08:46.324 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:08:46.325 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.325 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 17.3125ms
+2026-07-02 20:08:46.325 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:08:46.326 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:08:46.326 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:46.326 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:08:46.326 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.326 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 6.6456ms
+2026-07-02 20:08:46.327 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:08:46.327 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:08:46.327 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 12.1675ms
+2026-07-02 20:08:46.328 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 20:08:46.328 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:08:46.329 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.329 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:08:46.329 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:08:46.330 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:46.330 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:08:46.330 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 3.9363ms
+2026-07-02 20:08:46.330 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:08:46.331 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 7.0344ms
+2026-07-02 20:08:46.331 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.331 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:46.331 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:08:46.332 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 3.9556ms
+2026-07-02 20:08:46.332 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:08:46.332 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:08:46.332 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 7.0022ms
+2026-07-02 20:08:46.334 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:08:46.335 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.335 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:46.335 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:08:46.336 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:08:46.336 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 6.3543ms
+2026-07-02 20:08:46.337 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:08:46.337 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 9.1829ms
+2026-07-02 20:08:46.339 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:08:46.339 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:46.340 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 3.55ms
+2026-07-02 20:08:46.340 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:08:46.340 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 6.5111ms
+2026-07-02 20:08:46.340 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:46.341 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:08:46.341 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:08:46.345 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:08:46.346 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 13.2569ms
+2026-07-02 20:08:46.346 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:08:46.346 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 16.0704ms
+2026-07-02 20:08:46.347 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:46.347 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 5.6023ms
+2026-07-02 20:08:46.347 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:08:46.348 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 8.0574ms
+2026-07-02 20:08:59.862 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:08:59.862 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.863 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:08:59.863 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 1.0414ms
+2026-07-02 20:08:59.863 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.863 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 0.5573ms
+2026-07-02 20:08:59.863 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:08:59.863 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.864 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.6034ms
+2026-07-02 20:08:59.864 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:08:59.864 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:08:59.865 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:08:59.865 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.865 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.866 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:08:59.866 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:08:59.865 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.866 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 0.9103ms
+2026-07-02 20:08:59.866 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:08:59.866 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.866 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:08:59.866 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:08:59.867 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.867 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 20:08:59.867 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:08:59.867 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.868 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.5331ms
+2026-07-02 20:08:59.869 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:08:59.869 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.869 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:08:59.870 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 20:08:59.871 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 5.5701ms
+2026-07-02 20:08:59.871 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:08:59.872 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.872 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:59.872 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.5905ms
+2026-07-02 20:08:59.873 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 5.4114ms
+2026-07-02 20:08:59.873 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:08:59.873 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:08:59.873 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:08:59.874 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:08:59.874 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.874 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 7.8374ms
+2026-07-02 20:08:59.874 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:08:59.874 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 9.9503ms
+2026-07-02 20:08:59.874 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:08:59.873 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 8.8336ms
+2026-07-02 20:08:59.873 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:59.874 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 7.5162ms
+2026-07-02 20:08:59.875 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 5.2673ms
+2026-07-02 20:08:59.875 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:08:59.874 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.876 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:08:59.875 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:08:59.876 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.875 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:08:59.876 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.6894ms
+2026-07-02 20:08:59.875 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 6.9223ms
+2026-07-02 20:08:59.876 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.876 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:08:59.877 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:08:59.877 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.877 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 20:08:59.877 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:08:59.877 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:08:59.877 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:08:59.878 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:08:59.879 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:59.880 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:59.880 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 2.0796ms
+2026-07-02 20:08:59.880 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 2.8433ms
+2026-07-02 20:08:59.880 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:08:59.880 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:59.880 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:08:59.880 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 7.1037ms
+2026-07-02 20:08:59.881 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 5.5042ms
+2026-07-02 20:08:59.880 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 4.6361ms
+2026-07-02 20:08:59.881 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:08:59.881 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 7.9417ms
+2026-07-02 20:08:59.882 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:08:59.883 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.883 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:08:59.883 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:08:59.884 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:08:59.884 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:08:59.884 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:08:59.885 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:08:59.885 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:08:59.885 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 7.3332ms
+2026-07-02 20:08:59.885 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:59.886 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:08:59.886 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 2.1227ms
+2026-07-02 20:08:59.886 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 9.4037ms
+2026-07-02 20:08:59.886 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:08:59.886 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 3.9954ms
+2026-07-02 20:08:59.888 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:08:59.888 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 3.0948ms
+2026-07-02 20:08:59.888 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:08:59.888 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 5.4455ms
+2026-07-02 20:09:00.556 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:09:00.557 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.558 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:09:00.559 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:09:00.562 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:09:00.563 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.564 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:09:00.565 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 20:09:00.567 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:09:00.568 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.568 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:09:00.569 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:00.569 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 20:09:00.569 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:09:00.569 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 4.0894ms
+2026-07-02 20:09:00.569 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:09:00.570 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 8.2031ms
+2026-07-02 20:09:00.570 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.570 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:09:00.571 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 20:09:00.573 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:00.573 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:09:00.573 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:09:00.574 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:00.574 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 4.4096ms
+2026-07-02 20:09:00.574 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 15.3859ms
+2026-07-02 20:09:00.574 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:09:00.574 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:09:00.574 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.575 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 7.4518ms
+2026-07-02 20:09:00.575 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 18.4612ms
+2026-07-02 20:09:00.574 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 3.1358ms
+2026-07-02 20:09:00.575 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:09:00.575 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:09:00.575 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:09:00.575 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 6.3371ms
+2026-07-02 20:09:00.577 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.577 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:09:00.579 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:09:00.577 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:09:00.580 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.580 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:09:00.582 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:09:00.582 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:09:00.584 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:00.584 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:00.585 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 7.6397ms
+2026-07-02 20:09:00.585 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 3.5157ms
+2026-07-02 20:09:00.585 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:09:00.585 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:09:00.585 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 12.0408ms
+2026-07-02 20:09:00.585 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 10.1678ms
+2026-07-02 20:09:00.588 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:09:00.589 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:09:00.589 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.589 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:00.589 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:09:00.590 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:09:00.590 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:09:00.590 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:09:00.595 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:00.595 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 4.7399ms
+2026-07-02 20:09:00.596 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:09:00.596 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 7.4430ms
+2026-07-02 20:09:00.597 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:09:00.597 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:00.598 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 14.7965ms
+2026-07-02 20:09:00.598 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 7.4709ms
+2026-07-02 20:09:00.598 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:09:00.598 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:09:00.598 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 19.6797ms
+2026-07-02 20:09:00.598 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 10.2288ms
+2026-07-02 20:09:14.946 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:09:14.946 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.947 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.8987ms
+2026-07-02 20:09:14.947 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:09:14.948 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.948 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 0.7506ms
+2026-07-02 20:09:14.950 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:09:14.950 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:09:14.951 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.951 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.951 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:09:14.951 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:09:14.951 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:09:14.952 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 20:09:14.953 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:09:14.953 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.953 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 0.7882ms
+2026-07-02 20:09:14.954 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:09:14.954 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.954 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 0.4210ms
+2026-07-02 20:09:14.956 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:09:14.957 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.957 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:09:14.958 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 1.9282ms
+2026-07-02 20:09:14.958 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.958 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:09:14.958 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:09:14.958 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.5778ms
+2026-07-02 20:09:14.962 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:09:14.963 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:09:14.963 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.963 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.9950ms
+2026-07-02 20:09:14.963 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.964 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:09:14.964 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:09:14.965 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.965 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.965 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:09:14.965 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:09:14.966 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:09:14.966 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 20:09:14.966 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 14.1655ms
+2026-07-02 20:09:14.966 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:09:14.966 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:09:14.966 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 16.7802ms
+2026-07-02 20:09:14.966 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 20:09:14.967 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.967 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:09:14.967 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:09:14.968 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:14.969 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 17.0556ms
+2026-07-02 20:09:14.969 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:09:14.969 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 19.0071ms
+2026-07-02 20:09:14.970 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:09:14.971 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:14.972 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:14.972 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:14.972 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 6.0613ms
+2026-07-02 20:09:14.972 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 5.6607ms
+2026-07-02 20:09:14.972 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:14.972 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.973 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 5.2765ms
+2026-07-02 20:09:14.972 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:09:14.972 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:09:14.973 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:09:14.972 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 8.3472ms
+2026-07-02 20:09:14.973 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:09:14.973 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:09:14.973 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 7.7263ms
+2026-07-02 20:09:14.973 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:09:14.973 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 15.1614ms
+2026-07-02 20:09:14.973 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 15.1566ms
+2026-07-02 20:09:14.974 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 10.9941ms
+2026-07-02 20:09:14.978 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:09:14.979 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.979 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:09:14.979 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:09:14.979 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:09:14.979 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:09:14.980 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:09:14.980 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:09:14.983 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:14.983 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 2.7609ms
+2026-07-02 20:09:14.983 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:09:14.984 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:09:14.984 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 5.7606ms
+2026-07-02 20:09:14.984 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 4.3485ms
+2026-07-02 20:09:14.984 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:09:14.984 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 6.5008ms
+2026-07-02 20:09:14.985 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:09:14.986 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 12.3317ms
+2026-07-02 20:09:14.986 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:09:14.986 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 16.0547ms
+2026-07-02 20:15:47.187 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:15:47.187 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.187 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 0.4679ms
+2026-07-02 20:15:47.189 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:15:47.189 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.189 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/typeprestation/listall - - - 204 - - 0.1604ms
+2026-07-02 20:15:47.190 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:15:47.190 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.190 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:15:47.190 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:15:47.191 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:15:47.191 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.191 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/facture/listimpbyiduser - - - 204 - - 0.2569ms
+2026-07-02 20:15:47.192 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - -
+2026-07-02 20:15:47.192 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.192 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:15:47.192 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"TypePrestation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "PortailWebApi.Controllers.TypePrestationController" ("PortailWebApi").
+2026-07-02 20:15:47.193 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.TypesPrestation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:15:47.194 +01:00 [Information] Executed action "PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)" in 1.4313ms
+2026-07-02 20:15:47.194 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.TypePrestationController.ListAll (PortailWebApi)"'
+2026-07-02 20:15:47.194 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/typeprestation/listall - - - 200 - application/json;+charset=utf-8 2.0673ms
+2026-07-02 20:15:47.194 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:15:47.194 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.195 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notification/listnotifbyiduser - - - 204 - - 0.7716ms
+2026-07-02 20:15:47.195 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - -
+2026-07-02 20:15:47.195 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.196 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:15:47.196 +01:00 [Information] Route matched with "{action = \"ListImpayeesByUser\", controller = \"Facture\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListImpayeesByUser()" on controller "PortailWebApi.Controllers.FactureController" ("PortailWebApi").
+2026-07-02 20:15:47.198 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:15:47.198 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.199 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.3705ms
+2026-07-02 20:15:47.201 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Facture, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:15:47.202 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:15:47.202 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:15:47.203 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.203 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.203 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listencoursbyuser - - - 204 - - 0.4101ms
+2026-07-02 20:15:47.203 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.5592ms
+2026-07-02 20:15:47.203 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - -
+2026-07-02 20:15:47.203 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:15:47.203 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.204 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.204 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/historeclamation/listannulbyuser - - - 204 - - 0.2245ms
+2026-07-02 20:15:47.204 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:15:47.204 +01:00 [Information] Route matched with "{action = \"ListNotificationByUser\", controller = \"Notification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListNotificationByUser()" on controller "PortailWebApi.Controllers.NotificationController" ("PortailWebApi").
+2026-07-02 20:15:47.205 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:15:47.205 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:15:47.205 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.205 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:15:47.205 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.205 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:15:47.205 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:15:47.205 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Notification, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:15:47.206 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:15:47.206 +01:00 [Information] Executed action "PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)" in 1.5485ms
+2026-07-02 20:15:47.206 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.NotificationController.ListNotificationByUser (PortailWebApi)"'
+2026-07-02 20:15:47.206 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notification/listnotifbyiduser - - - 200 - application/json;+charset=utf-8 2.4956ms
+2026-07-02 20:15:47.206 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:15:47.207 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 0.9498ms
+2026-07-02 20:15:47.207 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:15:47.207 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 1.6675ms
+2026-07-02 20:15:47.207 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:15:47.207 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:15:47.207 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 1.322ms
+2026-07-02 20:15:47.207 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:15:47.207 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 16.3491ms
+2026-07-02 20:15:47.207 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 2.3449ms
+2026-07-02 20:15:47.207 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:15:47.207 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 17.1797ms
+2026-07-02 20:15:47.209 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-02 20:15:47.209 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - -
+2026-07-02 20:15:47.209 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - -
+2026-07-02 20:15:47.209 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.209 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.209 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:15:47.209 +01:00 [Information] CORS policy execution successful.
+2026-07-02 20:15:47.209 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:15:47.209 +01:00 [Information] Route matched with "{action = \"RefreshAccueil\", controller = \"Utilisateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult RefreshAccueil()" on controller "PortailWebApi.Controllers.UtilisateurController" ("PortailWebApi").
+2026-07-02 20:15:47.209 +01:00 [Information] Route matched with "{action = \"ListAnnuleesByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAnnuleesByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:15:47.209 +01:00 [Information] Executing endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:15:47.210 +01:00 [Information] Route matched with "{action = \"ListEnCoursByUser\", controller = \"HistoReclamation\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListEnCoursByUser()" on controller "PortailWebApi.Controllers.HistoReclamationController" ("PortailWebApi").
+2026-07-02 20:15:47.211 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:15:47.211 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)" in 1.5269ms
+2026-07-02 20:15:47.211 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListAnnuleesByUser (PortailWebApi)"'
+2026-07-02 20:15:47.211 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listannulbyuser - - - 200 - application/json;+charset=utf-8 2.4822ms
+2026-07-02 20:15:47.212 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.HistoReclamation, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-07-02 20:15:47.212 +01:00 [Information] Executed action "PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)" in 2.5948ms
+2026-07-02 20:15:47.212 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.HistoReclamationController.ListEnCoursByUser (PortailWebApi)"'
+2026-07-02 20:15:47.212 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/historeclamation/listencoursbyuser - - - 200 - application/json;+charset=utf-8 3.7375ms
+2026-07-02 20:15:47.214 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.Utilisateur"'.
+2026-07-02 20:15:47.214 +01:00 [Information] Executed action "PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)" in 4.6232ms
+2026-07-02 20:15:47.214 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.UtilisateurController.RefreshAccueil (PortailWebApi)"'
+2026-07-02 20:15:47.214 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 200 - application/json;+charset=utf-8 5.6967ms
+2026-07-02 20:15:47.224 +01:00 [Information] Executed action "PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)" in 27.6671ms
+2026-07-02 20:15:47.224 +01:00 [Information] Executed endpoint '"PortailWebApi.Controllers.FactureController.ListImpayeesByUser (PortailWebApi)"'
+2026-07-02 20:15:47.224 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/facture/listimpbyiduser - - - 200 - application/json;+charset=utf-8 28.8446ms

@@ -1,0 +1,284 @@
+/* Global App Shell Background System (Authenticated Pages) */
+:root {
+    --onas-shell-bg-opacity: 1.22;
+    --onas-shell-bg-blur: 3px;
+    --onas-shell-bg-overlay: 0.72;
+    --onas-shell-bg-animation-speed: 60s;
+}
+
+.app-dark {
+    --onas-shell-bg-opacity: 1.12;
+    --onas-shell-bg-blur: 4px;
+    --onas-shell-bg-overlay: 0.85;
+}
+
+.layout-wrapper {
+    position: relative;
+    overflow-x: hidden;
+}
+
+.app-shell-background-layer {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    /* Behind all content including sidebar/topbar if needed, but usually we want it behind main content */
+    pointer-events: none;
+    overflow: hidden;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: -5%;
+        background-image: url('/assets/images/background_onas_blue_green_dashbored.png');
+        background-size: cover;
+        background-position: center;
+        opacity: var(--onas-shell-bg-opacity);
+        filter: blur(var(--onas-shell-bg-blur)) brightness(1.05);
+        animation: shell-bg-subtle-motion var(--onas-shell-bg-animation-speed) ease-in-out infinite alternate;
+        transition: opacity 0.5s ease, filter 0.5s ease;
+
+        @media (prefers-reduced-motion: reduce) {
+            animation: none;
+        }
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        /* Professional Gradient Overlay using ONAS brand colors */
+        background: linear-gradient(135deg,
+                rgba(255, 255, 255, var(--onas-shell-bg-overlay)) 0%,
+                rgba(248, 250, 252, var(--onas-shell-bg-overlay)) 50%,
+                rgba(241, 245, 249, var(--onas-shell-bg-overlay)) 100%);
+        backdrop-filter: blur(1px);
+    }
+
+    .app-dark &::after {
+        background: linear-gradient(135deg,
+                rgba(9, 9, 11, var(--onas-shell-bg-overlay)) 0%,
+                rgba(15, 23, 42, var(--onas-shell-bg-overlay)) 50%,
+                rgba(2, 44, 34, calc(var(--onas-shell-bg-overlay) - 0.1)) 100%);
+    }
+}
+
+@keyframes shell-bg-subtle-motion {
+    0% {
+        transform: scale(1) translate(0, 0);
+    }
+
+    100% {
+        transform: scale(1.08) translate(-1%, -0.5%);
+    }
+}
+
+/* RTL Support for background motion */
+[dir="rtl"] {
+    .app-shell-background-layer::before {
+        animation-name: shell-bg-subtle-motion-rtl;
+    }
+}
+
+@keyframes shell-bg-subtle-motion-rtl {
+    0% {
+        transform: scale(1) translate(0, 0);
+    }
+
+    100% {
+        transform: scale(1.08) translate(1%, -0.5%);
+    }
+}
+
+/* Cleanup dashboard-specific legacy background if needed */
+.dashboard-page-shell {
+    position: relative;
+    /* Remove relative layering that might conflict or duplicate */
+}
+
+.dashboard-bg-layer {
+    display: none;
+    /* Disable the old one */
+}
+
+/* Premium Entrance Animations & Transition Systems */
+.animate-onas-fade-in-slide-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: onas-fade-in-slide-up 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+
+    @media (prefers-reduced-motion: reduce) {
+        opacity: 1;
+        transform: none;
+        animation: none;
+    }
+}
+
+.animate-delay-100 {
+    animation-delay: 10ms;
+}
+
+.animate-delay-200 {
+    animation-delay: 20ms;
+}
+
+.animate-delay-300 {
+    animation-delay: 30ms;
+}
+
+.animate-delay-400 {
+    animation-delay: 40ms;
+}
+
+@keyframes onas-fade-in-slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Premium KPI Card Transitions & Soft Glow Hover Effects */
+.onas-kpi-card {
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+        border-color 0.4s ease,
+        background-color 0.4s ease;
+
+    &:hover {
+        transform: translateY(-6px) scale(1.015);
+    }
+}
+
+/* Specific Glows for Unpaid, Notification, Progress, and Cancelled Cards in Dark & Light Modes */
+.onas-glow-red:hover {
+    border-color: rgba(239, 68, 68, 0.3) !important;
+    box-shadow: 0 15px 30px -10px rgba(239, 68, 68, 0.15),
+        0 0 1px 1px rgba(239, 68, 68, 0.1) !important;
+}
+
+.app-dark .onas-glow-red:hover {
+    border-color: rgba(239, 68, 68, 0.4) !important;
+    box-shadow: 0 15px 35px -10px rgba(239, 68, 68, 0.25),
+        0 0 2px 1px rgba(239, 68, 68, 0.15) !important;
+}
+
+.onas-glow-blue:hover {
+    border-color: rgba(14, 165, 233, 0.3) !important;
+    box-shadow: 0 15px 30px -10px rgba(14, 165, 233, 0.15),
+        0 0 1px 1px rgba(14, 165, 233, 0.1) !important;
+}
+
+.app-dark .onas-glow-blue:hover {
+    border-color: rgba(14, 165, 233, 0.4) !important;
+    box-shadow: 0 15px 35px -10px rgba(14, 165, 233, 0.25),
+        0 0 2px 1px rgba(14, 165, 233, 0.15) !important;
+}
+
+.onas-glow-orange:hover {
+    border-color: rgba(249, 115, 22, 0.3) !important;
+    box-shadow: 0 15px 30px -10px rgba(249, 115, 22, 0.15),
+        0 0 1px 1px rgba(249, 115, 22, 0.1) !important;
+}
+
+.app-dark .onas-glow-orange:hover {
+    border-color: rgba(249, 115, 22, 0.4) !important;
+    box-shadow: 0 15px 35px -10px rgba(249, 115, 22, 0.25),
+        0 0 2px 1px rgba(249, 115, 22, 0.15) !important;
+}
+
+.onas-glow-muted:hover {
+    border-color: rgba(113, 113, 122, 0.3) !important;
+    box-shadow: 0 15px 30px -10px rgba(113, 113, 122, 0.15),
+        0 0 1px 1px rgba(113, 113, 122, 0.1) !important;
+}
+
+.app-dark .onas-glow-muted:hover {
+    border-color: rgba(113, 113, 122, 0.4) !important;
+    box-shadow: 0 15px 35px -10px rgba(113, 113, 122, 0.25),
+        0 0 2px 1px rgba(113, 113, 122, 0.15) !important;
+}
+
+/* Premium Universal Widget Hover System */
+.onas-dashboard-widget {
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+        border-color 0.4s ease;
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.05) !important;
+        border-color: rgba(14, 165, 233, 0.2) !important;
+    }
+
+    .app-dark &:hover {
+        box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.4) !important;
+        border-color: rgba(56, 189, 248, 0.2) !important;
+    }
+}
+
+/* Unpaid KPI Soft Alert Pulse Animation */
+.onas-kpi-alert-pulse {
+    animation: onas-alert-pulse-glow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    border-color: rgba(220, 38, 38, 0.5) !important;
+    background: linear-gradient(135deg, var(--onas-bg-card) 0%, rgba(220, 38, 38, 0.02) 100%) !important;
+
+    .app-dark & {
+        border-color: rgba(220, 38, 38, 0.6) !important;
+        background: linear-gradient(135deg, var(--onas-bg-card) 0%, rgba(220, 38, 38, 0.04) 100%) !important;
+    }
+
+    /* Target the Icon Container inside active alert card */
+    .w-14 {
+        box-shadow: 0 0 12px rgba(220, 38, 38, 0.25) !important;
+        
+        .app-dark & {
+            box-shadow: 0 0 16px rgba(220, 38, 38, 0.35) !important;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+        box-shadow: 0 4px 15px -5px rgba(220, 38, 38, 0.25) !important;
+    }
+}
+
+@keyframes onas-alert-pulse-glow {
+    0%,
+    100% {
+        box-shadow: 0 4px 15px -5px rgba(220, 38, 38, 0.15),
+            0 0 0 1px rgba(220, 38, 38, 0.08);
+        border-color: rgba(220, 38, 38, 0.45) !important;
+    }
+
+    50% {
+        box-shadow: 0 12px 28px -5px rgba(220, 38, 38, 0.3),
+            0 0 18px rgba(220, 38, 38, 0.35),
+            0 0 32px rgba(220, 38, 38, 0.22);
+        border-color: rgba(220, 38, 38, 0.70) !important;
+    }
+}
+
+/* Unpaid KPI Number Scaling Emphasizer */
+.onas-text-alert-scale {
+    animation: onas-alert-scale 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+
+@keyframes onas-alert-scale {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+        color: #DC2626 !important; /* Primary Alert Red */
+    }
+}

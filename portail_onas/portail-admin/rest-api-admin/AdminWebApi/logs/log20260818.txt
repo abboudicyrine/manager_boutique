@@ -1,0 +1,989 @@
+2026-08-18 09:22:20.550 +01:00 [Information] Début synchro : 09:22:20
+2026-08-18 09:22:20.739 +01:00 [Information] Début synchro des encaissement WEB à :09:22:20
+2026-08-18 09:22:20.758 +01:00 [Information] Fin synchro des encaissements WEB avec 0 encaissements à : 09:22:20
+2026-08-18 09:22:20.793 +01:00 [Information] Début synchro des histo réclamation à :09:22:20
+2026-08-18 09:22:37.624 +01:00 [Error] Error synchronizing module 'HRECLAM'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfHistoReclamation.ListReclamationDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoReclamation.cs:line 14
+   at AdminWebApi.Synchronisation.SynchroniserHistoReclamation(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 418
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 188
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-18 09:22:37.630 +01:00 [Information] Début synchro des réclamations WEB à :09:22:37
+2026-08-18 09:22:37.653 +01:00 [Information] Fin synchro des réclamation WEB avec 0 réclamations à : 09:22:37
+2026-08-18 09:22:37.658 +01:00 [Information] Début synchro des impayées à :09:22:37
+2026-08-18 09:22:52.674 +01:00 [Error] Error synchronizing module 'IMPY'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfFacture.ListImpayeesDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfFacture.cs:line 35
+   at AdminWebApi.Synchronisation.SynchroniserImpayees(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 541
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 192
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-18 09:22:52.681 +01:00 [Information] Début synchro des utilisateurs à :09:22:52
+2026-08-18 09:23:07.710 +01:00 [Error] Error synchronizing module 'UTL'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfUtilisateur.ListUtilisateurDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfUtilisateur.cs:line 15
+   at AdminWebApi.Synchronisation.SynchroniserUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 231
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 161
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-18 09:23:07.716 +01:00 [Information] Début synchronisation notifications SIC en mode GLOBAL
+2026-08-18 09:23:22.720 +01:00 [Error] Error synchronizing module 'NOTIF'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfNotification.ListNotificationsDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfNotification.cs:line 22
+   at AdminWebApi.Synchronisation.SynchroniserNotification(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 448
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 204
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-18 09:23:22.724 +01:00 [Information] Fin synchro : 09:23:22
+2026-08-18 10:21:49.168 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-18 10:21:51.329 +01:00 [Information] Début synchro : 10:21:51
+2026-08-18 10:21:51.408 +01:00 [Information] Début synchro des histo réclamation à :10:21:51
+2026-08-18 10:21:52.138 +01:00 [Information] Fin synchro des histo réclamations avec 3 réclamations à : 10:21:52
+2026-08-18 10:21:52.152 +01:00 [Information] Début synchro des impayées à :10:21:52
+2026-08-18 10:21:52.622 +01:00 [Information] Fin synchro des impayéess avec 25 factures à : 10:21:52
+2026-08-18 10:21:52.625 +01:00 [Information] Début synchro des utilisateurs à :10:21:52
+2026-08-18 10:21:52.645 +01:00 [Information] Fin synchro des utilisateurs avec 8 utilisateurs à : 10:21:52
+2026-08-18 10:21:52.646 +01:00 [Information] Début synchro des roles utilisateur à :10:21:52
+2026-08-18 10:21:53.971 +01:00 [Information] Fin synchro des roles utilisateurs avec 14 roles à : 10:21:53
+2026-08-18 10:21:53.974 +01:00 [Information] Début synchronisation notifications SIC en mode GLOBAL
+2026-08-18 10:21:54.137 +01:00 [Information] Notifications SIC récupérées de GMF. Count=3
+2026-08-18 10:21:54.141 +01:00 [Information] Nombre de read states sauvegardés : 2
+2026-08-18 10:21:54.142 +01:00 [Information] Anciennes notifications SIC globales supprimées
+2026-08-18 10:21:54.150 +01:00 [Warning] Branchement introuvable pour NumeroPrestationSic=209510, Usr=hamdi.amine.hkh@gmail.com, IdNotificationSic=D543540
+2026-08-18 10:21:54.159 +01:00 [Information] Fin synchronisation notifications SIC. Processed=2
+2026-08-18 10:21:54.160 +01:00 [Information] Fin synchro : 10:21:54
+2026-08-18 10:22:12.760 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:22:12.760 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:22:12.860 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-08-18 10:22:12.964 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:12.964 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:12.993 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 241.0961ms
+2026-08-18 10:22:12.994 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 241.2229ms
+2026-08-18 10:22:13.021 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:22:13.021 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:22:13.429 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 10:22:13.429 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 10:22:13.471 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'."
+2026-08-18 10:22:13.471 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'."
+2026-08-18 10:22:13.485 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:13.485 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:13.507 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-08-18 10:22:13.507 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-08-18 10:22:13.531 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-08-18 10:22:13.531 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-08-18 10:22:13.533 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 401 0 - 512.2967ms
+2026-08-18 10:22:13.534 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 401 0 - 512.2526ms
+2026-08-18 10:22:18.491 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - -
+2026-08-18 10:22:18.492 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:18.492 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - - - 204 - - 0.7632ms
+2026-08-18 10:22:18.506 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42
+2026-08-18 10:22:18.507 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:18.518 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-18 10:22:18.596 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Authentification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Administrateur)" on controller "AdminWebApi.Controllers.AuthentificationController" ("AdminWebApi").
+2026-08-18 10:22:19.085 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:19.236 +01:00 [Information] Executed action "AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)" in 621.1931ms
+2026-08-18 10:22:19.237 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-18 10:22:19.237 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42 - 200 - application/json;+charset=utf-8 730.9345ms
+2026-08-18 10:22:19.287 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - -
+2026-08-18 10:22:19.287 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:19.288 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - - - 204 - - 1.3116ms
+2026-08-18 10:22:19.289 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - -
+2026-08-18 10:22:19.311 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:19.311 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-18 10:22:19.314 +01:00 [Information] Route matched with "{action = \"GetStatistics\", controller = \"Dashboard\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetStatistics()" on controller "AdminWebApi.Controllers.DashboardController" ("AdminWebApi").
+2026-08-18 10:22:19.337 +01:00 [Information] Dashboard statistics query started.
+2026-08-18 10:22:19.337 +01:00 [Information] Citizen query started.
+2026-08-18 10:22:19.370 +01:00 [Information] Citizen query completed in 30 ms: 8
+2026-08-18 10:22:19.370 +01:00 [Information] BranchementEntity query started.
+2026-08-18 10:22:19.390 +01:00 [Information] Submitted requests query completed in 17 ms: 4
+2026-08-18 10:22:19.390 +01:00 [Information] Pending query started.
+2026-08-18 10:22:19.393 +01:00 [Information] Pending requests query completed in 2 ms: 0
+2026-08-18 10:22:19.393 +01:00 [Information] Documents query started.
+2026-08-18 10:22:19.503 +01:00 [Information] Documents query completed in 108 ms: 6
+2026-08-18 10:22:19.503 +01:00 [Information] Recent requests query started.
+2026-08-18 10:22:19.619 +01:00 [Information] Recent requests query completed in 115 ms: 4
+2026-08-18 10:22:19.619 +01:00 [Information] Dashboard completed in 282 ms
+2026-08-18 10:22:19.621 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.DashboardStatisticsDto"'.
+2026-08-18 10:22:19.684 +01:00 [Information] Executed action "AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)" in 368.7112ms
+2026-08-18 10:22:19.684 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-18 10:22:19.685 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - - - 200 - application/json;+charset=utf-8 395.9050ms
+2026-08-18 10:22:28.743 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:22:28.743 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:28.744 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 1.1549ms
+2026-08-18 10:22:28.745 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:22:28.746 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:28.746 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:22:28.747 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:28.747 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.4771ms
+2026-08-18 10:22:28.748 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:22:28.748 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:28.748 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:28.748 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:28.785 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:22:28.789 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:22:28.986 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:28.987 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:29.018 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 232.5074ms
+2026-08-18 10:22:29.018 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 228.5656ms
+2026-08-18 10:22:29.020 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:29.020 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:29.023 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 275.3034ms
+2026-08-18 10:22:29.023 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 277.6264ms
+2026-08-18 10:22:43.341 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Administrateur/listall - -
+2026-08-18 10:22:43.342 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:43.342 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Administrateur/listall - - - 204 - - 0.4816ms
+2026-08-18 10:22:43.343 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Administrateur/listall application/json 2
+2026-08-18 10:22:43.346 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:43.346 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)"'
+2026-08-18 10:22:43.348 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"Administrateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "AdminWebApi.Controllers.AdministrateurController" ("AdminWebApi").
+2026-08-18 10:22:43.371 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:43.373 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)" in 24.4022ms
+2026-08-18 10:22:43.373 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)"'
+2026-08-18 10:22:43.373 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Administrateur/listall application/json 2 - 200 - application/json;+charset=utf-8 30.0920ms
+2026-08-18 10:22:46.219 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:22:46.219 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:46.220 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 1.2121ms
+2026-08-18 10:22:46.223 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:22:46.223 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:46.224 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 1.0018ms
+2026-08-18 10:22:46.224 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:22:46.225 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:46.226 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:46.226 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:22:46.226 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:22:46.227 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:46.227 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:46.228 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:22:46.243 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:46.243 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:46.244 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 17.9775ms
+2026-08-18 10:22:46.245 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:46.245 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 20.6598ms
+2026-08-18 10:22:46.244 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 15.9916ms
+2026-08-18 10:22:46.252 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:46.253 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 26.6512ms
+2026-08-18 10:22:49.492 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Administrateur/listall - -
+2026-08-18 10:22:49.492 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:49.492 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Administrateur/listall - - - 204 - - 0.4057ms
+2026-08-18 10:22:49.494 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Administrateur/listall application/json 2
+2026-08-18 10:22:49.495 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:49.495 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)"'
+2026-08-18 10:22:49.495 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"Administrateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "AdminWebApi.Controllers.AdministrateurController" ("AdminWebApi").
+2026-08-18 10:22:49.513 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:49.514 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)" in 18.2331ms
+2026-08-18 10:22:49.514 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)"'
+2026-08-18 10:22:49.514 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Administrateur/listall application/json 2 - 200 - application/json;+charset=utf-8 20.3435ms
+2026-08-18 10:22:52.359 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:22:52.359 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:22:52.359 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:52.360 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:52.360 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.4295ms
+2026-08-18 10:22:52.360 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.9455ms
+2026-08-18 10:22:52.362 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:22:52.363 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:52.363 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:22:52.363 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:52.363 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:22:52.363 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:22:52.364 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:52.364 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:22:52.372 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:52.372 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:22:52.373 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 8.1062ms
+2026-08-18 10:22:52.373 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:52.373 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 9.0174ms
+2026-08-18 10:22:52.373 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 10.4017ms
+2026-08-18 10:22:52.373 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:22:52.374 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 11.7194ms
+2026-08-18 10:23:38.981 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-18 10:23:38.982 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:38.983 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - - - 204 - - 2.7426ms
+2026-08-18 10:23:38.985 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-18 10:23:38.986 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-18 10:23:38.990 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:38.991 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:38.991 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 6.5050ms
+2026-08-18 10:23:38.992 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-18 10:23:38.995 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 24
+2026-08-18 10:23:38.996 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:38.997 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:23:38.997 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:23:39.003 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:23:39.050 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:23:39.053 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 54.9984ms
+2026-08-18 10:23:39.054 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-18 10:23:39.054 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 67.4372ms
+2026-08-18 10:23:39.094 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:23:39.102 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 97.9826ms
+2026-08-18 10:23:39.102 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:23:39.103 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 24 - 200 - application/json;+charset=utf-8 107.3988ms
+2026-08-18 10:23:47.600 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:23:47.600 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:47.601 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:23:47.601 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 1.4821ms
+2026-08-18 10:23:47.601 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:47.602 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.6393ms
+2026-08-18 10:23:47.605 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:23:47.606 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:47.606 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:23:47.606 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:23:47.606 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:47.606 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:23:47.607 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:23:47.607 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:23:47.617 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:23:47.618 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 11.2306ms
+2026-08-18 10:23:47.618 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:23:47.619 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 14.1372ms
+2026-08-18 10:23:47.635 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:23:47.635 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 28.168ms
+2026-08-18 10:23:47.635 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:23:47.636 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 30.1425ms
+2026-08-18 10:23:54.012 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-18 10:23:54.013 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:54.014 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 1.5333ms
+2026-08-18 10:23:54.018 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34
+2026-08-18 10:23:54.020 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:23:54.021 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:23:54.022 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:23:54.107 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:23:54.108 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 85.8675ms
+2026-08-18 10:23:54.108 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:23:54.109 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34 - 200 - application/json;+charset=utf-8 90.6351ms
+2026-08-18 10:24:13.648 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:24:13.648 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:24:13.648 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:13.648 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:13.648 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.7539ms
+2026-08-18 10:24:13.648 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.8062ms
+2026-08-18 10:24:13.650 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:24:13.650 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:24:13.650 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:13.650 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:13.650 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:24:13.650 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:24:13.651 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:24:13.651 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:24:13.655 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:24:13.655 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 4.4266ms
+2026-08-18 10:24:13.655 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:24:13.655 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:24:13.655 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 5.2014ms
+2026-08-18 10:24:13.655 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 4.47ms
+2026-08-18 10:24:13.656 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:24:13.656 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 5.7232ms
+2026-08-18 10:24:25.006 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-18 10:24:25.006 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:25.007 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 0.7477ms
+2026-08-18 10:24:25.008 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34
+2026-08-18 10:24:25.009 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:25.009 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:24:25.009 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:24:25.082 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:24:25.082 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 72.6829ms
+2026-08-18 10:24:25.082 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:24:25.082 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34 - 200 - application/json;+charset=utf-8 74.0439ms
+2026-08-18 10:24:40.765 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - -
+2026-08-18 10:24:40.765 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:40.765 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - - - 204 - - 0.3668ms
+2026-08-18 10:24:40.770 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - -
+2026-08-18 10:24:40.771 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:40.772 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-18 10:24:40.776 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:24:40.876 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-18 10:24:40.965 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 188.8298ms
+2026-08-18 10:24:40.966 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-18 10:24:40.966 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - - - 200 - application/json;+charset=utf-8 195.8071ms
+2026-08-18 10:24:56.707 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-18 10:24:56.708 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:56.708 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 0.9777ms
+2026-08-18 10:24:56.711 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34
+2026-08-18 10:24:56.712 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:24:56.713 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:24:56.713 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:24:56.760 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:24:56.761 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 47.5343ms
+2026-08-18 10:24:56.762 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:24:56.762 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34 - 200 - application/json;+charset=utf-8 51.6704ms
+2026-08-18 10:25:02.580 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - -
+2026-08-18 10:25:02.580 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:02.580 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - - - 204 - - 0.7490ms
+2026-08-18 10:25:02.582 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - -
+2026-08-18 10:25:02.583 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:02.583 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-18 10:25:02.584 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:25:02.632 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-18 10:25:02.633 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 48.9977ms
+2026-08-18 10:25:02.633 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-18 10:25:02.634 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - - - 200 - application/json;+charset=utf-8 51.7539ms
+2026-08-18 10:25:04.173 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - -
+2026-08-18 10:25:04.175 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:04.175 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-18 10:25:04.175 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:25:04.226 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-18 10:25:04.227 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 51.6019ms
+2026-08-18 10:25:04.227 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-18 10:25:04.228 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - - - 200 - application/json;+charset=utf-8 54.6869ms
+2026-08-18 10:25:33.053 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications - -
+2026-08-18 10:25:33.054 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:33.054 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications - - - 204 - - 0.9725ms
+2026-08-18 10:25:33.057 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/admin/notifications application/json 161
+2026-08-18 10:25:33.058 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:33.058 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Create (AdminWebApi)"'
+2026-08-18 10:25:33.068 +01:00 [Information] Route matched with "{action = \"Create\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(IGestionMetier.Communication.CreateCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:25:33.261 +01:00 [Information] Executing "ObjectResult", writing value of type '"IGestionMetier.Communication.CommunicationThreadDto"'.
+2026-08-18 10:25:33.298 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Create (AdminWebApi)" in 229.0593ms
+2026-08-18 10:25:33.298 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Create (AdminWebApi)"'
+2026-08-18 10:25:33.299 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/admin/notifications application/json 161 - 201 - application/json;+charset=utf-8 241.7066ms
+2026-08-18 10:25:33.307 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:25:33.308 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:25:33.308 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:33.308 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.9192ms
+2026-08-18 10:25:33.308 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:33.309 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 1.1998ms
+2026-08-18 10:25:33.312 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:25:33.312 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:25:33.313 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:33.313 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:25:33.314 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:25:33.314 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:25:33.314 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:25:33.314 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:25:33.324 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:25:33.325 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 10.3449ms
+2026-08-18 10:25:33.325 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:25:33.326 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 13.1765ms
+2026-08-18 10:25:33.332 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:25:33.339 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 23.8219ms
+2026-08-18 10:25:33.339 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:25:33.339 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 27.0023ms
+2026-08-18 10:31:46.952 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-18 10:31:49.064 +01:00 [Information] Début synchro : 10:31:49
+2026-08-18 10:31:49.138 +01:00 [Information] Fin synchro : 10:31:49
+2026-08-18 10:31:53.551 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:31:53.551 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:31:53.669 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-08-18 10:31:53.750 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:31:53.750 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:31:53.772 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 234.1817ms
+2026-08-18 10:31:53.778 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 241.5329ms
+2026-08-18 10:31:53.798 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:31:54.106 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 10:31:54.126 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-18 10:31:54.139 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:31:54.146 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 347.6020ms
+2026-08-18 10:31:54.150 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:31:54.153 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 10:31:54.154 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-18 10:31:54.154 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:31:54.156 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 5.6716ms
+2026-08-18 10:31:58.080 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:31:58.081 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 10:31:58.081 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-18 10:31:58.081 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:31:58.082 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 1.6397ms
+2026-08-18 10:31:58.083 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:31:58.084 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 10:31:58.084 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-18 10:31:58.085 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:31:58.085 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 2.0616ms
+2026-08-18 10:32:03.546 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:32:03.547 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:32:03.547 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:03.547 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:03.547 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 0.7656ms
+2026-08-18 10:32:03.547 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 0.8809ms
+2026-08-18 10:32:03.550 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:32:03.551 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 10:32:03.551 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-18 10:32:03.552 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:03.552 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 2.1046ms
+2026-08-18 10:32:03.554 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-18 10:32:03.555 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 10:32:03.555 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-18 10:32:03.555 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:03.556 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 2.0098ms
+2026-08-18 10:32:03.867 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - -
+2026-08-18 10:32:03.868 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:03.868 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - - - 204 - - 1.9263ms
+2026-08-18 10:32:03.870 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - -
+2026-08-18 10:32:03.929 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:03.936 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-18 10:32:03.983 +01:00 [Information] Route matched with "{action = \"GetStatistics\", controller = \"Dashboard\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetStatistics()" on controller "AdminWebApi.Controllers.DashboardController" ("AdminWebApi").
+2026-08-18 10:32:04.044 +01:00 [Information] Dashboard statistics query started.
+2026-08-18 10:32:04.045 +01:00 [Information] Citizen query started.
+2026-08-18 10:32:04.130 +01:00 [Information] Citizen query completed in 81 ms: 8
+2026-08-18 10:32:04.131 +01:00 [Information] BranchementEntity query started.
+2026-08-18 10:32:04.174 +01:00 [Information] Submitted requests query completed in 43 ms: 4
+2026-08-18 10:32:04.175 +01:00 [Information] Pending query started.
+2026-08-18 10:32:04.181 +01:00 [Information] Pending requests query completed in 6 ms: 0
+2026-08-18 10:32:04.182 +01:00 [Information] Documents query started.
+2026-08-18 10:32:04.312 +01:00 [Information] Documents query completed in 130 ms: 6
+2026-08-18 10:32:04.313 +01:00 [Information] Recent requests query started.
+2026-08-18 10:32:04.498 +01:00 [Information] Recent requests query completed in 184 ms: 4
+2026-08-18 10:32:04.498 +01:00 [Information] Dashboard completed in 453 ms
+2026-08-18 10:32:04.509 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.DashboardStatisticsDto"'.
+2026-08-18 10:32:04.867 +01:00 [Information] Executed action "AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)" in 864.3236ms
+2026-08-18 10:32:04.868 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-18 10:32:04.868 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - - - 200 - application/json;+charset=utf-8 998.2690ms
+2026-08-18 10:32:06.868 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:32:06.868 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:06.868 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.6205ms
+2026-08-18 10:32:06.869 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:32:06.870 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:06.876 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:32:06.877 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:06.877 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.6304ms
+2026-08-18 10:32:06.879 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:32:06.880 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:32:06.882 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:32:06.882 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:32:06.945 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:32:06.945 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:32:07.242 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:32:07.301 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 355.5365ms
+2026-08-18 10:32:07.302 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:32:07.305 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 435.1026ms
+2026-08-18 10:32:07.311 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:32:07.317 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 371.3041ms
+2026-08-18 10:32:07.317 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:32:07.317 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 438.2096ms
+2026-08-18 10:33:04.329 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Administrateur/listall - -
+2026-08-18 10:33:04.330 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:33:04.330 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Administrateur/listall - - - 204 - - 0.5407ms
+2026-08-18 10:33:04.334 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Administrateur/listall application/json 2
+2026-08-18 10:33:04.341 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:33:04.343 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)"'
+2026-08-18 10:33:04.348 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"Administrateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "AdminWebApi.Controllers.AdministrateurController" ("AdminWebApi").
+2026-08-18 10:33:04.372 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:33:04.437 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)" in 88.4399ms
+2026-08-18 10:33:04.438 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)"'
+2026-08-18 10:33:04.438 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Administrateur/listall application/json 2 - 200 - application/json;+charset=utf-8 103.9106ms
+2026-08-18 10:33:59.544 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:33:59.544 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:33:59.544 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.4189ms
+2026-08-18 10:33:59.544 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:33:59.544 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:33:59.544 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.2687ms
+2026-08-18 10:33:59.545 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:33:59.546 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:33:59.546 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:33:59.546 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:33:59.546 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:33:59.546 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:33:59.546 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:33:59.546 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:33:59.559 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:33:59.559 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 12.7268ms
+2026-08-18 10:33:59.559 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:33:59.560 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 14.5198ms
+2026-08-18 10:33:59.562 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:33:59.563 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 16.2761ms
+2026-08-18 10:33:59.563 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:33:59.563 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 17.8962ms
+2026-08-18 10:47:35.269 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:47:35.270 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:47:35.270 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.8374ms
+2026-08-18 10:47:35.273 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:47:35.274 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:47:35.274 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:47:35.275 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:47:35.300 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:47:35.300 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 25.2623ms
+2026-08-18 10:47:35.300 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:47:35.300 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 27.0567ms
+2026-08-18 10:47:35.423 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:47:35.424 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:47:35.425 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 1.7011ms
+2026-08-18 10:47:35.430 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:47:35.431 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:47:35.432 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:47:35.433 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:47:35.444 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:47:35.445 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 11.5972ms
+2026-08-18 10:47:35.445 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:47:35.446 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 16.1503ms
+2026-08-18 10:47:38.128 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:47:38.129 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:47:38.129 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:47:38.129 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:47:38.136 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:47:38.136 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 6.8077ms
+2026-08-18 10:47:38.136 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:47:38.136 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 8.2588ms
+2026-08-18 10:47:38.294 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:47:38.294 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:47:38.295 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:47:38.295 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:47:38.308 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:47:38.309 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 13.2646ms
+2026-08-18 10:47:38.309 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:47:38.309 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 15.3974ms
+2026-08-18 10:51:13.418 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Administrateur/listall - -
+2026-08-18 10:51:13.418 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:13.418 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Administrateur/listall - - - 204 - - 0.3371ms
+2026-08-18 10:51:13.419 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Administrateur/listall application/json 2
+2026-08-18 10:51:13.420 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:13.420 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)"'
+2026-08-18 10:51:13.420 +01:00 [Information] Route matched with "{action = \"ListAll\", controller = \"Administrateur\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult ListAll()" on controller "AdminWebApi.Controllers.AdministrateurController" ("AdminWebApi").
+2026-08-18 10:51:13.434 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:51:13.434 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)" in 13.7758ms
+2026-08-18 10:51:13.434 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdministrateurController.ListAll (AdminWebApi)"'
+2026-08-18 10:51:13.434 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Administrateur/listall application/json 2 - 200 - application/json;+charset=utf-8 15.7296ms
+2026-08-18 10:51:18.209 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:51:18.210 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:18.211 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 1.5823ms
+2026-08-18 10:51:18.212 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:51:18.213 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:18.213 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:51:18.213 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.5105ms
+2026-08-18 10:51:18.214 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:18.215 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:51:18.215 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:51:18.215 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:18.215 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:51:18.216 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:51:18.216 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:51:18.229 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:51:18.231 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 13.8768ms
+2026-08-18 10:51:18.231 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:51:18.232 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 16.9718ms
+2026-08-18 10:51:18.260 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:51:18.261 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 44.6012ms
+2026-08-18 10:51:18.261 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:51:18.261 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 47.9577ms
+2026-08-18 10:51:25.983 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/getusersbysearch - -
+2026-08-18 10:51:25.984 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:25.985 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/getusersbysearch - - - 204 - - 1.1912ms
+2026-08-18 10:51:25.986 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/getusersbysearch application/json 26
+2026-08-18 10:51:25.990 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:25.990 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.UtilisateurController.GetUsersbySearch (AdminWebApi)"'
+2026-08-18 10:51:25.997 +01:00 [Information] Route matched with "{action = \"GetUsersbySearch\", controller = \"Utilisateur\"}". Executing controller action with signature "System.Collections.Generic.List`1[ObjetMetier.Utilisateur] GetUsersbySearch(ObjetMetier.ChercherUtilisateur)" on controller "AdminWebApi.Controllers.UtilisateurController" ("AdminWebApi").
+2026-08-18 10:51:26.167 +01:00 [Information] Executing "ObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Utilisateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:51:26.201 +01:00 [Information] Executed action "AdminWebApi.Controllers.UtilisateurController.GetUsersbySearch (AdminWebApi)" in 204.2535ms
+2026-08-18 10:51:26.201 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.UtilisateurController.GetUsersbySearch (AdminWebApi)"'
+2026-08-18 10:51:26.202 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/getusersbysearch application/json 26 - 200 - application/json;+charset=utf-8 215.9396ms
+2026-08-18 10:51:29.292 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:51:29.292 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:51:29.292 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:29.292 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:29.293 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.9425ms
+2026-08-18 10:51:29.293 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.9085ms
+2026-08-18 10:51:29.296 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 10:51:29.296 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 10:51:29.296 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:29.296 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:29.297 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:51:29.297 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:51:29.297 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:51:29.297 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 10:51:29.303 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:51:29.303 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 5.5712ms
+2026-08-18 10:51:29.303 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:51:29.303 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 7.8914ms
+2026-08-18 10:51:29.306 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:51:29.306 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 8.3323ms
+2026-08-18 10:51:29.306 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 10:51:29.306 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 10.4776ms
+2026-08-18 10:51:46.064 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-18 10:51:46.064 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:46.065 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 1.0894ms
+2026-08-18 10:51:46.068 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34
+2026-08-18 10:51:46.076 +01:00 [Information] CORS policy execution successful.
+2026-08-18 10:51:46.078 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:51:46.086 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 10:51:46.211 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 10:51:46.221 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 134.8654ms
+2026-08-18 10:51:46.221 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 10:51:46.222 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34 - 200 - application/json;+charset=utf-8 153.4697ms
+2026-08-18 11:17:00.161 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:17:00.162 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:00.162 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.4585ms
+2026-08-18 11:17:00.163 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:17:00.165 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 11:17:00.165 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'."
+2026-08-18 11:17:00.165 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:00.166 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-08-18 11:17:00.174 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-08-18 11:17:00.174 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 401 0 - 11.1723ms
+2026-08-18 11:17:00.175 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:17:00.176 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:00.176 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.2432ms
+2026-08-18 11:17:00.177 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:17:00.177 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-18 11:17:00.177 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo: 'System.DateTime', Current time: 'System.DateTime'."
+2026-08-18 11:17:00.177 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:00.177 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-08-18 11:17:00.178 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-08-18 11:17:00.178 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 401 0 - 1.3007ms
+2026-08-18 11:17:03.865 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - -
+2026-08-18 11:17:03.865 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:03.865 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - - - 204 - - 0.5687ms
+2026-08-18 11:17:03.867 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42
+2026-08-18 11:17:03.867 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:03.868 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-18 11:17:03.870 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Authentification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Administrateur)" on controller "AdminWebApi.Controllers.AuthentificationController" ("AdminWebApi").
+2026-08-18 11:17:04.038 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:17:04.053 +01:00 [Information] Executed action "AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)" in 182.3424ms
+2026-08-18 11:17:04.053 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-18 11:17:04.053 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42 - 200 - application/json;+charset=utf-8 186.1620ms
+2026-08-18 11:17:04.106 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - -
+2026-08-18 11:17:04.106 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:04.106 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - - - 204 - - 0.5470ms
+2026-08-18 11:17:04.109 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - -
+2026-08-18 11:17:04.110 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:04.110 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-18 11:17:04.110 +01:00 [Information] Route matched with "{action = \"GetStatistics\", controller = \"Dashboard\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetStatistics()" on controller "AdminWebApi.Controllers.DashboardController" ("AdminWebApi").
+2026-08-18 11:17:04.122 +01:00 [Information] Dashboard statistics query started.
+2026-08-18 11:17:04.123 +01:00 [Information] Citizen query started.
+2026-08-18 11:17:04.124 +01:00 [Information] Citizen query completed in 1 ms: 8
+2026-08-18 11:17:04.124 +01:00 [Information] BranchementEntity query started.
+2026-08-18 11:17:04.126 +01:00 [Information] Submitted requests query completed in 1 ms: 4
+2026-08-18 11:17:04.126 +01:00 [Information] Pending query started.
+2026-08-18 11:17:04.128 +01:00 [Information] Pending requests query completed in 1 ms: 0
+2026-08-18 11:17:04.128 +01:00 [Information] Documents query started.
+2026-08-18 11:17:04.130 +01:00 [Information] Documents query completed in 2 ms: 6
+2026-08-18 11:17:04.130 +01:00 [Information] Recent requests query started.
+2026-08-18 11:17:04.138 +01:00 [Information] Recent requests query completed in 7 ms: 4
+2026-08-18 11:17:04.139 +01:00 [Information] Dashboard completed in 16 ms
+2026-08-18 11:17:04.139 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.DashboardStatisticsDto"'.
+2026-08-18 11:17:04.139 +01:00 [Information] Executed action "AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)" in 28.6106ms
+2026-08-18 11:17:04.139 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-18 11:17:04.139 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - - - 200 - application/json;+charset=utf-8 30.4245ms
+2026-08-18 11:17:05.770 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:17:05.770 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:05.770 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.3081ms
+2026-08-18 11:17:05.772 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:17:05.772 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:05.772 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:17:05.773 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:17:05.778 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:17:05.778 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 5.7373ms
+2026-08-18 11:17:05.779 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:17:05.779 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 7.1876ms
+2026-08-18 11:17:05.780 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:17:05.780 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:05.781 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.9269ms
+2026-08-18 11:17:05.783 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:17:05.784 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:05.784 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:17:05.785 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:17:05.793 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:17:05.793 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 8.0932ms
+2026-08-18 11:17:05.794 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:17:05.794 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 10.8395ms
+2026-08-18 11:17:29.348 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-18 11:17:29.349 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:29.350 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 2.2243ms
+2026-08-18 11:17:29.352 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34
+2026-08-18 11:17:29.352 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:29.352 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 11:17:29.353 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 11:17:29.399 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:17:29.400 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 46.8557ms
+2026-08-18 11:17:29.400 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-18 11:17:29.400 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 34 - 200 - application/json;+charset=utf-8 48.3799ms
+2026-08-18 11:17:30.945 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - -
+2026-08-18 11:17:30.945 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:30.945 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - - - 204 - - 0.6243ms
+2026-08-18 11:17:30.950 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - -
+2026-08-18 11:17:30.950 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:30.951 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-18 11:17:30.953 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-18 11:17:31.002 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-18 11:17:31.058 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 104.6344ms
+2026-08-18 11:17:31.058 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-18 11:17:31.059 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a74536bd6f8dd0e00146339 - - - 200 - application/json;+charset=utf-8 109.1368ms
+2026-08-18 11:17:58.130 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications - -
+2026-08-18 11:17:58.130 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:58.130 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications - - - 204 - - 0.8902ms
+2026-08-18 11:17:58.133 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/admin/notifications application/json 172
+2026-08-18 11:17:58.134 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:58.134 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Create (AdminWebApi)"'
+2026-08-18 11:17:58.143 +01:00 [Information] Route matched with "{action = \"Create\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(IGestionMetier.Communication.CreateCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:17:58.430 +01:00 [Information] Executing "ObjectResult", writing value of type '"IGestionMetier.Communication.CommunicationThreadDto"'.
+2026-08-18 11:17:58.440 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Create (AdminWebApi)" in 296.9996ms
+2026-08-18 11:17:58.440 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Create (AdminWebApi)"'
+2026-08-18 11:17:58.440 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/admin/notifications application/json 172 - 201 - application/json;+charset=utf-8 307.3445ms
+2026-08-18 11:17:58.448 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:17:58.449 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:58.449 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.6234ms
+2026-08-18 11:17:58.451 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:17:58.452 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:58.452 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 1.4158ms
+2026-08-18 11:17:58.452 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:17:58.453 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:58.453 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:17:58.453 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:17:58.453 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:17:58.453 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:17:58.453 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:17:58.454 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:17:58.465 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:17:58.465 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 11.5452ms
+2026-08-18 11:17:58.465 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:17:58.465 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 12.9633ms
+2026-08-18 11:17:58.480 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:17:58.480 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 26.5218ms
+2026-08-18 11:17:58.480 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:17:58.481 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 27.4734ms
+2026-08-18 11:22:13.379 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-18 11:22:16.907 +01:00 [Information] Début synchro : 11:22:16
+2026-08-18 11:22:17.090 +01:00 [Information] Fin synchro : 11:22:17
+2026-08-18 11:22:18.847 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - -
+2026-08-18 11:22:18.940 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-08-18 11:22:19.025 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:19.041 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - - - 204 - - 203.3423ms
+2026-08-18 11:22:19.062 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42
+2026-08-18 11:22:19.071 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:19.083 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-18 11:22:19.167 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Authentification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Administrateur)" on controller "AdminWebApi.Controllers.AuthentificationController" ("AdminWebApi").
+2026-08-18 11:22:19.712 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:22:19.891 +01:00 [Information] Executed action "AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)" in 705.8054ms
+2026-08-18 11:22:19.891 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-18 11:22:19.892 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42 - 200 - application/json;+charset=utf-8 829.9699ms
+2026-08-18 11:22:19.922 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - -
+2026-08-18 11:22:19.931 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:19.931 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - - - 204 - - 8.8124ms
+2026-08-18 11:22:19.933 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - -
+2026-08-18 11:22:20.098 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:20.100 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-18 11:22:20.107 +01:00 [Information] Route matched with "{action = \"GetStatistics\", controller = \"Dashboard\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetStatistics()" on controller "AdminWebApi.Controllers.DashboardController" ("AdminWebApi").
+2026-08-18 11:22:20.161 +01:00 [Information] Dashboard statistics query started.
+2026-08-18 11:22:20.162 +01:00 [Information] Citizen query started.
+2026-08-18 11:22:20.232 +01:00 [Information] Citizen query completed in 67 ms: 8
+2026-08-18 11:22:20.233 +01:00 [Information] BranchementEntity query started.
+2026-08-18 11:22:20.265 +01:00 [Information] Submitted requests query completed in 31 ms: 4
+2026-08-18 11:22:20.265 +01:00 [Information] Pending query started.
+2026-08-18 11:22:20.269 +01:00 [Information] Pending requests query completed in 3 ms: 0
+2026-08-18 11:22:20.270 +01:00 [Information] Documents query started.
+2026-08-18 11:22:20.345 +01:00 [Information] Documents query completed in 74 ms: 6
+2026-08-18 11:22:20.345 +01:00 [Information] Recent requests query started.
+2026-08-18 11:22:20.497 +01:00 [Information] Recent requests query completed in 151 ms: 4
+2026-08-18 11:22:20.497 +01:00 [Information] Dashboard completed in 335 ms
+2026-08-18 11:22:20.499 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.DashboardStatisticsDto"'.
+2026-08-18 11:22:20.550 +01:00 [Information] Executed action "AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)" in 442.307ms
+2026-08-18 11:22:20.550 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-18 11:22:20.551 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - - - 200 - application/json;+charset=utf-8 617.9228ms
+2026-08-18 11:22:23.440 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:22:23.440 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:23.441 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.9204ms
+2026-08-18 11:22:23.445 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:22:23.448 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:23.459 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:23.461 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:22:23.461 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:23.462 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 1.0468ms
+2026-08-18 11:22:23.464 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:22:23.465 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:23.466 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:23.503 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:22:23.503 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:22:23.732 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:22:23.732 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:22:23.749 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 244.2935ms
+2026-08-18 11:22:23.749 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 244.5934ms
+2026-08-18 11:22:23.749 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:23.749 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:23.754 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 308.8347ms
+2026-08-18 11:22:23.755 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 289.9269ms
+2026-08-18 11:22:39.874 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/thread - -
+2026-08-18 11:22:39.875 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:39.875 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/thread - - - 204 - - 1.5733ms
+2026-08-18 11:22:39.881 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/thread - -
+2026-08-18 11:22:39.885 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:39.886 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.GetThread (AdminWebApi)"'
+2026-08-18 11:22:39.899 +01:00 [Information] Route matched with "{action = \"GetThread\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetThread(System.String)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:22:39.944 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.CommunicationThreadDto"'.
+2026-08-18 11:22:39.994 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.GetThread (AdminWebApi)" in 94.2561ms
+2026-08-18 11:22:39.994 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.GetThread (AdminWebApi)"'
+2026-08-18 11:22:39.995 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/thread - - - 200 - application/json;+charset=utf-8 114.1855ms
+2026-08-18 11:22:40.002 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:22:40.002 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:40.004 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 1.5572ms
+2026-08-18 11:22:40.007 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:22:40.008 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:40.008 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:40.009 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:22:40.029 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:22:40.029 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 20.227ms
+2026-08-18 11:22:40.029 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:40.030 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 23.0735ms
+2026-08-18 11:22:53.093 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/reply - -
+2026-08-18 11:22:53.093 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:53.094 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/reply - - - 204 - - 1.5064ms
+2026-08-18 11:22:53.096 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/reply application/json 43
+2026-08-18 11:22:53.097 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:53.097 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Reply (AdminWebApi)"'
+2026-08-18 11:22:53.111 +01:00 [Information] Route matched with "{action = \"Reply\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Reply(System.String, AdminWebApi.Controllers.Communication.ReplyPayload)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:22:53.363 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.CommunicationMessageDto"'.
+2026-08-18 11:22:53.363 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Reply (AdminWebApi)" in 252.0614ms
+2026-08-18 11:22:53.363 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Reply (AdminWebApi)"'
+2026-08-18 11:22:53.363 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/reply application/json 43 - 200 - application/json;+charset=utf-8 267.1856ms
+2026-08-18 11:22:53.369 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/thread - -
+2026-08-18 11:22:53.369 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:53.370 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:22:53.370 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:53.372 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/thread - - - 204 - - 0.3028ms
+2026-08-18 11:22:53.373 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 3.0202ms
+2026-08-18 11:22:53.376 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/thread - -
+2026-08-18 11:22:53.376 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:22:53.378 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:53.378 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:53.378 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:53.378 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.GetThread (AdminWebApi)"'
+2026-08-18 11:22:53.378 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:22:53.379 +01:00 [Information] Route matched with "{action = \"GetThread\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetThread(System.String)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:22:53.384 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.CommunicationThreadDto"'.
+2026-08-18 11:22:53.385 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:22:53.385 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.GetThread (AdminWebApi)" in 5.8393ms
+2026-08-18 11:22:53.385 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.GetThread (AdminWebApi)"'
+2026-08-18 11:22:53.385 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/thread - - - 200 - application/json;+charset=utf-8 8.7070ms
+2026-08-18 11:22:53.385 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 6.3232ms
+2026-08-18 11:22:53.385 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:53.385 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 8.8966ms
+2026-08-18 11:22:53.393 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:22:53.393 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:53.394 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 0.9044ms
+2026-08-18 11:22:53.397 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:22:53.398 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:22:53.398 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:53.399 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:22:53.412 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:22:53.413 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 13.6075ms
+2026-08-18 11:22:53.413 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:22:53.413 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 16.5573ms
+2026-08-18 11:23:03.794 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/close - -
+2026-08-18 11:23:03.794 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:23:03.795 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/close - - - 204 - - 1.0671ms
+2026-08-18 11:23:03.798 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/close application/json 2
+2026-08-18 11:23:03.799 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:23:03.799 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Close (AdminWebApi)"'
+2026-08-18 11:23:03.810 +01:00 [Information] Route matched with "{action = \"Close\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Close(System.String)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:23:03.833 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.CommunicationThreadDto"'.
+2026-08-18 11:23:03.834 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Close (AdminWebApi)" in 23.861ms
+2026-08-18 11:23:03.834 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Close (AdminWebApi)"'
+2026-08-18 11:23:03.834 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/admin/notifications/6a843156765c5166ac729f67/close application/json 2 - 200 - application/json;+charset=utf-8 36.4063ms
+2026-08-18 11:23:03.842 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:23:03.843 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:23:03.843 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 204 - - 1.1263ms
+2026-08-18 11:23:03.843 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:23:03.844 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:23:03.844 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 204 - - 0.9231ms
+2026-08-18 11:23:03.847 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - -
+2026-08-18 11:23:03.847 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - -
+2026-08-18 11:23:03.848 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:23:03.848 +01:00 [Information] CORS policy execution successful.
+2026-08-18 11:23:03.849 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:23:03.849 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:23:03.849 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:23:03.849 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminNotifications\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(IGestionMetier.Communication.SearchCommunicationRequest)" on controller "AdminWebApi.Controllers.Communication.AdminNotificationsController" ("AdminWebApi").
+2026-08-18 11:23:03.859 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:23:03.860 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 10.4517ms
+2026-08-18 11:23:03.860 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:23:03.860 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?page=1&pageSize=1&status=RESPONDED - - - 200 - application/json;+charset=utf-8 13.4619ms
+2026-08-18 11:23:03.870 +01:00 [Information] Executing "OkObjectResult", writing value of type '"IGestionMetier.Communication.PagedResultDto`1[[IGestionMetier.Communication.CommunicationListItemDto, IGestionMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-18 11:23:03.871 +01:00 [Information] Executed action "AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)" in 21.3292ms
+2026-08-18 11:23:03.871 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.Communication.AdminNotificationsController.Search (AdminWebApi)"'
+2026-08-18 11:23:03.872 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/notifications/search?subject=&citizen=&reference=&type=&status=&page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 25.2112ms

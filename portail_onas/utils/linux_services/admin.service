@@ -1,0 +1,12 @@
+[Unit]  
+Description=PORTAIL ONAS
+[Service]  
+WorkingDirectory=/home/onas/portail/admin/back  
+ExecStart=/home/onas/install/dotnet /home/onas/portail/admin/back/AdminWebApi.dll --urls http://0.0.0.0:8086
+Restart=always  
+RestartSec=10  
+SyslogIdentifier=netcore-portail  
+User=root  
+Environment=ASPNETCORE_ENVIRONMENT=Production  
+[Install]  
+WantedBy=multi-user.target 

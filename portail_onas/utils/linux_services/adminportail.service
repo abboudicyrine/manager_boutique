@@ -1,0 +1,13 @@
+[Unit]  
+Description=ADMIN PORTAIL SONEDE
+[Service]  
+WorkingDirectory=/home/adminportail/  
+ExecStart=/usr/bin/dotnet /home/adminportail/AdminWebApi.dll --urls http://172.16.41.5:9030
+Restart=always  
+RestartSec=10  
+SyslogIdentifier=netcore-admin-portail  
+User=root  
+Environment=ASPNETCORE_ENVIRONMENT=Production  
+[Install]  
+WantedBy=multi-user.target
+

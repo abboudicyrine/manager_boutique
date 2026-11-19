@@ -1,0 +1,12 @@
+[Unit]  
+Description=SONEDE SMT
+[Service]  
+WorkingDirectory=/home/sonede/smt-api 
+ExecStart=/snap/bin/dotnet /home/sonede/smt-api/SMTWebApi.dll --urls http://0.0.0.0:3000
+Restart=always  
+RestartSec=10  
+SyslogIdentifier=netcore-smt  
+User=root  
+Environment=ASPNETCORE_ENVIRONMENT=Production  
+[Install]  
+WantedBy=multi-user.target 

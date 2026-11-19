@@ -1,0 +1,84 @@
+<!-- Section Service ONAS -->
+<section class="faqs-wrap p-t-b-120" id="faqs-accueil-wrap">
+  <div class="container">
+    <!-- Title -->
+    <div class="row">
+      <div class="col-md-12 section-header mb-5">
+        <h1 class="font-weight-bold title">
+          <i class="bi bi-gear mr-3"></i
+          >{{ "service_trt_nos_service" | translate }}
+        </h1>
+      </div>
+    </div>
+    <!-- End Title -->
+    <!-- List of prestation  -->
+    <div class="row">
+      <div class="col-md-12 col-sm-12 mb-4 mb-lg-0 mb-md-0 mb-4">
+        <ngb-accordion
+          #acc="ngbAccordion"
+          class="accordion-service"
+          [closeOthers]="true"
+          activeIds="ngb-panel-0"
+          *ngFor="let prestation of listPrestationAff"
+        >
+          <ngb-panel
+            [title]="
+              currentLanguage === 'fr' ? prestation.lib_fr : prestation.lib_ar
+            "
+          >
+            <ng-template ngbPanelContent>
+              <div class="row info-prestation">
+                <div class="col-md-5 info_prestation">
+                  <div class="row">
+                    <div class="col-md-12">
+                      <h5>
+                        <b>{{ "service_lib_pieces_fournir" | translate }}</b>
+                      </h5>
+                    </div>
+                    <div class="col-md-12">
+                      <ul>
+                        <li *ngFor="let piece of prestation.pieces_fournir">
+                          {{ piece["val_" + currentLanguage] }}
+                          <a
+                            *ngIf="piece.document !== undefined"
+                            [href]="'./assets/docs/' + piece.document"
+                            target="_blank"
+                          >
+                            <b>
+                              {{
+                                "service_lib_telecharger_imprime" | translate
+                              }}
+                            </b>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-5 info_prestation">
+                  <div class="row">
+                    <div class="col-md-12 mt-2">
+                      <h5>
+                        <b>{{ "service_lib_condition" | translate }}</b>
+                      </h5>
+                    </div>
+                    <div class="col-md-12">
+                      <ul>
+                        <li *ngFor="let condition of prestation.conditions_obt">
+                          {{ condition["val_" + currentLanguage] }}
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </ng-template>
+          </ngb-panel>
+        </ngb-accordion>
+      </div>
+      <!-- end of col -->
+    </div>
+    <!-- List of prestation  -->
+  </div>
+</section>
+<!-- End Section Service ONAS -->

@@ -1,0 +1,171 @@
+/* You can add global styles to this file, and also import other style files */
+/* src/assets/styles.scss */
+
+/* 1) Sass modules FIRST */
+@use 'primeicons/primeicons.css';
+@use '@/assets/layout/layout.scss';
+@use '@/assets/demo/demo.scss';
+
+/* PrimeFlex */
+//@import "primeflex/primeflex.css";
+
+/* Ensure toast alerts stay visible above all dialogs, masks, and overlays */
+.p-toast {
+    z-index: 12000 !important;
+}
+
+/* Custom confirmation dialog styling to enforce identical dimensions in LTR and RTL */
+.p-confirm-dialog {
+    width: min(680px, calc(100vw - 3rem)) !important;
+    max-width: 680px !important;
+    min-width: 0 !important;
+}
+
+@media (max-width: 900px) {
+    .p-confirm-dialog {
+        width: min(680px, calc(100vw - 2rem)) !important;
+        max-width: calc(100vw - 2rem) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .p-confirm-dialog {
+        width: calc(100vw - 1.5rem) !important;
+        max-width: calc(100vw - 1.5rem) !important;
+    }
+}
+
+/* Ensure content uses a simple grid layout to prevent text stretching */
+.p-confirm-dialog .p-dialog-content,
+.p-confirm-dialog-content {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start !important;
+    column-gap: 1rem;
+    row-gap: 1rem;
+    width: 100%;
+    padding: 1.5rem !important;
+}
+
+/* Enable grid participation for confirmation message children */
+.p-confirm-dialog-message {
+    display: contents !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: normal !important;
+    line-height: 1.55 !important;
+}
+
+/* The summary block must span across both grid columns */
+.confirmation-summary,
+.confirm-summary,
+.p-confirm-dialog-message + * {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+}
+
+/* Footer layout */
+.p-confirm-dialog .p-dialog-footer {
+    display: flex !important;
+    gap: 0.75rem !important;
+    padding: 1rem 1.5rem !important;
+    justify-content: flex-end !important;
+    width: 100% !important;
+}
+
+/* Align buttons: RTL (first element Reject/Cancel goes left, second Accept/Submit goes right) */
+[dir="rtl"] .p-confirm-dialog .p-dialog-footer {
+    flex-direction: row-reverse !important;
+}
+
+/* Custom premium styling for Topbar notification list items */
+.notification-item {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 1rem !important;
+    width: 100% !important;
+}
+
+.notification-icon {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 12px !important;
+    flex-shrink: 0 !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.notification-icon i {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 1.15rem !important;
+    line-height: 1 !important;
+    transform: none !important;
+    vertical-align: middle !important;
+}
+
+.notification-icon i::before {
+    margin: 0 !important;
+    line-height: 1 !important;
+}
+
+.notification-content {
+    flex: 1 !important;
+    min-width: 0 !important;
+}
+
+/* Variant colors: Information */
+.notification-icon--info {
+    background-color: #EEF5FF !important;
+    color: #2563EB !important;
+}
+.app-dark .notification-icon--info {
+    background-color: rgba(37, 99, 235, 0.15) !important;
+    color: #60A5FA !important;
+}
+
+/* Variant colors: Success */
+.notification-icon--success {
+    background-color: #ECFDF5 !important;
+    color: #10B981 !important;
+}
+.app-dark .notification-icon--success {
+    background-color: rgba(16, 185, 129, 0.15) !important;
+    color: #34D399 !important;
+}
+
+/* Variant colors: Warning */
+.notification-icon--warning {
+    background-color: #FFF7E6 !important;
+    color: #F59E0B !important;
+}
+.app-dark .notification-icon--warning {
+    background-color: rgba(245, 158, 11, 0.15) !important;
+    color: #FBBF24 !important;
+}
+
+/* Variant colors: Error */
+.notification-icon--error {
+    background-color: #FEF2F2 !important;
+    color: #EF4444 !important;
+}
+.app-dark .notification-icon--error {
+    background-color: rgba(239, 68, 68, 0.15) !important;
+    color: #F87171 !important;
+}
+
+/* Ensure PrimeNG dropdown/select overlays have appropriate z-index when appended to body */
+.p-select-overlay,
+.p-dropdown-panel {
+    z-index: 1100;
+}

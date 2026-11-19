@@ -1,0 +1,62 @@
+<!-- Table  listFactures -->
+<div class="row">
+  <div class="col">
+    <div class="card bg-primary shadow">
+      <div class="table-responsive">
+        <table class="table align-items-center table-primary table-flush">
+          <thead class="thead-primary">
+            <tr>
+              <th scope="col">{{ 'stats.impayees.col-num' | translate }}</th>
+              <th scope="col">{{ 'stats.impayees.col-type' | translate }}</th>
+              <th scope="col">{{ 'stats.impayees.col-date' | translate }}</th>
+              <th scope="col">{{ 'stats.impayees.col-montHT' | translate }}</th>
+              <th scope="col">{{ 'stats.impayees.col-montTVA' | translate }}</th>
+              <th scope="col">{{ 'stats.impayees.col-montTTC' | translate }}</th>
+              <th scope="col">{{ 'stats.impayees.col-reste' | translate }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngIf="listFactures.length === 0">
+              <td colspan="7">
+                <div class="d-flex justify-content-center">
+                  <img src="./assets/img/icons/no_data.png" alt="No data available" width="100" height="100" />
+                </div>
+                <div class="d-flex justify-content-center">
+                  <strong>{{'lbl_no_data'| translate }}</strong>
+                </div>
+              </td>
+            </tr>
+            <tr *ngFor="let fact of listFactures">
+              <th scope="row">
+                <div class="media align-items-center">
+                  <div class="media-body">
+                    <span class="mb-0 text-sm">{{ fact.idFactBase }}</span>
+                  </div>
+                </div>
+              </th>
+              <td>
+                {{ fact.type }}
+              </td>
+              <td>
+                {{ fact.dateOff }}
+              </td>
+              <td>
+                {{ fact.mntHTFormated }}
+              </td>
+              <td>
+                {{ fact.mntTVAFormated }}
+              </td>
+              <td>
+                {{ fact.mntTTCFormated }}
+              </td>
+              <td>
+                {{ fact.mntRSTFormated }}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Table  listFactures -->

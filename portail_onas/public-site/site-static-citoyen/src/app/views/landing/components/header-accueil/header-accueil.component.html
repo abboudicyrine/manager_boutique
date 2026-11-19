@@ -1,0 +1,71 @@
+<!-- Header page  -->
+<nav id="home-header" [ngClass]="{'header-fixed': isFixed}" class="navbar navbar-expand-lg text-16">
+    <div class="container" style="padding-top: 15px;">
+        <!-- LOGO + toggleMenu -->
+        <div class="d-flex justify-content-between flex-grow-1 mobile_menu">
+            <a class="navbar-brand-two d-inline-block" href="#">
+                <img [src]="logoImagePath" class="navbar-brand-img"
+                    style="max-width: 250%;margin-top: -10px;" alt="LOGO ONAS">
+            </a>
+            <div class="text-right">
+                <button (click)="isCollapsed = !isCollapsed" class="navbar-toggler" type="button" (click)="toggleMenu()"
+                    [attr.aria-expanded]="menuOpened" aria-controls="collapseExample" data-toggle="collapse"
+                    href="#collapseExample">
+                    <span class="navbar-toggler-icon"></span>
+                    <span class="navbar-toggler-text">Menu</span>
+                </button>
+            </div>
+        </div>
+        <!-- End LOGO + toggleMenu -->
+
+        <!-- Nav bar items -->
+        <div class="collapse navbar-collapse flex-grow-1 text-right" id="collapseExample"
+            style="background-color: transparent; overflow-y: hidden;overflow-x: hidden;" [ngbCollapse]="!menuOpened">
+            <ul id="home-header-mobile-menu" class="navbar-nav ml-auto flex-nowrap">
+                <li class="nav-item" (click)="hidemenu()">
+                    <a [ngClass]="{'scrolled': isFixed}" href="#" scrollTo="intro-wrap"
+                        class="nav-link m-2 menu-item nav-active">{{'header_menu_accueil'|translate}}</a>
+                </li>
+                <li (click)="hidemenu()" class="nav-item">
+                    <a [ngClass]="{'scrolled': isFixed}" href="#" scrollTo="features-wrap"
+                        class="nav-link m-2 menu-item nav-active">{{'header_menu_presentation'|translate}}</a>
+                </li>
+                <li (click)="hidemenu()" class="nav-item">
+                    <a [ngClass]="{'scrolled': isFixed}" href="#" scrollTo="contacts-wrap"
+                        class="nav-link m-2 menu-item">{{'header_menu_nous_contacter'|translate}}</a>
+                </li>
+                <li (click)="hidemenu()" class="nav-item">
+                    <a [ngClass]="{'scrolled': isFixed}" href="#" scrollTo="faqs-accueil-wrap"
+                        class="nav-link m-2 menu-item">{{'header_menu_nos_service'|translate}}</a>
+                </li>
+                <li (click)="hidemenu()" class="nav-item">
+                    <a [ngClass]="{'scrolled': isFixed}" href="#" scrollTo="tarification-wrap"
+                        class="nav-link m-2 menu-item">{{'header_menu_tarification'|translate}}</a>
+                </li>
+            </ul>
+            <ul id="home-header-mobile-menu" class="navbar-nav ml-auto flex-nowrap">
+                <li (click)="hidemenu()" class="nav-item" style="display: flex; align-items: center;">
+
+                    <!-- For the first item FRANÇAIS -->
+                    <a [ngClass]="{'scrolled': isFixed}" (click)="onChangeLang('fr')" type="button"
+                        style="font-size: x-small; display: flex; align-items: center;">
+                        <span style="margin-right: 5px;">FRANÇAIS</span>
+                        <img src="./assets/images/icon/france.png" alt="Flag Icon" class="flag-icon">
+                    </a>
+
+                    <!-- For the second item العربية -->
+                    <a [ngClass]="{'scrolled': isFixed}" (click)="onChangeLang('ar')" type="button"
+                        style="font-size: x-small; display: flex; align-items: center; margin-left: 10px;">
+                        <span style="margin-right: 5px;">العربية</span>
+                        <img src="./assets/images/icon/tunisia.png" alt="Flag Icon" class="flag-icon">
+                    </a>
+
+                </li>
+                <br>
+            </ul>
+
+        </div>
+        <!--End Nav bar items -->
+    </div>
+</nav>
+<!-- End Header page  -->

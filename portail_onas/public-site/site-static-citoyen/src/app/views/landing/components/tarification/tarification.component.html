@@ -1,0 +1,106 @@
+<!-- Section of tarification -->
+<section id="tarification-wrap" class="left-image-wrap p-t-b-120">
+  <div class="container" style="padding-bottom: 30px !important">
+    <div class="row_t">
+      <!-- Title -->
+      <div class="col-md-12 section-header mb-5">
+        <h1 class="font-weight-bold title">
+          <i class="bi bi-cash mr-3"></i
+          >{{ "header_menu_tarification" | translate }}
+        </h1>
+      </div>
+      <!-- End col -->
+      <!-- IMG structure des redevances s'assainisseemnt -->
+      <div class="col-md-12 col-sm-12 mb-5 mb-lg-0 mb-md-0 mt-mb-5 mt-lg-5">
+        <div class="row">
+          <!-- Usage -->
+          <div class="col-md-12 col-sm-6 mb-4">
+            <div class="card">
+              <div class="card-body pt-3 pb-3">
+                <h4 class="card-title font-weight-bold">
+                  {{ "tarification_titre_usage" | translate }}
+                </h4>
+                <select [(ngModel)]="selectedUsage">
+                  <option
+                    *ngFor="let item of listTarif"
+                    [value]="item.lib_usage_fr"
+                  >
+                    {{
+                      currentLanguage === "fr"
+                        ? item.lib_usage_fr
+                        : item.lib_usage_ar
+                    }}
+                  </option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <!-- end of col  -->
+          <!-- Description -->
+          <div class="col-md-12 col-sm-6 mb-4">
+            <div
+              class="card"
+              *ngIf="getDescription(selectedUsage, 'fr' || 'ar') !== ''"
+            >
+              <div class="card-body pt-3 pb-3">
+                <h4 class="card-title font-weight-bold">
+                  {{ "tarification_titre_descr" | translate }}
+                </h4>
+                <p class="m-0">
+                  {{
+                    currentLanguage === "fr"
+                      ? getDescription(selectedUsage, "fr")
+                      : getDescription(selectedUsage, "ar")
+                  }}
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- end of col  -->
+          <!-- Condition IMG -->
+          <div class="col-md-12 col-sm-6 mb-lg-0 mb-md-0 mb-sm-0">
+            <div class="card">
+              <table class="table">
+                <tr>
+                  <td class="text-center">
+                    <div
+                      class="img-responsive w-100 mb-4 landscape-image"
+                      *ngIf="currentLanguage === 'fr'"
+                    >
+                      <img
+                        [src]="getImage(selectedUsage, 'fr')"
+                        alt="French Image"
+                        class="fr-image"
+                      /><!-- (click)="onImageClick($event)" -->
+                    </div>
+                    <div
+                      class="img-responsive w-100 mb-4 landscape-image"
+                      *ngIf="currentLanguage === 'ar'"
+                    >
+                      <img
+                        [src]="getImage(selectedUsage, 'ar')"
+                        alt="Arabic Image"
+                        class="ar-image"
+                      />
+                      <!-- (click)="onImageClick($event)" -->
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </div>
+          <!-- end of col  -->
+        </div>
+        <div class="row mt-5">
+          <img
+            class="img-responsive w-100 mb-4 landscape-image"
+            [src]="getImagePath()"
+            alt="Tarif"
+          />
+        </div>
+      </div>
+      <!-- end of col -->
+    </div>
+  </div>
+</section>
+<!-- End Section of tarification -->

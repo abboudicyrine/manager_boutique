@@ -1,0 +1,294 @@
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: #888; /* You can adjust the color as needed */
+}
+
+.mb-4 {
+  margin-bottom: 1rem; /* You can adjust the margin as needed */
+}
+
+.style-text {
+  font-size: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+.form-horizontal {
+  background-color: #f5f5f5;
+  font-family: "Ubuntu", sans-serif;
+  text-align: center;
+  box-shadow: 2px 2px 10px #999;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.form-horizontal .heading {
+  color: #404040;
+  background-color: #fff;
+  font-size: 25px;
+  font-weight: 600;
+  padding: 15px;
+  margin: 0 0 15px 0;
+}
+
+.form-horizontal .form-icon {
+  color: #05206c;
+  font-size: 60px;
+  margin-bottom: 30px;
+  position: relative;
+  animation: animate 3s;
+  animation-iteration-count: infinite;
+}
+
+.form-horizontal .form-icon:after {
+  content: "";
+  background-color: #909090;
+  height: 5px;
+  width: 70px;
+  margin: 0 auto;
+  border-radius: 50%;
+  display: block;
+}
+
+.form-horizontal .form-group {
+  margin: 0 20px 30px;
+  position: relative;
+}
+
+.form-horizontal .form-group:nth-last-child(2) {
+  margin-bottom: 20px;
+}
+
+.form-horizontal .form-group:last-child {
+  margin: 0;
+}
+
+.form-horizontal .form-control {
+  color: #808080;
+  background-color: transparent;
+  font-size: 18px;
+  height: 45px;
+  padding: 10px 8px;
+  border: 2px solid rgba(0, 0, 0, 0.15);
+  box-shadow: 0 0 0 0 transparent;
+  display: inline-block;
+}
+
+.form-control::placeholder {
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.3);
+}
+
+.form-horizontal .form-control:focus {
+  color: #05206c;
+  border-color: #05206c;
+  box-shadow: none;
+}
+
+.form-horizontal .create_account {
+  color: #909090;
+  font-size: 17px;
+  margin-bottom: 15px;
+  display: inline-block;
+  transition: all 0.3s;
+}
+
+.form-horizontal .create_account:hover {
+  color: #111;
+}
+
+.form-horizontal .btn {
+  color: #fff;
+  background-color: #05206c;
+  font-size: 20px;
+  font-weight: 700;
+  width: 100%;
+  padding: 13px 90px;
+  margin: 0 auto;
+  border: none;
+  border-top: 3px dashed transparent;
+  border-radius: 0;
+  display: block;
+  transition: all 0.5s;
+}
+
+.form-horizontal .btn:focus,
+.form-horizontal .btn:hover {
+  border-top: 3px dashed #fff;
+  box-shadow: -1px 1px 15px #505050 inset;
+}
+
+.form-icon {
+  color: #f5f5f5;
+  font-size: 30px;
+  margin-bottom: 5px;
+  position: relative;
+  animation: animate 3s;
+  animation-iteration-count: infinite;
+}
+@keyframes animate {
+  0% {
+    top: 0;
+  }
+
+  50% {
+    top: -15px;
+  }
+
+  100% {
+    top: 0;
+  }
+}
+
+@keyframes animate {
+  0% {
+    top: 0;
+  }
+
+  50% {
+    top: -15px;
+  }
+
+  100% {
+    top: 0;
+  }
+}
+
+.pulsating-button {
+  background-color: #4caf50; /* Green color, you can change it */
+  color: #ffffff; /* White text, you can change it */
+  font-size: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+  animation: pulsate 2s infinite, animate 3s infinite; /* Combining animations */
+}
+
+@keyframes pulsate {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  50% {
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.welcome-text {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0;
+  animation: fadeInUp 1.5s ease-in-out;
+}
+/*************************************/
+
+.form-icon:after {
+  content: "";
+  background-color: #909090;
+  height: 5px;
+  width: 70px;
+  margin: 0 auto;
+  border-radius: 50%;
+  display: block;
+}
+
+/* Animation */
+@keyframes pulsate {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  50% {
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+}
+
+@keyframes animate {
+  0% {
+    top: 0;
+  }
+
+  50% {
+    top: -15px;
+  }
+
+  100% {
+    top: 0;
+  }
+}
+
+/* Scroll Animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.welcome-text {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0; /* Set initial opacity to 0 */
+  color: #fff; /* Set the text color to white */
+  animation: fadeInUp 1.5s ease-in-out forwards; /* Add forwards to keep the final state */
+}
+.py-lg-6 {
+  padding-bottom: 5.5rem !important; /* Your original style */
+
+  /* Add styles to override or ignore padding if needed */
+}
+.input-group.input-group-alternative:hover {
+  box-shadow: 0 0 10px rgba(0, 89, 255, 0.1); /* Add shadow effect on hover */
+  border-color: #004b95; /* Change border color on hover */
+}
+.link-animation {
+  transition: transform 0.3s ease, color 0.3s ease; /* Add transition for smooth animation */
+}
+
+.link-animation:hover {
+  color: #fff; /* Change text color on hover */
+  transform: translateY(-2px); /* Move the link up slightly on hover */
+}
+.bold-text {
+  font-size: 16px;
+  font-weight: bold;
+}

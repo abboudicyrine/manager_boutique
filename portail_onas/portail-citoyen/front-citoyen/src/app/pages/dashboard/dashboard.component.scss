@@ -1,0 +1,13 @@
+::ng-deep ngb-modal-backdrop {
+  z-index: 999 !important;
+}
+::ng-deep ngb-modal-window {
+  z-index: 999 !important;
+}
+
+::ng-deep .modal-dialog {
+  max-width: 80% !important;
+  width: max-content !important;
+  min-width: 350px !important;
+  margin: 2rem auto !important;
+}

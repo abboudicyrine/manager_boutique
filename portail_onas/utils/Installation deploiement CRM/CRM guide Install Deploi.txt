@@ -1,0 +1,23 @@
+INSTALLATION : 
+1 - Installation de LINUX
+2 - Installation de .NET CORE 6.0
+3 - Installation de NGINX
+4 - Installation de MONGO DB
+
+DEPLOIEMENT :
+1 - Créer un dossier crm-onas dans le dossier html de NGINX
+2 - Copier le BUILD de CRM-STATIC dans le repertoire html
+3 - Configuer NGINX pour prendre en consideration crm-onas
+4 - Redémarrer NGINX
+5 - Créer un dossier pour le déploiement de crm dynamique
+6 - Copier le BUILD de crm dynamique dans le dossier
+7- Créer un service LINUX pour le démarrage du crm dynamique
+8 - Créer un dossier pour le crm synchro
+9 - Copier le BUILD de crm synchro dans le dossier
+10 - Créer un service pour le demarrage de crm synchro
+11 - Paramétrage de la base MONGO
+
+MONGODB :
+1 - Création d'une base vierge
+2 - Création d'un user/mdp pour cette base avec un privilege total
+3 - Activation du MODE SECURISE de MONGO : Pour n'autoriser la connexion a mongo qu'a travers un LOGIN et MDP

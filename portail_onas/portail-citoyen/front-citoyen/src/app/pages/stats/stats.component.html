@@ -1,0 +1,166 @@
+<!-- stat all  -->
+<div class="row">
+  <!-- nbreImpayees -->
+  <div class="col-xl-3 col-lg-6" (click)="open(mdlImpayees, '', '', '')">
+    <div class="card card-stats hover-card mb-4 mb-xl-0">
+      <div class="card-body">
+        <div class="row">
+          <div class="col">
+            <h3 class="card-title text-uppercase text-muted mb-0" style="display: flex;">
+              {{ 'stats.crd-tlt-impaye' | translate }}
+            </h3>
+            <span class="h2 font-weight-bold mb-0" style="font-size: xx-large;" style="display: flex;">
+              {{ nbreImpayees$ | async }}
+            </span>
+          </div>
+          <div class="col-auto">
+            <div class="icon icon-shape bg-danger text-white rounded-circle shadow">
+              <i class="fas fa-money-bill"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End nbreImpayees -->
+  <!-- nbreNotification -->
+  <div class="col-xl-3 col-lg-6" (click)="open(mdlNotif, '', '', '')">
+    <div class="card card-stats hover-card mb-4 mb-xl-0">
+      <div class="card-body">
+        <div class="row">
+          <div class="col">
+            <h3 class="card-title text-uppercase text-muted mb-0" style="display: flex;">
+              {{ 'stats.crd-tlt-notif' | translate }}
+            </h3>
+            <span class="h2 font-weight-bold mb-0" style="font-size: xx-large;" style="display: flex;">
+              {{ nbreNotification$ | async }}
+            </span>
+          </div>
+          <div class="col-auto">
+            <div class="icon icon-shape bg-warning text-white rounded-circle shadow">
+              <i class="fas fa-envelope"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End nbreNotification -->
+  <!-- nbreReclamEnCours -->
+  <div class="col-xl-3 col-lg-6" (click)="open(mdlReclamEnCours, '', '', '')">
+    <div class="card card-stats hover-card mb-4 mb-xl-0">
+      <div class="card-body">
+        <div class="row">
+          <div class="col">
+            <h3 class="card-title text-uppercase text-muted mb-0" style="display: flex;">
+              {{ 'stats.crd-tlt-dos-encour' | translate }}
+            </h3>
+            <span class="h2 font-weight-bold mb-0" style="font-size: xx-large;" style="display: flex;">
+              {{ nbreReclamEnCours$ | async }}
+            </span>
+          </div>
+          <div class="col-auto">
+            <div class="icon icon-shape bg-yellow text-white rounded-circle shadow">
+              <i class="fas fa-folder-open"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End nbreReclamEnCours -->
+  <!-- nbreReclamEnAnnul -->
+  <div class="col-xl-3 col-lg-6" (click)="open(mdlReclamRejetes, '', '', '')">
+    <div class="card card-stats hover-card mb-4 mb-xl-0">
+      <div class="card-body">
+        <div class="row">
+          <div class="col">
+            <h3 class="card-title text-uppercase text-muted mb-0" style="display: flex;">
+              {{ 'stats.crd-tlt-dos-rejeter' | translate }}
+            </h3>
+            <span class="h2 font-weight-bold mb-0" style="font-size: xx-large;" style="display: flex;">
+              {{ nbreReclamEnAnnul$ | async }}
+            </span>
+          </div>
+          <div class="col-auto">
+            <div class="icon icon-shape bg-info text-white rounded-circle shadow">
+              <i class="fas fa-folder"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End nbreReclamEnAnnul -->
+</div>
+<!-- model Impayees -->
+<ng-template #mdlImpayees let-c="close" let-d="dismiss">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-title-default">
+        {{ 'stats.lbl-list-impayees' | translate }}
+      </h2>
+      <button type="button" class="close" data-dismiss="modal" aria-label="Close" (click)="d('Cross click')"
+        style="display: contents;">
+        <span aria-hidden="true"> <mat-icon>cancel</mat-icon></span>
+      </button>
+    </div>
+    <div class="modal-body">
+      <app-impayees></app-impayees>
+    </div>
+  </div>
+</ng-template>
+
+<!-- model Notif -->
+<ng-template #mdlNotif let-c="close" let-d="dismiss">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-title-default">
+        {{ 'stats.lbl-list-notif' | translate }}
+      </h2>
+      <button type="button" class="close" data-dismiss="modal" aria-label="Close" (click)="d('Cross click')"
+        style="display: contents;">
+        <span aria-hidden="true"> <mat-icon>cancel</mat-icon></span>
+      </button>
+    </div>
+    <div class="modal-body">
+      <app-notification></app-notification>
+    </div>
+  </div>
+</ng-template>
+
+<!-- model ReclamEnCours -->
+<ng-template #mdlReclamEnCours let-c="close" let-d="dismiss">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-title-default">
+        {{ 'stats.lbl-list-reclam-encours' | translate }}
+      </h2>
+      <button type="button" class="close" data-dismiss="modal" aria-label="Close" (click)="d('Cross click')"
+        style="display: contents;">
+        <span aria-hidden="true"> <mat-icon>cancel</mat-icon></span>
+      </button>
+    </div>
+    <div class="modal-body">
+      <app-reclamencours></app-reclamencours>
+    </div>
+  </div>
+</ng-template>
+
+<!-- model ReclamRejetes -->
+<ng-template #mdlReclamRejetes let-c="close" let-d="dismiss">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-title-default">
+        {{ 'stats.lbl-list-reclam-rejetees' | translate }}
+      </h2>
+      <button type="button" class="close" data-dismiss="modal" aria-label="Close" (click)="d('Cross click')"
+        style="display: contents;">
+        <span aria-hidden="true"> <mat-icon>cancel</mat-icon></span>
+      </button>
+    </div>
+    <div class="modal-body">
+      <app-reclamrejetes></app-reclamrejetes>
+    </div>
+  </div>
+</ng-template>

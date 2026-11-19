@@ -1,0 +1,47 @@
+:host ::ng-deep .custom-carousel {
+    .p-carousel-indicators {
+        padding: 1rem;
+        .p-carousel-indicator {
+            button {
+                width: 0.75rem;
+                height: 0.75rem;
+                border-radius: 50%;
+                background-color: #cbd5e1;
+                transition: all 0.3s;
+                border: 2px solid transparent;
+
+                &:hover {
+                    background-color: #004a99;
+                }
+            }
+
+            &.p-highlight button {
+                background-color: #00a651;
+                width: 1.5rem;
+                border-radius: 10px;
+            }
+        }
+    }
+
+    .p-carousel-prev,
+    .p-carousel-next {
+        width: 3rem;
+        height: 3rem;
+        background: white;
+        border: 1px solid #f1f5f9;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        border-radius: 50%;
+        color: #004a99;
+        transition: all 0.3s;
+
+        &:hover {
+            background: #004a99;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        &:active {
+            transform: scale(0.95);
+        }
+    }
+}

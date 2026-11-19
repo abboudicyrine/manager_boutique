@@ -1,0 +1,103 @@
+2026-07-24 11:44:28.430 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-07-24 11:44:28.487 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 11:44:30.491 +01:00 [Information] Début synchro : 11:44:30
+2026-07-24 11:44:30.665 +01:00 [Information] Début synchro des utilisateurs à :11:44:30
+2026-07-24 11:44:30.945 +01:00 [Information] Fin synchro des utilisateurs avec 8 utilisateurs à : 11:44:30
+2026-07-24 11:44:30.946 +01:00 [Information] Début synchro des roles utilisateur à :11:44:30
+2026-07-24 11:44:30.971 +01:00 [Error] Error synchronizing module 'UTL'.
+System.InvalidCastException: Specified cast is not valid.
+   at Oracle.ManagedDataAccess.Client.OracleDataReader.GetInt32(Int32 i)
+   at GMF.GestionMetierGmf.OutilData.GetIntFromReader(IDataReader reader, String col) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\OutilData.cs:line 61
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.CreateFromReader(OracleDataReader reader) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 66
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.ListHistoRoleClientDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 24
+   at AdminWebApi.Synchronisation.SynchroniserRolesUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 206
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 140
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 80
+2026-07-24 11:44:30.971 +01:00 [Information] Fin synchro : 11:44:30
+2026-07-24 11:54:56.806 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-07-24 11:54:56.918 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 11:54:57.178 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:5000/ - -
+2026-07-24 11:54:57.244 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:5000/ - - - 307 0 - 70.7205ms
+2026-07-24 11:54:57.298 +01:00 [Information] Request starting HTTP/2 GET https://localhost:5001/ - -
+2026-07-24 11:54:57.329 +01:00 [Information] Request finished HTTP/2 GET https://localhost:5001/ - - - 404 0 - 30.5260ms
+2026-07-24 11:54:58.889 +01:00 [Information] Début synchro : 11:54:58
+2026-07-24 11:55:06.246 +01:00 [Information] Début synchro des utilisateurs à :11:55:06
+2026-07-24 11:55:21.209 +01:00 [Information] Fin synchro des utilisateurs avec 8 utilisateurs à : 11:55:21
+2026-07-24 11:55:24.462 +01:00 [Information] Début synchro des roles utilisateur à :11:55:24
+2026-07-24 11:56:00.366 +01:00 [Error] Error synchronizing module 'UTL'.
+System.InvalidCastException: Specified cast is not valid.
+   at Oracle.ManagedDataAccess.Client.OracleDataReader.GetInt32(Int32 i)
+   at GMF.GestionMetierGmf.OutilData.GetIntFromReader(IDataReader reader, String col) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\OutilData.cs:line 61
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.CreateFromReader(OracleDataReader reader) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 66
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.ListHistoRoleClientDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 24
+   at AdminWebApi.Synchronisation.SynchroniserRolesUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 206
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 140
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 80
+2026-07-24 11:56:08.996 +01:00 [Information] Fin synchro : 11:56:08
+2026-07-24 11:58:19.609 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-07-24 11:58:19.665 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 11:58:21.652 +01:00 [Information] Début synchro : 11:58:21
+2026-07-24 11:58:21.828 +01:00 [Information] Début synchro des utilisateurs à :11:58:21
+2026-07-24 11:58:22.111 +01:00 [Information] Fin synchro des utilisateurs avec 8 utilisateurs à : 11:58:22
+2026-07-24 11:58:22.112 +01:00 [Information] Début synchro des roles utilisateur à :11:58:22
+2026-07-24 11:58:22.136 +01:00 [Error] Error synchronizing module 'UTL'.
+System.InvalidCastException: Specified cast is not valid.
+   at Oracle.ManagedDataAccess.Client.OracleDataReader.GetInt32(Int32 i)
+   at GMF.GestionMetierGmf.OutilData.GetIntFromReader(IDataReader reader, String col) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\OutilData.cs:line 61
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.CreateFromReader(OracleDataReader reader) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 66
+   at GMF.GestionMetierGmf.GestionGmfHistoRoleClient.ListHistoRoleClientDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoRoleClient.cs:line 24
+   at AdminWebApi.Synchronisation.SynchroniserRolesUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 206
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 140
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 80
+2026-07-24 11:58:22.137 +01:00 [Information] Fin synchro : 11:58:22
+2026-07-24 12:05:37.652 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-07-24 12:05:37.710 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 12:05:39.688 +01:00 [Information] Début synchro : 12:05:39
+2026-07-24 12:05:39.858 +01:00 [Information] Début synchro des utilisateurs à :12:05:39
+2026-07-24 12:05:40.135 +01:00 [Information] Fin synchro des utilisateurs avec 8 utilisateurs à : 12:05:40
+2026-07-24 12:05:40.135 +01:00 [Information] Début synchro des roles utilisateur à :12:05:40
+2026-07-24 12:05:40.150 +01:00 [Information] Fin synchro des roles utilisateurs avec 14 roles à : 12:05:40
+2026-07-24 12:05:40.167 +01:00 [Information] Fin synchro : 12:05:40
+2026-07-24 12:06:42.529 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-24 12:06:42.598 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-07-24 12:06:42.657 +01:00 [Information] CORS policy execution successful.
+2026-07-24 12:06:42.678 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/refreshaccueil - - - 204 - - 155.2951ms
+2026-07-24 12:06:42.703 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - -
+2026-07-24 12:06:43.119 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-07-24 12:06:43.144 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-07-24 12:06:43.158 +01:00 [Information] CORS policy execution successful.
+2026-07-24 12:06:43.162 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/refreshaccueil - - - 404 0 - 459.2142ms
+2026-07-24 12:06:51.006 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - -
+2026-07-24 12:06:51.010 +01:00 [Information] CORS policy execution successful.
+2026-07-24 12:06:51.010 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - - - 204 - - 3.9287ms
+2026-07-24 12:06:51.012 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 59
+2026-07-24 12:06:51.012 +01:00 [Information] CORS policy execution successful.
+2026-07-24 12:06:51.013 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 59 - 404 0 - 1.0333ms
+2026-07-24 12:06:53.573 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 59
+2026-07-24 12:06:53.573 +01:00 [Information] CORS policy execution successful.
+2026-07-24 12:06:53.573 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 59 - 404 0 - 0.8428ms
+2026-07-24 12:06:58.781 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/utilisateur/auth - -
+2026-07-24 12:06:58.782 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/utilisateur/auth - - - 404 0 - 0.4664ms
+2026-07-24 12:09:16.474 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-07-24 12:09:16.527 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 12:09:18.526 +01:00 [Information] Début synchro : 12:09:18
+2026-07-24 12:09:18.743 +01:00 [Information] Début synchro des impayées à :12:09:18
+2026-07-24 12:09:19.087 +01:00 [Information] Fin synchro des impayéess avec 25 factures à : 12:09:19
+2026-07-24 12:09:19.097 +01:00 [Information] Fin synchro : 12:09:19
+2026-07-24 12:10:44.629 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - -
+2026-07-24 12:10:44.756 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-07-24 12:10:44.833 +01:00 [Information] CORS policy execution successful.
+2026-07-24 12:10:44.852 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/auth - - - 204 - - 233.4152ms
+2026-07-24 12:10:44.873 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 56
+2026-07-24 12:10:44.888 +01:00 [Information] CORS policy execution successful.
+2026-07-24 12:10:44.894 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/auth application/json 56 - 404 0 - 20.0989ms

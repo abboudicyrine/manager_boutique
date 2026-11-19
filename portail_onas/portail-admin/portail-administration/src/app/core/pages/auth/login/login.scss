@@ -1,0 +1,102 @@
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(14px);
+}
+
+.brand-chip {
+  width: 490px;
+  height: 90px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+
+/* ===== Genesis-like buttons (Google/Apple) ===== */
+.social-btn {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  color: rgba(255, 255, 255, 0.92) !important;
+  border-radius: 999px !important;
+  height: 44px;
+}
+
+.social-btn:hover {
+  background: rgba(255, 255, 255, 0.18) !important;
+  border-color: rgba(255, 255, 255, 0.28) !important;
+}
+
+.social-btn:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.18) !important;
+}
+
+/* Put icon + label like Genesis */
+:host ::ng-deep .social-btn .p-button-label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+:host ::ng-deep .social-btn .p-button-icon {
+  font-size: 1rem;
+}
+
+/* ===== Genesis-like Login button ===== */
+.login-btn {
+  border-radius: 999px !important;
+  height: 46px;
+  //background: rgba(255, 255, 255, 0.96) !important;
+  // border: 1px solid rgba(255, 255, 255, 0.96) !important;
+  color: #0a268b !important;
+  /* looks like Genesis dark text on white */
+  font-weight: 700;
+}
+
+.login-btn:hover {
+  //background: #ffffff !important;
+  // border-color: #ffffff !important;
+}
+
+.login-btn:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25) !important;
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+}
+
+/* Inputs pill */
+:host ::ng-deep .p-inputtext,
+:host ::ng-deep .p-password-input {
+  border-radius: 999px;
+}
+
+/* Make inputs look more Genesis (soft) */
+:host ::ng-deep .p-inputtext,
+:host ::ng-deep .p-password-input {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  // color: rgba(255, 255, 255, 0.92);
+}
+
+:host ::ng-deep .p-inputtext:focus,
+:host ::ng-deep .p-password-input:focus {
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.12);
+}
+
+/* Checkbox label color */
+:host ::ng-deep .p-checkbox-label {
+  // color: rgba(255, 255, 255, 0.72);
+}
+
+/* Divider "or" spacing */
+:host ::ng-deep .p-divider-content {
+  background: transparent;
+}

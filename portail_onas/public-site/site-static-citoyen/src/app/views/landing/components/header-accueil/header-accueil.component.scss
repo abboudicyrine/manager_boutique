@@ -1,0 +1,430 @@
+#home-header {
+  position: fixed;
+  width: 100%;
+  background: transparent;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 50px 0; /* Adjust the padding as needed */
+  transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+  z-index: 9999;
+}
+
+#home-header-mobile-menu {
+  align-items: flex-end;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  background-color: transparent;
+  -webkit-text-decoration-skip: objects;
+}
+
+.mobile_menu {
+  height: 60px;
+  align-items: center;
+  a {
+    height: 60px;
+    width: 60px;
+  }
+}
+
+#home-header > .container {
+  height: auto;
+}
+
+.hometop-btn:hover ::ng-deep .mat-button-focus-overlay {
+  display: none;
+}
+
+#home-header:not(.header-fixed) .hometop-btn ::ng-deep .mat-button-ripple {
+  top: -22px;
+  bottom: -22px;
+}
+
+.header-fixed {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  padding: 0 !important;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.14), 0 4px 8px rgba(0, 0, 0, 0.28);
+  animation: slideDown 0.6s forwards;
+  transition: all 0.5s ease-in-out !important;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.header-fixed .container {
+  height: 100px !important;
+}
+
+.header-fixed .hometop-btn {
+  line-height: 60px !important;
+}
+
+.home-logo {
+  display: flex;
+  align-items: center;
+  a {
+    display: inherit;
+  }
+}
+
+#menu-toggle {
+  display: none;
+  position: absolute;
+  right: 5px;
+  top: 10px;
+}
+
+.icon-button {
+  .mat-icon {
+    font-size: 20px;
+  }
+}
+
+// dropdown menu
+nav {
+  ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    position: relative;
+    li {
+      display: inline-block;
+      a {
+        display: block;
+        color: #e4e4e4;
+        cursor: pointer;
+      }
+      a::before,
+      a::after {
+        text-align: center;
+        display: inline-block;
+        opacity: 0;
+        -webkit-transition: -webkit-transform 0.3s, opacity 0.2s;
+        -moz-transition: -moz-transform 0.3s, opacity 0.2s;
+        transition: transform 0.3s, opacity 0.2s;
+      }
+      .scrolled {
+        color: black; /* Change the color as needed */
+      }
+      a::before {
+        margin-right: 10px;
+        content: "[";
+        -webkit-transform: translateX(20px);
+        -moz-transform: translateX(20px);
+        transform: translateX(20px);
+      }
+
+      a::after {
+        margin-left: 10px;
+        content: "]";
+        -webkit-transform: translateX(-20px);
+        -moz-transform: translateX(-20px);
+        transform: translateX(-20px);
+      }
+
+      a:hover::before,
+      a:hover::after,
+      a:focus::before,
+      a:focus::after {
+        opacity: 1;
+        -webkit-transform: translateX(0px);
+        -moz-transform: translateX(0px);
+        transform: translateX(0px);
+      }
+
+      ul {
+        text-align: left;
+        li {
+          box-shadow: 0 1px 15px 1px rgba(0, 0, 0, 0.04),
+            0 1px 6px rgba(0, 0, 0, 0.04);
+          text-align: center;
+          padding: 10px;
+          cursor: pointer;
+          &:first-child {
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px;
+          }
+          &:last-child {
+            border-bottom-right-radius: 10px;
+            border-bottom-left-radius: 10px;
+          }
+          ul {
+            text-align: left;
+            background: transparent;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* Hide Dropdowns by Default */
+
+nav ul ul {
+  position: absolute;
+  top: 50px;
+  opacity: 0;
+  visibility: hidden;
+  transform-origin: 0% 0%;
+  transition: transform 0.3s, opacity 0.3s;
+  transform-style: preserve-3d;
+  transform: rotateX(-75deg);
+  position: absolute;
+  top: 50px;
+  /* the height of the main nav */
+}
+
+/* Display Dropdowns on Hover */
+
+nav ul li:hover > ul {
+  opacity: 1;
+  visibility: visible;
+  transform: rotateX(0deg);
+}
+
+/* Fisrt Tier Dropdown */
+
+nav ul ul li {
+  width: 170px;
+  float: none;
+  display: list-item;
+  position: relative;
+}
+
+/* Second, Third and more Tiers	*/
+
+nav ul ul ul li {
+  position: relative;
+  top: -50px;
+  left: 145px;
+}
+
+/* Change this in order to change the Dropdown symbol */
+li > a:after {
+  content: " ▼"; /* Changed from "+" to "▼" for downward arrow */
+}
+
+li > a:only-child:after {
+  content: ""; /* Empty content for single-child links */
+}
+@media (max-width: 991px) {
+  #home-header {
+    padding: 0;
+  }
+  #home-header > .container {
+    height: 60px;
+    padding: 0;
+  }
+  .menu-opened:host .header-mobile-top {
+    padding: 13px 0;
+  }
+  #menu-toggle {
+    display: block;
+  }
+  .menu-opened:host .container {
+    height: auto !important;
+  }
+  .home-logo {
+    margin-left: 15px;
+  }
+  .top-menu {
+    display: none !important;
+  }
+  .menu-opened:host .top-menu {
+    display: block !important;
+    width: 100% !important;
+    flex: none !important;
+    background: #f3f3f3;
+  }
+  .menu-opened:host .top-menu button {
+    display: block;
+    width: 100%;
+    line-height: 56px !important;
+  }
+}
+
+.menu-opened {
+  display: block;
+  transition: all 0.3s ease; /* Smooth transition effect */
+}
+
+/* Example styling for the menu when opened */
+.menu-opened {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  max-width: 300px;
+  overflow: auto;
+}
+.navbar-toggler-icon {
+  width: 24px;
+  height: 2px;
+  background-color: #000;
+  display: inline-block;
+  position: relative;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: #000;
+}
+
+.navbar-toggler-icon::before {
+  transform: translateY(-4px);
+}
+
+.navbar-toggler-icon::after {
+  transform: translateY(4px);
+}
+
+/* Navbar Toggler when Opened */
+.menu-opened .navbar-toggler-icon::before {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.menu-opened .navbar-toggler-icon::after {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+.menu-opened .navbar-toggler-icon {
+  background-color: transparent;
+}
+/* First line */
+.navbar-toggler-icon::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #000;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+/* Second line */
+.navbar-toggler-icon::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #000;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+/* Navbar Toggler Text */
+.navbar-toggler-text {
+  margin-left: 10px;
+  font-size: 16px;
+}
+
+/* Adjustments for mobile view */
+@media (max-width: 991px) {
+  .navbar-toggler-text {
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 765px) {
+  .mobile_menu {
+    height: 60px;
+    align-items: center;
+    padding: 0px 20px;
+  }
+}
+
+/* Style for the dropdown items */
+#langDropdown a {
+  /* Add your styles for the dropdown items here */
+  color: #333; /* Example text color */
+  padding: 10px; /* Example padding */
+  display: block;
+  text-decoration: none;
+  transition: background-color 0.3s ease; /* Example transition */
+}
+@media (max-width: 768px) {
+  #home-header.header-fixed {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+  }
+}
+.dropdown-menu-right.show {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.dropdown-menu-right a {
+  color: #333; /* Change color as needed */
+  text-decoration: none; /* Remove underline */
+  display: block; /* Make it block-level for full width */
+  padding: 0.5rem 1rem; /* Adjust padding as needed */
+}
+
+.dropdown-menu-right a:hover,
+.dropdown-menu-right a:focus {
+  background-color: #f8f9fa; /* Change background color on hover/focus */
+  color: #555; /* Change text color on hover/focus */
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: transparent;
+  color: inherit;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+  z-index: 1000; /* Updated z-index value */
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown.show .dropdown-content {
+  display: block;
+}
+.flag-icon {
+  width: 15px;
+  height: auto;
+  margin-right: 6px !important;
+}
+

@@ -1,0 +1,16 @@
+2026-08-03 10:46:07.105 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-08-03 10:46:07.162 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-03 10:46:10.075 +01:00 [Information] Début synchro : 10:46:10
+2026-08-03 10:46:10.147 +01:00 [Information] Début synchro des encaissement WEB à :10:46:10
+2026-08-03 10:46:10.153 +01:00 [Information] Fin synchro des encaissements WEB avec 0 encaissements à : 10:46:10
+2026-08-03 10:46:10.163 +01:00 [Information] Début synchro des histo réclamation à :10:46:10
+2026-08-03 10:46:10.550 +01:00 [Information] Fin synchro des histo réclamations avec 2 réclamations à : 10:46:10
+2026-08-03 10:46:10.553 +01:00 [Information] Début synchro des réclamations WEB à :10:46:10
+2026-08-03 10:46:10.563 +01:00 [Information] Fin synchro des réclamation WEB avec 0 réclamations à : 10:46:10
+2026-08-03 10:46:10.566 +01:00 [Information] Début synchro des impayées à :10:46:10
+2026-08-03 10:46:10.855 +01:00 [Information] Fin synchro des impayéess avec 25 factures à : 10:46:10
+2026-08-03 10:46:10.857 +01:00 [Information] Début synchro des utilisateurs à :10:46:10
+2026-08-03 10:46:10.869 +01:00 [Information] Fin synchro des utilisateurs avec 8 utilisateurs à : 10:46:10
+2026-08-03 10:46:10.869 +01:00 [Information] Début synchro des roles utilisateur à :10:46:10
+2026-08-03 10:46:12.109 +01:00 [Information] Fin synchro des roles utilisateurs avec 14 roles à : 10:46:12
+2026-08-03 10:46:12.112 +01:00 [Information] Fin synchro : 10:46:12

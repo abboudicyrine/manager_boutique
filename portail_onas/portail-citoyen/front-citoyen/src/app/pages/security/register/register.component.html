@@ -1,0 +1,159 @@
+<!-- Resigter form -->
+<div class="header bg-gradient-costume py-7 py-lg-8">
+  <div class="container">
+  </div>
+  <div class="separator separator-bottom separator-skew zindex-100">
+    <svg x="0" y="0" viewBox="0 0 2560 100" preserveAspectRatio="none" version="1.1" xmlns="http://www.w3.org/2000/svg">
+      <polygon class="fill-default" points="2560 0 2560 100 0 100"></polygon>
+    </svg>
+  </div>
+</div>
+<!-- Page content -->
+<div class="container mt--8 pb-4">
+  <!-- form -->
+  <div class="row justify-content-center">
+    <div class="col-lg-6 col-md-8">
+      <div class="card bg-secondary shadow border-0" *ngIf="showPage === 1">
+        <div class="card-body px-lg-5 py-lg-3">
+          <div class="text-center text-muted mb-4 style-text">
+            <div class="form-reg" style="color: #05206c;"><i class="fa fa-user"></i></div>
+            <large>{{ 'btn_signup' | translate }}</large>
+          </div>
+          <form #registerForm="ngForm">
+            <div class="form-group">
+              <div class="input-group input-group-alternative mb-3">
+                <div class="input-group-prepend">
+                  <span class="input-group-text">
+                    <i class="ni ni-circle-08"></i>
+                  </span>
+                </div>
+                <input class="form-control" [placeholder]="'lbl_nom_input' | translate" name="nom" type="text"
+                  [(ngModel)]="utilisateur.name" #nom="ngModel" required />
+              </div>
+              <div *ngIf="nom.invalid && nom.touched">
+                <span style="color: red !important;" *ngIf="nom.hasError('required')">
+                  <small>{{ 'err_nom_input' | translate }}</small>
+                </span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="form-group col-md-6">
+                <ng-select class="form-control form-control-alternative" [items]="listTypePiece"
+                  [bindLabel]="currentLang === 'ar' ? 'libelle_ar' : 'libelle'" [(ngModel)]="selectedTypePiece"
+                  [placeholder]="'lbl_tpi_select' | translate" #tpi="ngModel" name="tpi" required></ng-select>
+                <div *ngIf="tpi.invalid && tpi.touched">
+                  <span style="color: red !important;" *ngIf="tpi.hasError('required')">
+                    <small>{{ 'err_tpi_input' | translate }}</small>
+                  </span>
+                </div>
+              </div>
+              <div class="form-group col-md-6">
+                <div class="input-group input-group-alternative mb-3">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">
+                      <i class="ni ni-badge"></i>
+                    </span>
+                  </div>
+                  <input class="form-control" [placeholder]="'lbl_pi_select' | translate" name="pi" type="text"
+                    [(ngModel)]="utilisateur.numPieceIdentite" #pi="ngModel" required />
+                </div>
+                <div *ngIf="pi.invalid && pi.touched">
+                  <span style="color: red !important;" *ngIf="pi.hasError('required')">
+                    <small>{{ 'err_pi_input' | translate }}</small>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <div class="input-group input-group-alternative mb-3">
+                <div class="input-group-prepend">
+                  <span class="input-group-text">
+                    <i class="ni ni-square-pin"></i>
+                  </span>
+                </div>
+                <input class="form-control" [placeholder]="'lbl_adresse_input' | translate" type="text" name="adress"
+                  #adress="ngModel" [(ngModel)]="utilisateur.adress" required />
+              </div>
+              <div *ngIf="adress.invalid && adress.touched">
+                <span style="color: red !important;" *ngIf="adress.hasError('required')">
+                  <small>{{ 'err_adresse_input' | translate }}</small>
+                </span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="input-group input-group-alternative mb-3">
+                <div class="input-group-prepend">
+                  <span class="input-group-text">
+                    <i class="ni ni-email-83"></i>
+                  </span>
+                </div>
+                <input class="form-control" [placeholder]="'lbl_email_input' | translate" type="email" name="email"
+                  [(ngModel)]="utilisateur.login" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" #mail="ngModel"
+                  required />
+              </div>
+              <div *ngIf="adress.invalid && adress.touched">
+                <span style="color: red !important;" *ngIf="mail.hasError('pattern')">
+                  <small>{{ 'err_email_input' | translate }}</small>
+                </span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="form-group col-md-6">
+                <div class="input-group input-group-alternative">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">
+                      <i class="ni ni-lock-circle-open"></i>
+                    </span>
+                  </div>
+                  <input class="form-control" [placeholder]="'lbl_mdp_input' | translate"
+                    [type]="fieldType ? 'text' : 'password'" [(ngModel)]="utilisateur.mdp"
+                    pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}.[\(-\+\@\&\é\#\è\ç\$]" name="mdp1" #mdp1="ngModel"
+                    required />
+                  <span class="input-group-btn">
+                    <button type="button" class="btn btn-search" (click)="toggleFieldTextType()">
+                      <i class="fa" [ngClass]="{
+                          'fa-eye-slash': !fieldType,
+                          'fa-eye': fieldType
+                        }"></i>
+                    </button>
+                  </span>
+                </div>
+                <span style="color: red !important;" *ngIf="mdp1.hasError('pattern')">
+                  <small>{{ 'err_mdp_input' | translate }}</small>
+                </span>
+              </div>
+              <div class="form-group col-md-6">
+                <div class="input-group input-group-alternative">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">
+                      <i class="ni ni-key-25"></i>
+                    </span>
+                  </div>
+                  <input class="form-control" [placeholder]="'lbl_mdp2_input' | translate" type="password"
+                    [(ngModel)]="mdp2" (ngModelChange)="validConfirmPassword($event)" name="remdp" #remdp="ngModel"
+                    required />
+                </div>
+                <span style="color: red !important;" *ngIf="validMdp == false">
+                  <small>{{ 'err_mdp2_input' | translate }}</small>
+                </span>
+              </div>
+            </div>
+            <div class="text-center">
+              <button type="button" class="btn btn-primary mt-4" [disabled]="registerForm.invalid" (click)="register()">
+                {{ 'btn_register' | translate }}
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <br>
+      <div class="col-12 " style="display: flex;justify-content: space-evenly;">
+        <a class="text-light link-animation" href="javascript:void(0)" routerLink="/security/login">
+          <small>{{ 'lnk_login' | translate }}</small>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Resigter form -->

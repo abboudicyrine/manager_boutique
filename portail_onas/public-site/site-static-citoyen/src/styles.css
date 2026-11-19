@@ -1,0 +1,117 @@
+/* You can add global styles to this file, and also import other style files */
+@import "~@ng-select/ng-select/themes/default.theme.css";
+
+.main-wrap {
+  /*background-image: url('src/assets/images/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;*/
+  background-color: rgba(20, 137, 246, 0.1);
+}
+
+/* That's Important for Arabic Language And RTL Changes */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.btn,
+li,
+b,
+.img {
+  text-align: justify !important;
+}
+
+.intro-ten-Wrap {
+  padding: 200px 0px 200px !important;
+}
+
+.container-header {
+  padding-left: 0px;
+}
+
+.bg-primary {
+  background-image: linear-gradient(to bottom,
+      rgba(245, 252, 246, 0.205),
+      rgba(247, 250, 248, 0.05)),
+    url("src/assets/images/Pipes.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.landing-purple .overlay {
+  background: transparent !important;
+}
+
+.landing-purple .header-fixed {
+  background: rgba(255,
+      255,
+      255,
+      0.825) !important;
+  /* Adjust the alpha (last value) for transparency */
+  backdrop-filter: blur(8px);
+}
+
+.landing-purple .eva {
+  background-image: linear-gradient(-29deg, #3d7ab0, #3d7ab0);
+}
+
+.landing-purple .ngu_control_button {
+  background: linear-gradient(-29deg, #3d7ab0, #3d7ab0) !important;
+}
+
+.landing-purple .btn-gradient {
+  background: #3d7ab0;
+  color: #fff;
+  border: 0px solid #285680;
+}
+
+.faqs-wrap .accordion .card:last-child {
+  margin-bottom: 50px !important;
+}
+
+.faqs-wrap .accordion .card .btn-link {
+  color: #47404f;
+  font-size: 22px;
+}
+
+.faqs-wrap .accordion .card .card-header {
+  padding: 0px !important;
+}
+
+.faqs-wrap .accordion .card .card-header:hover {
+  background: linear-gradient(to bottom, #4facfe, #ffffff);
+  transition: background 0.2s;
+  border-bottom: none;
+}
+
+.info-prestation .col-md-5 {
+  border: #3d7ab0 1px solid;
+  border-radius: 10px;
+  margin-left: 10px;
+  background: linear-gradient(to bottom, #0684f84d, #ffffff);
+  transition: background 0.2s;
+}
+
+h1.title {
+  text-align: center !important;
+  color: rgb(8, 126, 194) !important;
+  text-decoration: underline !important;
+}
+
+h2.numvert {
+  margin-top: 10px;
+  text-align: center !important;
+  color: rgb(7, 179, 32) !important;
+  text-decoration: underline !important;
+}
+
+table.arrondissement tbody{
+background-color: #fff;
+}
+
+.info_prestation{
+  box-shadow: 0 5px 5px rgb(28 81 147 / 81%);
+}

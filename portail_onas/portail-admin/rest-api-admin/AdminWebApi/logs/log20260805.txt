@@ -1,0 +1,690 @@
+2026-08-05 12:52:05.893 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-08-05 12:52:05.951 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-05 12:52:07.330 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:52:07.479 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-08-05 12:52:07.569 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:07.638 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 316.1219ms
+2026-08-05 12:52:07.659 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:52:08.619 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 12:52:08.633 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 12:52:08.640 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:08.647 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 988.2167ms
+2026-08-05 12:52:09.643 +01:00 [Information] Début synchro : 12:52:09
+2026-08-05 12:52:09.972 +01:00 [Information] Début synchro des encaissement WEB à :12:52:09
+2026-08-05 12:52:10.018 +01:00 [Information] Fin synchro des encaissements WEB avec 0 encaissements à : 12:52:10
+2026-08-05 12:52:10.062 +01:00 [Information] Début synchro des histo réclamation à :12:52:10
+2026-08-05 12:52:14.651 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:52:14.657 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:14.658 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 6.6906ms
+2026-08-05 12:52:14.663 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:52:14.669 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 12:52:14.671 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 12:52:14.672 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:14.674 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 11.7966ms
+2026-08-05 12:52:25.630 +01:00 [Error] Error synchronizing module 'HRECLAM'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfHistoReclamation.ListReclamationDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoReclamation.cs:line 14
+   at AdminWebApi.Synchronisation.SynchroniserHistoReclamation(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 421
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 188
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 12:52:25.634 +01:00 [Information] Début synchro des réclamations WEB à :12:52:25
+2026-08-05 12:52:25.662 +01:00 [Information] Fin synchro des réclamation WEB avec 0 réclamations à : 12:52:25
+2026-08-05 12:52:25.667 +01:00 [Information] Début synchro des impayées à :12:52:25
+2026-08-05 12:52:27.524 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:52:27.525 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:27.526 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 1.5247ms
+2026-08-05 12:52:27.531 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:52:27.534 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 12:52:27.535 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 12:52:27.536 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:27.537 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 6.1694ms
+2026-08-05 12:52:29.512 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:52:29.513 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 12:52:29.513 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 12:52:29.513 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:29.513 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 0.8979ms
+2026-08-05 12:52:29.529 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:52:29.529 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/mes-demandes - -
+2026-08-05 12:52:29.530 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:29.530 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:29.530 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/mes-demandes - - - 204 - - 1.1492ms
+2026-08-05 12:52:29.530 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 1.1876ms
+2026-08-05 12:52:29.532 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/mes-demandes - -
+2026-08-05 12:52:29.532 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:52:29.533 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 12:52:29.533 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 12:52:29.533 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 12:52:29.533 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 12:52:29.535 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:29.535 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:29.540 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-08-05 12:52:29.540 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-08-05 12:52:29.548 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-08-05 12:52:29.548 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-08-05 12:52:29.548 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/mes-demandes - - - 401 0 - 16.2333ms
+2026-08-05 12:52:29.548 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 401 0 - 16.3907ms
+2026-08-05 12:52:40.740 +01:00 [Error] Error synchronizing module 'IMPY'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfFacture.ListImpayeesDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfFacture.cs:line 35
+   at AdminWebApi.Synchronisation.SynchroniserImpayees(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 472
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 192
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 12:52:40.749 +01:00 [Information] Début synchro des utilisateurs à :12:52:40
+2026-08-05 12:52:50.751 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - -
+2026-08-05 12:52:50.751 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:50.751 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - - - 204 - - 0.2927ms
+2026-08-05 12:52:50.752 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42
+2026-08-05 12:52:50.752 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:50.754 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-05 12:52:50.816 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Authentification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Administrateur)" on controller "AdminWebApi.Controllers.AuthentificationController" ("AdminWebApi").
+2026-08-05 12:52:51.233 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType2`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:52:51.408 +01:00 [Information] Executed action "AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)" in 573.6311ms
+2026-08-05 12:52:51.408 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-05 12:52:51.410 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42 - 200 - application/json;+charset=utf-8 656.6176ms
+2026-08-05 12:52:51.464 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - -
+2026-08-05 12:52:51.464 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:51.465 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - - - 204 - - 0.5331ms
+2026-08-05 12:52:51.466 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - -
+2026-08-05 12:52:51.503 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:51.503 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-05 12:52:51.507 +01:00 [Information] Route matched with "{action = \"GetStatistics\", controller = \"Dashboard\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetStatistics()" on controller "AdminWebApi.Controllers.DashboardController" ("AdminWebApi").
+2026-08-05 12:52:51.524 +01:00 [Information] Dashboard statistics query started.
+2026-08-05 12:52:51.524 +01:00 [Information] Citizen query started.
+2026-08-05 12:52:51.558 +01:00 [Information] Citizen query completed in 31 ms: 8
+2026-08-05 12:52:51.558 +01:00 [Information] BranchementEntity query started.
+2026-08-05 12:52:51.570 +01:00 [Information] Submitted requests query completed in 11 ms: 1
+2026-08-05 12:52:51.570 +01:00 [Information] Pending query started.
+2026-08-05 12:52:51.575 +01:00 [Information] Pending requests query completed in 4 ms: 1
+2026-08-05 12:52:51.575 +01:00 [Information] Documents query started.
+2026-08-05 12:52:51.658 +01:00 [Information] Documents query completed in 82 ms: 2
+2026-08-05 12:52:51.658 +01:00 [Information] Recent requests query started.
+2026-08-05 12:52:51.713 +01:00 [Information] Recent requests query completed in 54 ms: 1
+2026-08-05 12:52:51.714 +01:00 [Information] Dashboard completed in 189 ms
+2026-08-05 12:52:51.716 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.DashboardStatisticsDto"'.
+2026-08-05 12:52:51.776 +01:00 [Information] Executed action "AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)" in 268.8924ms
+2026-08-05 12:52:51.776 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-05 12:52:51.777 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - - - 200 - application/json;+charset=utf-8 311.2187ms
+2026-08-05 12:52:55.763 +01:00 [Error] Error synchronizing module 'UTL'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfUtilisateur.ListUtilisateurDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfUtilisateur.cs:line 15
+   at AdminWebApi.Synchronisation.SynchroniserUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 234
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 161
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 12:52:55.769 +01:00 [Information] Fin synchro : 12:52:55
+2026-08-05 12:52:58.391 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:52:58.392 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:52:58.392 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:58.392 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:58.392 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - - - 204 - - 0.4799ms
+2026-08-05 12:52:58.392 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 0.7156ms
+2026-08-05 12:52:58.396 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:52:58.396 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:52:58.398 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:58.398 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:52:58.399 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:52:58.399 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:52:58.401 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:52:58.402 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:52:58.446 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:52:58.452 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 51.4182ms
+2026-08-05 12:52:58.452 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:52:58.453 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 56.1181ms
+2026-08-05 12:52:58.472 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-05 12:52:58.548 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 145.4991ms
+2026-08-05 12:52:58.548 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:52:58.548 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 200 - application/json;+charset=utf-8 151.8251ms
+2026-08-05 12:53:35.809 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/demander-complement - -
+2026-08-05 12:53:35.810 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:53:35.811 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/demander-complement - - - 204 - - 1.4949ms
+2026-08-05 12:53:35.814 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/demander-complement application/json 163
+2026-08-05 12:53:35.816 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:53:35.816 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.DemanderComplement (AdminWebApi)"'
+2026-08-05 12:53:35.824 +01:00 [Information] Route matched with "{action = \"DemanderComplement\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult DemanderComplement(System.String, AdminWebApi.Controllers.ComplementRequestPayload)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:53:37.517 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType6`8[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[AdminWebApi.Controllers.BranchementAdminDetailDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:53:37.531 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.DemanderComplement (AdminWebApi)" in 1706.915ms
+2026-08-05 12:53:37.531 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.DemanderComplement (AdminWebApi)"'
+2026-08-05 12:53:37.531 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/demander-complement application/json 163 - 200 - application/json;+charset=utf-8 1717.6885ms
+2026-08-05 12:53:37.541 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:53:37.542 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:53:37.542 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 1.1121ms
+2026-08-05 12:53:37.546 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:53:37.548 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:53:37.548 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:53:37.549 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:53:37.570 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-05 12:53:37.571 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 22.2089ms
+2026-08-05 12:53:37.571 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:53:37.572 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 200 - application/json;+charset=utf-8 25.6212ms
+2026-08-05 12:55:16.247 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-08-05 12:55:16.301 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-05 12:55:16.453 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:55:16.475 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-08-05 12:55:16.488 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:16.492 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 40.8876ms
+2026-08-05 12:55:16.495 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:55:16.562 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 12:55:16.567 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 12:55:16.568 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:16.569 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 74.1800ms
+2026-08-05 12:55:18.393 +01:00 [Information] Début synchro : 12:55:18
+2026-08-05 12:55:18.468 +01:00 [Information] Début synchro des histo réclamation à :12:55:18
+2026-08-05 12:55:22.135 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:55:22.139 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:22.139 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 4.1153ms
+2026-08-05 12:55:22.140 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 12:55:22.141 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 12:55:22.141 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 12:55:22.141 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:22.142 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 1.6802ms
+2026-08-05 12:55:33.335 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - -
+2026-08-05 12:55:33.337 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:33.338 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - - - 204 - - 2.5407ms
+2026-08-05 12:55:33.341 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42
+2026-08-05 12:55:33.342 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:33.354 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-05 12:55:33.441 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Authentification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Administrateur)" on controller "AdminWebApi.Controllers.AuthentificationController" ("AdminWebApi").
+2026-08-05 12:55:33.608 +01:00 [Error] Error synchronizing module 'HRECLAM'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfHistoReclamation.ListReclamationDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoReclamation.cs:line 14
+   at AdminWebApi.Synchronisation.SynchroniserHistoReclamation(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 421
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 188
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 12:55:33.659 +01:00 [Information] Début synchro des impayées à :12:55:33
+2026-08-05 12:55:33.819 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType2`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:55:34.006 +01:00 [Information] Executed action "AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)" in 547.1403ms
+2026-08-05 12:55:34.007 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-05 12:55:34.007 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42 - 200 - application/json;+charset=utf-8 666.6287ms
+2026-08-05 12:55:34.031 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - -
+2026-08-05 12:55:34.032 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:34.033 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - - - 204 - - 2.0703ms
+2026-08-05 12:55:34.036 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - -
+2026-08-05 12:55:34.088 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:34.088 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-05 12:55:34.092 +01:00 [Information] Route matched with "{action = \"GetStatistics\", controller = \"Dashboard\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetStatistics()" on controller "AdminWebApi.Controllers.DashboardController" ("AdminWebApi").
+2026-08-05 12:55:34.124 +01:00 [Information] Dashboard statistics query started.
+2026-08-05 12:55:34.124 +01:00 [Information] Citizen query started.
+2026-08-05 12:55:34.188 +01:00 [Information] Citizen query completed in 60 ms: 8
+2026-08-05 12:55:34.188 +01:00 [Information] BranchementEntity query started.
+2026-08-05 12:55:34.209 +01:00 [Information] Submitted requests query completed in 20 ms: 1
+2026-08-05 12:55:34.209 +01:00 [Information] Pending query started.
+2026-08-05 12:55:34.212 +01:00 [Information] Pending requests query completed in 2 ms: 1
+2026-08-05 12:55:34.212 +01:00 [Information] Documents query started.
+2026-08-05 12:55:34.310 +01:00 [Information] Documents query completed in 97 ms: 3
+2026-08-05 12:55:34.310 +01:00 [Information] Recent requests query started.
+2026-08-05 12:55:34.369 +01:00 [Information] Recent requests query completed in 58 ms: 1
+2026-08-05 12:55:34.370 +01:00 [Information] Dashboard completed in 245 ms
+2026-08-05 12:55:34.373 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.DashboardStatisticsDto"'.
+2026-08-05 12:55:34.430 +01:00 [Information] Executed action "AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)" in 338.3089ms
+2026-08-05 12:55:34.432 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-05 12:55:34.432 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - - - 200 - application/json;+charset=utf-8 395.9465ms
+2026-08-05 12:55:36.745 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:55:36.745 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:55:36.745 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:36.745 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:36.746 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - - - 204 - - 0.8956ms
+2026-08-05 12:55:36.746 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 2.1607ms
+2026-08-05 12:55:36.750 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:55:36.750 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:55:36.754 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:36.754 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:36.762 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:55:36.762 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:55:36.769 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:55:36.773 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:55:36.851 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:55:36.858 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 88.3778ms
+2026-08-05 12:55:36.858 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:55:36.858 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 107.9246ms
+2026-08-05 12:55:36.893 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-05 12:55:36.977 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 203.6912ms
+2026-08-05 12:55:36.977 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:55:36.977 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 200 - application/json;+charset=utf-8 227.0012ms
+2026-08-05 12:55:48.732 +01:00 [Error] Error synchronizing module 'IMPY'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfFacture.ListImpayeesDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfFacture.cs:line 35
+   at AdminWebApi.Synchronisation.SynchroniserImpayees(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 472
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 192
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 12:55:48.743 +01:00 [Information] Début synchro des utilisateurs à :12:55:48
+2026-08-05 12:55:49.157 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:55:49.157 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:49.157 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - - - 204 - - 0.6156ms
+2026-08-05 12:55:49.159 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:55:49.160 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:49.161 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:55:49.161 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:55:49.173 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-05 12:55:49.173 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:49.173 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 0.3400ms
+2026-08-05 12:55:49.174 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 24
+2026-08-05 12:55:49.174 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:49.174 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-05 12:55:49.175 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:55:49.175 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 13.7191ms
+2026-08-05 12:55:49.175 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:55:49.175 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 16.1520ms
+2026-08-05 12:55:49.176 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:55:49.221 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:55:49.230 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 53.764ms
+2026-08-05 12:55:49.230 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-05 12:55:49.230 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 24 - 200 - application/json;+charset=utf-8 56.3928ms
+2026-08-05 12:55:51.770 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:55:51.770 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:55:51.770 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:51.771 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 1.1060ms
+2026-08-05 12:55:51.771 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:51.771 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:55:51.771 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:55:51.772 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:55:51.773 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:51.773 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:55:51.773 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:55:51.782 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:55:51.782 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 10.6393ms
+2026-08-05 12:55:51.782 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:55:51.782 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 12.6671ms
+2026-08-05 12:55:51.784 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-05 12:55:51.785 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 11.4468ms
+2026-08-05 12:55:51.785 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:55:51.785 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 200 - application/json;+charset=utf-8 12.3968ms
+2026-08-05 12:55:57.470 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/documents/CAHIER - -
+2026-08-05 12:55:57.471 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:57.472 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/documents/CAHIER - - - 204 - - 1.2379ms
+2026-08-05 12:55:57.475 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/documents/CAHIER - -
+2026-08-05 12:55:57.484 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:55:57.486 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetDocument (AdminWebApi)"'
+2026-08-05 12:55:57.491 +01:00 [Information] Route matched with "{action = \"GetDocument\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetDocument(System.String, System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:55:57.526 +01:00 [Information] [Server] GetDocument request for branchement 6a7323a2b2d785441894e373, documentId CAHIER
+2026-08-05 12:55:57.539 +01:00 [Information] [Server] Successfully matched document file: Ahmed Gdoura - CV.pdf
+2026-08-05 12:55:57.550 +01:00 [Information] Executing "FileStreamResult", sending file with download name '""' ...
+2026-08-05 12:55:57.615 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetDocument (AdminWebApi)" in 122.7476ms
+2026-08-05 12:55:57.616 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetDocument (AdminWebApi)"'
+2026-08-05 12:55:57.618 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/documents/CAHIER - - - 200 125148 application/pdf 142.8629ms
+2026-08-05 12:56:03.767 +01:00 [Error] Error synchronizing module 'UTL'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfUtilisateur.ListUtilisateurDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfUtilisateur.cs:line 15
+   at AdminWebApi.Synchronisation.SynchroniserUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 234
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 161
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 12:56:03.773 +01:00 [Information] Fin synchro : 12:56:03
+2026-08-05 12:56:54.069 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/rejeter - -
+2026-08-05 12:56:54.070 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:56:54.071 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/rejeter - - - 204 - - 1.3857ms
+2026-08-05 12:56:54.073 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/rejeter application/json 82
+2026-08-05 12:56:54.074 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:56:54.074 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Rejeter (AdminWebApi)"'
+2026-08-05 12:56:54.088 +01:00 [Information] Route matched with "{action = \"Rejeter\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Rejeter(System.String, AdminWebApi.Controllers.RejeterRequestPayload)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:56:55.712 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType6`8[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[AdminWebApi.Controllers.BranchementAdminDetailDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:56:55.738 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Rejeter (AdminWebApi)" in 1650.0873ms
+2026-08-05 12:56:55.738 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Rejeter (AdminWebApi)"'
+2026-08-05 12:56:55.739 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/rejeter application/json 82 - 200 - application/json;+charset=utf-8 1665.8367ms
+2026-08-05 12:56:55.751 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:56:55.751 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:56:55.752 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 1.7047ms
+2026-08-05 12:56:55.757 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 12:56:55.758 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:56:55.760 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:56:55.761 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:56:55.795 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-05 12:56:55.796 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 34.8231ms
+2026-08-05 12:56:55.797 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 12:56:55.797 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 200 - application/json;+charset=utf-8 40.3362ms
+2026-08-05 12:57:02.564 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:57:02.564 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:57:02.565 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-05 12:57:02.565 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:57:02.565 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - - - 204 - - 0.7781ms
+2026-08-05 12:57:02.565 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 0.5006ms
+2026-08-05 12:57:02.566 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 24
+2026-08-05 12:57:02.566 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 12:57:02.567 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:57:02.567 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-05 12:57:02.567 +01:00 [Information] CORS policy execution successful.
+2026-08-05 12:57:02.567 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:57:02.568 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:57:02.568 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 12:57:02.591 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:57:02.592 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 23.9314ms
+2026-08-05 12:57:02.592 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 12:57:02.593 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 26.3861ms
+2026-08-05 12:57:02.599 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 12:57:02.599 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 31.6533ms
+2026-08-05 12:57:02.600 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-05 12:57:02.600 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 24 - 200 - application/json;+charset=utf-8 33.8861ms
+2026-08-05 13:05:42.796 +01:00 [Warning] DEV ONLY: SIC prestation mock enabled
+2026-08-05 13:05:42.871 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-05 13:05:43.135 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 13:05:43.159 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-08-05 13:05:43.172 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:05:43.176 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 44.0549ms
+2026-08-05 13:05:43.181 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 13:05:43.255 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 13:05:43.259 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 13:05:43.261 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:05:43.262 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 81.2946ms
+2026-08-05 13:05:44.946 +01:00 [Information] Début synchro : 13:05:44
+2026-08-05 13:05:45.028 +01:00 [Information] Début synchro des encaissement WEB à :13:05:45
+2026-08-05 13:05:45.035 +01:00 [Information] Fin synchro des encaissements WEB avec 0 encaissements à : 13:05:45
+2026-08-05 13:05:45.046 +01:00 [Information] Début synchro des histo réclamation à :13:05:45
+2026-08-05 13:05:51.576 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 13:05:51.580 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:05:51.581 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 204 - - 4.7293ms
+2026-08-05 13:05:51.586 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - -
+2026-08-05 13:05:51.590 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 13:05:51.590 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 13:05:51.591 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:05:51.592 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/notifications/all?page=1&pageSize=1000 - - - 404 0 - 6.0953ms
+2026-08-05 13:05:54.024 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 13:05:54.026 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:05:54.027 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 3.1576ms
+2026-08-05 13:05:54.031 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 13:05:54.032 +01:00 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2026-08-05 13:05:54.033 +01:00 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: 'System.Text.StringBuilder'.
+Exceptions caught:
+ 'System.Text.StringBuilder'.
+token: 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken'."
+2026-08-05 13:05:54.040 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:05:54.055 +01:00 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-08-05 13:05:54.067 +01:00 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-08-05 13:05:54.068 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 401 0 - 36.6293ms
+2026-08-05 13:05:59.799 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - -
+2026-08-05 13:05:59.800 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:05:59.800 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - - - 204 - - 1.3940ms
+2026-08-05 13:05:59.803 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42
+2026-08-05 13:05:59.803 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:05:59.817 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-05 13:05:59.921 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Authentification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Administrateur)" on controller "AdminWebApi.Controllers.AuthentificationController" ("AdminWebApi").
+2026-08-05 13:06:00.229 +01:00 [Error] Error synchronizing module 'HRECLAM'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfHistoReclamation.ListReclamationDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfHistoReclamation.cs:line 14
+   at AdminWebApi.Synchronisation.SynchroniserHistoReclamation(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 421
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 188
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 13:06:00.236 +01:00 [Information] Début synchro des impayées à :13:06:00
+2026-08-05 13:06:00.338 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType2`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 13:06:00.493 +01:00 [Information] Executed action "AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)" in 553.7814ms
+2026-08-05 13:06:00.494 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-08-05 13:06:00.494 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42 - 200 - application/json;+charset=utf-8 691.4630ms
+2026-08-05 13:06:00.530 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - -
+2026-08-05 13:06:00.530 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:00.531 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - - - 204 - - 0.7246ms
+2026-08-05 13:06:00.531 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - -
+2026-08-05 13:06:00.567 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:00.567 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-05 13:06:00.569 +01:00 [Information] Route matched with "{action = \"GetStatistics\", controller = \"Dashboard\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetStatistics()" on controller "AdminWebApi.Controllers.DashboardController" ("AdminWebApi").
+2026-08-05 13:06:00.588 +01:00 [Information] Dashboard statistics query started.
+2026-08-05 13:06:00.588 +01:00 [Information] Citizen query started.
+2026-08-05 13:06:00.618 +01:00 [Information] Citizen query completed in 27 ms: 8
+2026-08-05 13:06:00.618 +01:00 [Information] BranchementEntity query started.
+2026-08-05 13:06:00.632 +01:00 [Information] Submitted requests query completed in 14 ms: 1
+2026-08-05 13:06:00.632 +01:00 [Information] Pending query started.
+2026-08-05 13:06:00.636 +01:00 [Information] Pending requests query completed in 3 ms: 1
+2026-08-05 13:06:00.636 +01:00 [Information] Documents query started.
+2026-08-05 13:06:00.743 +01:00 [Information] Documents query completed in 106 ms: 3
+2026-08-05 13:06:00.743 +01:00 [Information] Recent requests query started.
+2026-08-05 13:06:00.778 +01:00 [Information] Recent requests query completed in 34 ms: 1
+2026-08-05 13:06:00.778 +01:00 [Information] Dashboard completed in 190 ms
+2026-08-05 13:06:00.780 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.DashboardStatisticsDto"'.
+2026-08-05 13:06:00.833 +01:00 [Information] Executed action "AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)" in 264.5137ms
+2026-08-05 13:06:00.834 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-08-05 13:06:00.834 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - - - 200 - application/json;+charset=utf-8 302.7742ms
+2026-08-05 13:06:02.888 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 13:06:02.888 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:02.889 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 0.4969ms
+2026-08-05 13:06:02.889 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 13:06:02.890 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:02.890 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - - - 204 - - 0.4971ms
+2026-08-05 13:06:02.891 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 13:06:02.892 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 13:06:02.892 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:02.892 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:02.892 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 13:06:02.893 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 13:06:02.895 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 13:06:02.902 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 13:06:02.928 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 13:06:02.934 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 38.5969ms
+2026-08-05 13:06:02.934 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 13:06:02.934 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 42.4535ms
+2026-08-05 13:06:03.017 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-05 13:06:03.083 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 180.6626ms
+2026-08-05 13:06:03.084 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 13:06:03.084 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 200 - application/json;+charset=utf-8 193.3310ms
+2026-08-05 13:06:15.316 +01:00 [Error] Error synchronizing module 'IMPY'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfFacture.ListImpayeesDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfFacture.cs:line 35
+   at AdminWebApi.Synchronisation.SynchroniserImpayees(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 472
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 192
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 13:06:15.325 +01:00 [Information] Début synchro des utilisateurs à :13:06:15
+2026-08-05 13:06:30.257 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 13:06:30.257 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 13:06:30.257 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:30.257 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:30.257 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 0.3475ms
+2026-08-05 13:06:30.257 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - - - 204 - - 0.1935ms
+2026-08-05 13:06:30.259 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 13:06:30.259 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:30.259 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 13:06:30.260 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 13:06:30.260 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:30.260 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 13:06:30.260 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 13:06:30.260 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 13:06:30.269 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 13:06:30.269 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 9.3561ms
+2026-08-05 13:06:30.269 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 13:06:30.269 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 10.1269ms
+2026-08-05 13:06:30.270 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-05 13:06:30.270 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 10.2406ms
+2026-08-05 13:06:30.270 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 13:06:30.270 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 200 - application/json;+charset=utf-8 11.4093ms
+2026-08-05 13:06:30.344 +01:00 [Error] Error synchronizing module 'UTL'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfUtilisateur.ListUtilisateurDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfUtilisateur.cs:line 15
+   at AdminWebApi.Synchronisation.SynchroniserUtilisateurs(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 234
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 161
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 90
+2026-08-05 13:06:30.347 +01:00 [Information] Fin synchro : 13:06:30
+2026-08-05 13:06:38.469 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/valider - -
+2026-08-05 13:06:38.469 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:38.469 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/valider - - - 204 - - 0.5538ms
+2026-08-05 13:06:38.472 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/valider application/json 32
+2026-08-05 13:06:38.478 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:38.478 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Valider (AdminWebApi)"'
+2026-08-05 13:06:38.510 +01:00 [Information] Route matched with "{action = \"Valider\", controller = \"Branchement\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Valider(System.String, AdminWebApi.Controllers.ValiderRequestPayload)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 13:06:38.589 +01:00 [Warning] DEV ONLY: SIC prestation mock is enabled. Do not use in production.
+2026-08-05 13:06:40.294 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType4`6[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[AdminWebApi.Controllers.BranchementAdminDetailDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 13:06:40.315 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Valider (AdminWebApi)" in 1804.6362ms
+2026-08-05 13:06:40.315 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Valider (AdminWebApi)"'
+2026-08-05 13:06:40.315 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373/valider application/json 32 - 200 - application/json;+charset=utf-8 1843.3534ms
+2026-08-05 13:06:40.332 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 13:06:40.333 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:40.333 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 204 - - 0.9674ms
+2026-08-05 13:06:40.337 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - -
+2026-08-05 13:06:40.339 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:40.340 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 13:06:40.340 +01:00 [Information] Route matched with "{action = \"GetById\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetById(System.String)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 13:06:40.370 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.BranchementAdminDetailDto"'.
+2026-08-05 13:06:40.371 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)" in 30.4197ms
+2026-08-05 13:06:40.371 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetById (AdminWebApi)"'
+2026-08-05 13:06:40.371 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/6a7323a2b2d785441894e373 - - - 200 - application/json;+charset=utf-8 34.2966ms
+2026-08-05 13:06:54.117 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/getusersbysearch - -
+2026-08-05 13:06:54.117 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:54.118 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/utilisateur/getusersbysearch - - - 204 - - 1.0916ms
+2026-08-05 13:06:54.120 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/utilisateur/getusersbysearch application/json 26
+2026-08-05 13:06:54.124 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:54.124 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.UtilisateurController.GetUsersbySearch (AdminWebApi)"'
+2026-08-05 13:06:54.126 +01:00 [Information] Route matched with "{action = \"GetUsersbySearch\", controller = \"Utilisateur\"}". Executing controller action with signature "System.Collections.Generic.List`1[ObjetMetier.Utilisateur] GetUsersbySearch(ObjetMetier.ChercherUtilisateur)" on controller "AdminWebApi.Controllers.UtilisateurController" ("AdminWebApi").
+2026-08-05 13:06:54.211 +01:00 [Information] Executing "ObjectResult", writing value of type '"System.Collections.Generic.List`1[[ObjetMetier.Utilisateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 13:06:54.251 +01:00 [Information] Executed action "AdminWebApi.Controllers.UtilisateurController.GetUsersbySearch (AdminWebApi)" in 124.3002ms
+2026-08-05 13:06:54.251 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.UtilisateurController.GetUsersbySearch (AdminWebApi)"'
+2026-08-05 13:06:54.252 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/utilisateur/getusersbysearch application/json 26 - 200 - application/json;+charset=utf-8 132.1688ms
+2026-08-05 13:06:55.247 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 13:06:55.247 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:55.247 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/arrondissements - - - 204 - - 0.2864ms
+2026-08-05 13:06:55.248 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - -
+2026-08-05 13:06:55.248 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:55.249 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 13:06:55.249 +01:00 [Information] Route matched with "{action = \"GetArrondissements\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetArrondissements()" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 13:06:55.250 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - -
+2026-08-05 13:06:55.250 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:55.250 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Branchement/recherche - - - 204 - - 0.4485ms
+2026-08-05 13:06:55.252 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 24
+2026-08-05 13:06:55.252 +01:00 [Information] CORS policy execution successful.
+2026-08-05 13:06:55.253 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-05 13:06:55.256 +01:00 [Information] Route matched with "{action = \"Recherche\", controller = \"Branchement\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Recherche(AdminWebApi.Controllers.RechercheCriteria)" on controller "AdminWebApi.Controllers.BranchementController" ("AdminWebApi").
+2026-08-05 13:06:55.263 +01:00 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[<>f__AnonymousType7`3[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 13:06:55.264 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)" in 14.9635ms
+2026-08-05 13:06:55.264 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.GetArrondissements (AdminWebApi)"'
+2026-08-05 13:06:55.264 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Branchement/arrondissements - - - 200 - application/json;+charset=utf-8 16.1324ms
+2026-08-05 13:06:55.287 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.PagedResultDto`1[[AdminWebApi.Controllers.BranchementAdminListDto, AdminWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-08-05 13:06:55.300 +01:00 [Information] Executed action "AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)" in 43.8906ms
+2026-08-05 13:06:55.300 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.BranchementController.Recherche (AdminWebApi)"'
+2026-08-05 13:06:55.301 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Branchement/recherche application/json 24 - 200 - application/json;+charset=utf-8 49.1031ms

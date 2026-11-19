@@ -1,0 +1,24 @@
+:host ::ng-deep .premium-services-accordion {
+    .p-accordion-header {
+        .p-accordion-toggle-icon {
+            color: var(--onas-primary);
+            order: 2;
+            margin-left: auto;
+            font-size: 1.25rem;
+        }
+
+        .p-accordion-header-link {
+            background: transparent;
+            border: none;
+            box-shadow: none !important;
+            padding: 0;
+        }
+    }
+}
+
+:host-context([dir="rtl"]) ::ng-deep .premium-services-accordion .p-accordion-header .p-accordion-toggle-icon {
+    margin-left: 0;
+    margin-right: auto;
+    transform: rotate(180deg);
+}
+

@@ -1,0 +1,78 @@
+/* You can add global styles to this file, and also import other style files */
+/* src/assets/styles.scss */
+
+/* 1) Sass modules FIRST */
+@use 'primeicons/primeicons.css';
+@use '@/assets/layout/layout.scss';
+@use '@/assets/demo/demo.scss';
+
+/* PrimeFlex */
+//@import "primeflex/primeflex.css";
+
+/* Ensure toast alerts stay visible above all dialogs, masks, and overlays */
+.p-toast {
+    z-index: 12000 !important;
+}
+
+/* Custom styles for select panels inside modals */
+.onas-complement-document-panel {
+  max-height: 16rem;
+}
+
+.onas-complement-document-panel .p-select-list-container {
+  max-height: 16rem;
+}
+
+/* Custom premium styling for ONAS textarea inputs */
+.onas-textarea {
+  min-height: 140px;
+  resize: vertical;
+  line-height: 1.6;
+  padding: 1rem;
+}
+
+/* Custom premium styling for rejection dialog */
+.reject-dialog {
+  width: min(700px, calc(100vw - 2rem)) !important;
+}
+
+.reject-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.reject-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.reject-field textarea {
+  width: 100%;
+  min-height: 130px;
+  resize: none;
+  line-height: 1.5;
+}
+
+.reject-field--internal textarea {
+  min-height: 95px;
+}
+
+.field-counter {
+  text-align: end;
+  font-size: 0.75rem;
+  color: var(--text-color-secondary, var(--onas-text-muted, #6c757d));
+}
+
+.dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+/* Ensure PrimeNG dropdown/select overlays have appropriate z-index when appended to body */
+.p-select-overlay,
+.p-dropdown-panel {
+    z-index: 1100;
+}

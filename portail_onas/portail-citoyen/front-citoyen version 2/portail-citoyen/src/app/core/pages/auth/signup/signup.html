@@ -1,0 +1,133 @@
+<app-floating-configurator />
+
+<div class="auth-container">
+  <div class="auth-background-layer"></div>
+  <div class="w-full max-w-[560px] z-10">
+    <div class="bg-white dark:bg-zinc-900 shadow-2xl rounded-3xl overflow-hidden border border-slate-200 dark:border-zinc-800 transition-all duration-300">
+      <div class="p-8 md:p-10">
+        <!-- Main Client Identity (ONAS) -->
+        <div class="flex flex-col items-center text-center mb-1">
+          <div class="dark:bg-zinc-800/50 rounded-2xl">
+            <img src="/assets/images/onas-logo.png" alt="ONAS Logo" class="h-35 w-auto object-contain transition-transform hover:scale-105" />
+          </div>
+
+          <h2 class="text-3xl font-bold text-slate-800 dark:text-white mb-2">{{ 'btn_signup' | translate }}</h2>
+          <p class="text-slate-500 dark:text-zinc-400 font-medium italic">
+            {{ 'lbl_signup_subtitle' | translate }}
+          </p>
+        </div>
+
+        <!-- Reactive Form -->
+        <form class="flex flex-col gap-4" [formGroup]="form" (ngSubmit)="onSubmit()">
+          <!-- Full Name -->
+          <div class="flex flex-col gap-2">
+            <label for="name" class="font-semibold text-slate-700 dark:text-zinc-300 text-sm ml-1">{{ 'lbl_nom_input' | translate }}</label>
+            <p-iconfield>
+              <p-inputicon class="pi pi-user"></p-inputicon>
+              <input pInputText id="name" type="text" formControlName="name" [placeholder]="'placeholder_name' | translate" class="w-full" />
+            </p-iconfield>
+            @if (isInvalid('name')) {
+              <p-message severity="error" size="small" variant="simple" class="mt-1 ml-1">{{ 'err_nom_input' | translate }}</p-message>
+            }
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Identity Type -->
+            <div class="flex flex-col gap-2">
+              <label for="typePiece" class="font-semibold text-slate-700 dark:text-zinc-300 text-sm ml-1">{{ 'lbl_tpi_select' | translate }}</label>
+              <p-select id="typePiece" [options]="listTypePiece" formControlName="typePieceIdentite" 
+                [optionLabel]="languageService.currentLang() === 'ar' ? 'libelle_ar' : 'libelle'" 
+                [placeholder]="'lbl_select_type' | translate" class="w-full" styleClass="w-full"></p-select>
+              @if (isInvalid('typePieceIdentite')) {
+                <p-message severity="error" size="small" variant="simple" class="mt-1 ml-1">{{ 'err_tpi_input' | translate }}</p-message>
+              }
+            </div>
+            <!-- Identity Number -->
+            <div class="flex flex-col gap-2">
+              <label for="numPiece" class="font-semibold text-slate-700 dark:text-zinc-300 text-sm ml-1">{{ 'lbl_pi_select' | translate }}</label>
+              <p-iconfield>
+                <p-inputicon class="pi pi-id-card"></p-inputicon>
+                <input pInputText id="numPiece" type="text" formControlName="numPieceIdentite" [placeholder]="'placeholder_number' | translate" class="w-full" />
+              </p-iconfield>
+              @if (isInvalid('numPieceIdentite')) {
+                <p-message severity="error" size="small" variant="simple" class="mt-1 ml-1">{{ 'err_pi_input' | translate }}</p-message>
+              }
+            </div>
+          </div>
+
+          <!-- Address -->
+          <div class="flex flex-col gap-2">
+            <label for="adress" class="font-semibold text-slate-700 dark:text-zinc-300 text-sm ml-1">{{ 'lbl_adresse_input' | translate }}</label>
+            <p-iconfield>
+              <p-inputicon class="pi pi-map-marker"></p-inputicon>
+              <input pInputText id="adress" type="text" formControlName="adress" [placeholder]="'placeholder_address' | translate" class="w-full" />
+            </p-iconfield>
+            @if (isInvalid('adress')) {
+              <p-message severity="error" size="small" variant="simple" class="mt-1 ml-1">{{ 'err_adresse_input' | translate }}</p-message>
+            }
+          </div>
+
+          <!-- Email -->
+          <div class="flex flex-col gap-2">
+            <label for="login" class="font-semibold text-slate-700 dark:text-zinc-300 text-sm ml-1">{{ 'lbl_email_input' | translate }}</label>
+            <p-iconfield>
+              <p-inputicon class="pi pi-envelope"></p-inputicon>
+              <input pInputText id="login" type="email" formControlName="login" placeholder="email@example.com" class="w-full" />
+            </p-iconfield>
+            @if (isInvalid('login')) {
+              <p-message severity="error" size="small" variant="simple" class="mt-1 ml-1">{{ 'err_email_input' | translate }}</p-message>
+            }
+          </div>
+
+
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Password -->
+            <div class="flex flex-col gap-2">
+              <label for="password" class="font-semibold text-slate-700 dark:text-zinc-300 text-sm ml-1">{{ 'lbl_mdp_input' | translate }}</label>
+              <p-iconfield>
+                <p-inputicon class="pi pi-lock"></p-inputicon>
+                <p-password id="password" formControlName="mdp" placeholder="••••••••" [toggleMask]="true"
+                  [feedback]="true" styleClass="w-full" inputStyleClass="w-full"></p-password>
+              </p-iconfield>
+              @if (isInvalid('mdp')) {
+                <p-message severity="error" size="small" variant="simple" class="mt-1 ml-1">{{ 'err_mdp_input' | translate }}</p-message>
+              }
+            </div>
+            <!-- Confirm Password -->
+            <div class="flex flex-col gap-2">
+              <label for="confirmPassword" class="font-semibold text-slate-700 dark:text-zinc-300 text-sm ml-1">{{ 'lbl_mdp2_input' | translate }}</label>
+              <p-iconfield>
+                <p-inputicon class="pi pi-check-circle"></p-inputicon>
+                <p-password id="confirmPassword" formControlName="confirmMdp" placeholder="••••••••" [toggleMask]="true"
+                  [feedback]="false" styleClass="w-full" inputStyleClass="w-full"></p-password>
+              </p-iconfield>
+              @if (showPasswordMismatch()) {
+                <p-message severity="error" size="small" variant="simple" class="mt-1 ml-1">{{ 'err_mdp2_input' | translate }}</p-message>
+              }
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 mt-2 ml-1">
+            <p-checkbox formControlName="acceptTerms" binary inputId="terms" styleClass="w-5 h-5"></p-checkbox>
+            <label for="terms" class="text-sm font-medium text-slate-600 dark:text-zinc-400 cursor-pointer">{{ 'lbl_accept_terms' | translate }}</label>
+          </div>
+
+          <p-button type="submit" [label]="'btn_register' | translate" styleClass="w-full py-4 bg-blue-600 hover:bg-blue-700 border-none rounded-xl text-lg font-bold shadow-lg shadow-blue-500/30 transition-all active:scale-[0.98] mt-2" icon="pi pi-user-plus"
+            [raised]="true" [disabled]="form.invalid || loading()" [loading]="loading()"></p-button>
+
+          <div class="text-center mt-6">
+            <span class="text-sm text-slate-500 dark:text-zinc-500">{{ 'lbl_login' | translate }}</span>
+            <a class="ml-1 text-sm font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer" (click)="goLogin()">{{ 'lnk_login' | translate }}</a>
+          </div>
+        </form>
+      </div>
+
+      <!-- Product Branding (ArabSoft) -->
+      <div class="bg-slate-50 dark:bg-zinc-800/30 px-8 py-4 flex items-center justify-center gap-3 border-t border-slate-100 dark:border-zinc-800">
+        <span class="text-[10px] uppercase tracking-widest text-slate-400 dark:text-zinc-600 font-bold">{{ 'lbl_powered_by' | translate }}</span>
+        <img src="/assets/images/arabsoft-logo.png" alt="ArabSoft Logo" class="h-6 w-auto grayscale opacity-50 contrast-125" />
+      </div>
+    </div>
+  </div>
+</div>

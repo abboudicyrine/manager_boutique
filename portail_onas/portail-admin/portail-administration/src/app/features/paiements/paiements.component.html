@@ -1,0 +1,717 @@
+<div class="flex flex-col gap-8 p-6 lg:p-10 animate-fadein max-w-[1600px] mx-auto min-h-screen" [dir]="isAr() ? 'rtl' : 'ltr'">
+  <!-- Header -->
+  <app-page-header 
+    [title]="'admin_paiements.title' | translate" 
+    [subtitle]="'admin_paiements.subtitle' | translate" />
+
+  <!-- Compact Government-style Search Panel (Aligned with Admin UI System) -->
+  <div class="bg-onas-bg-card border border-onas-border-card rounded-2xl p-6 shadow-sm transition-all duration-300 hover:shadow-md">
+    <div class="flex items-center gap-3 mb-6 text-start">
+      <div class="w-9 h-9 rounded-xl bg-onas-ui-hover flex items-center justify-center text-onas-ui-text-accent">
+        <i class="pi pi-search text-sm"></i>
+      </div>
+      <div class="flex flex-col">
+        <h2 class="text-xs font-bold text-onas-text-title leading-tight">{{ 'admin_paiements.filters.title' | translate }}</h2>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 1. Référence demande -->
+      <div class="flex flex-col gap-2">
+        <label for="search_ref" class="text-[11px] font-bold text-onas-text-title">{{ 'admin_paiements.filters.ref_demande' | translate }}</label>
+        <div class="onas-search-input-wrapper">
+          <i class="pi pi-hashtag"></i>
+          <input 
+            id="search_ref"
+            pInputText 
+            type="text" 
+            [(ngModel)]="filterRefDemande" 
+            (keydown.enter)="searchBranchement(1)" 
+            [placeholder]="'admin_paiements.filters.ref_demande_placeholder' | translate" 
+            class="onas-search-input" 
+          />
+        </div>
+      </div>
+
+      <!-- 2. Mode de paiement -->
+      <div class="flex flex-col gap-2">
+        <label for="search_mode" class="text-[11px] font-bold text-onas-text-title">{{ 'admin_paiements.filters.mode' | translate }}</label>
+        <div class="onas-search-input-wrapper">
+          <i class="pi pi-wallet"></i>
+          <p-select
+            id="search_mode"
+            [options]="modeOptions"
+            optionLabel="labelKey"
+            optionValue="value"
+            [(ngModel)]="filterPaymentMethod"
+            (onChange)="searchBranchement(1)"
+            appendTo="body"
+            class="onas-search-input"
+            styleClass="w-full rounded-xl border border-onas-border-card text-xs font-semibold text-onas-text-body"
+          >
+            <ng-template pTemplate="selectedItem" let-opt>
+              <div class="flex items-center justify-start w-full mt-1">
+                {{ opt.labelKey | translate }}
+              </div>
+            </ng-template>
+            <ng-template pTemplate="item" let-opt>
+              {{ opt.labelKey | translate }}
+            </ng-template>
+          </p-select>
+        </div>
+      </div>
+
+      <!-- 3. Statut financier -->
+      <div class="flex flex-col gap-2">
+        <label for="search_status" class="text-[11px] font-bold text-onas-text-title">{{ 'admin_paiements.filters.status' | translate }}</label>
+        <div class="onas-search-input-wrapper">
+          <i class="pi pi-verified"></i>
+          <p-select
+            id="search_status"
+            [options]="statusOptions"
+            optionLabel="labelKey"
+            optionValue="value"
+            [(ngModel)]="filterStatus"
+            (onChange)="searchBranchement(1)"
+            appendTo="body"
+            class="onas-search-input"
+            styleClass="w-full rounded-xl border border-onas-border-card text-xs font-semibold text-onas-text-body"
+          >
+            <ng-template pTemplate="selectedItem" let-opt>
+              <div class="flex items-center justify-start w-full mt-1">
+                {{ opt.labelKey | translate }}
+              </div>
+            </ng-template>
+            <ng-template pTemplate="item" let-opt>
+              {{ opt.labelKey | translate }}
+            </ng-template>
+          </p-select>
+        </div>
+      </div>
+
+      <!-- 4. Traitement -->
+      <div class="flex flex-col gap-2">
+        <label for="search_traitement" class="text-[11px] font-bold text-onas-text-title">{{ 'admin_paiements.filters.traitement' | translate }}</label>
+        <div class="onas-search-input-wrapper">
+          <i class="pi pi-check-circle"></i>
+          <p-select
+            id="search_traitement"
+            [options]="traitementOptions"
+            optionLabel="labelKey"
+            optionValue="value"
+            [(ngModel)]="filterTraitement"
+            (onChange)="searchBranchement(1)"
+            appendTo="body"
+            class="onas-search-input"
+            styleClass="w-full rounded-xl border border-onas-border-card text-xs font-semibold text-onas-text-body"
+          >
+            <ng-template pTemplate="selectedItem" let-opt>
+              <div class="flex items-center justify-start w-full mt-1">
+                {{ opt.labelKey | translate }}
+              </div>
+            </ng-template>
+            <ng-template pTemplate="item" let-opt>
+              {{ opt.labelKey | translate }}
+            </ng-template>
+          </p-select>
+        </div>
+      </div>
+
+      <!-- 5. Date du -->
+      <div class="flex flex-col gap-2">
+        <label for="search_date_from" class="text-[11px] font-bold text-onas-text-title">{{ 'admin_paiements.filters.date_from' | translate }}</label>
+        <p-datepicker 
+          id="search_date_from"
+          [(ngModel)]="filterDateFrom" 
+          (onSelect)="searchBranchement(1)"
+          (onClearClick)="searchBranchement(1)"
+          [maxDate]="filterDateTo || null"
+          dateFormat="dd/mm/yy"
+          [showIcon]="true"
+          [showButtonBar]="true"
+          appendTo="body"
+          [placeholder]="'admin_paiements.filters.date_from' | translate"
+          styleClass="w-full rounded-xl border border-onas-border-card text-xs font-semibold text-onas-text-body datepicker-custom"
+          class="w-full"
+        ></p-datepicker>
+      </div>
+
+      <!-- 6. Date au -->
+      <div class="flex flex-col gap-2">
+        <label for="search_date_to" class="text-[11px] font-bold text-onas-text-title">{{ 'admin_paiements.filters.date_to' | translate }}</label>
+        <p-datepicker 
+          id="search_date_to"
+          [(ngModel)]="filterDateTo" 
+          (onSelect)="searchBranchement(1)"
+          (onClearClick)="searchBranchement(1)"
+          [minDate]="filterDateFrom || null"
+          dateFormat="dd/mm/yy"
+          [showIcon]="true"
+          [showButtonBar]="true"
+          appendTo="body"
+          [placeholder]="'admin_paiements.filters.date_to' | translate"
+          styleClass="w-full rounded-xl border border-onas-border-card text-xs font-semibold text-onas-text-body datepicker-custom"
+          class="w-full"
+        ></p-datepicker>
+      </div>
+    </div>
+
+    <!-- Actions Row -->
+    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-3 pt-6 border-t border-onas-border-subtle/30 mt-6 w-full">
+      <p-button 
+        [label]="'admin_paiements.filters.btn_reset' | translate" 
+        icon="pi pi-refresh" 
+        severity="secondary" 
+        [text]="true"
+        [disabled]="loadingBranchement()"
+        (onClick)="resetBranchementFilters()"
+        styleClass="rounded-xl font-bold text-xs px-6 py-3 border border-onas-border-card transition-all duration-300 hover:bg-onas-ui-hover w-full sm:w-auto">
+      </p-button>
+      <p-button 
+        [label]="'admin_paiements.filters.btn_search' | translate" 
+        icon="pi pi-search" 
+        severity="primary" 
+        [raised]="true"
+        [disabled]="loadingBranchement()"
+        (onClick)="searchBranchement(1)"
+        styleClass="rounded-xl font-bold text-xs px-6 py-3 transition-all duration-300 hover:shadow-md w-full sm:w-auto">
+      </p-button>
+    </div>
+  </div>
+
+  <!-- Data Table Card (Responsive, No Excessive Scroll) -->
+  <div class="bg-onas-bg-card shadow-sm rounded-2xl border border-onas-border-card overflow-hidden transition-all hover:shadow-lg">
+    <div class="overflow-x-auto w-full">
+      <p-table 
+        [value]="branchementPayments()" 
+        [loading]="loadingBranchement()"
+        [lazy]="true"
+        (onLazyLoad)="onBranchementPageChange($event)"
+        [totalRecords]="totalBranchementRecords()"
+        [paginator]="true"
+        [rows]="branchementPageSize"
+        [rowsPerPageOptions]="[10, 20, 50]"
+        [paginatorDropdownAppendTo]="'body'"
+        [responsiveLayout]="'stack'" 
+        [breakpoint]="'960px'"
+        styleClass="p-datatable-lg p-datatable-striped border-0 w-full">
+        
+        <ng-template pTemplate="header">
+          <tr class="border-b border-onas-border-subtle/50 text-start">
+            <th class="py-4 px-6 text-xs font-bold uppercase tracking-wider text-start">{{ 'admin_paiements.table.ref_demande' | translate }}</th>
+            <th class="py-4 px-4 text-xs font-bold uppercase tracking-wider text-center">{{ 'admin_paiements.table.date' | translate }}</th>
+            <th class="py-4 px-4 text-xs font-bold uppercase tracking-wider text-center">{{ 'admin_paiements.table.mode' | translate }}</th>
+            <th class="py-4 px-4 text-xs font-bold uppercase tracking-wider text-end">{{ 'admin_paiements.table.montant' | translate }}</th>
+            <th class="py-4 px-4 text-xs font-bold uppercase tracking-wider text-center">{{ 'admin_paiements.table.statut' | translate }}</th>
+            <th class="py-4 px-4 text-xs font-bold uppercase tracking-wider text-center">{{ 'admin_paiements.table.traitement' | translate }}</th>
+            <th class="py-4 px-4 text-xs font-bold uppercase tracking-wider text-center" style="width: 100px">{{ 'admin_paiements.table.actions' | translate }}</th>
+          </tr>
+        </ng-template>
+
+        <ng-template pTemplate="body" let-tx>
+          <tr class="hover:bg-onas-ui-hover transition-colors border-b border-onas-border-subtle last:border-0">
+            <!-- Réf. Demande -->
+            <td class="text-xs font-bold text-onas-text-title py-4 px-6 text-start">
+              <span class="p-column-title font-bold uppercase text-[9px] mb-2 text-onas-text-muted block lg:hidden tracking-widest text-start">{{ 'admin_paiements.table.ref_demande' | translate }}</span>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-onas-ui-hover flex items-center justify-center shrink-0 text-onas-ui-text-accent">
+                  <i [class]="getPaymentMethodIcon(tx.paymentMethod) + ' text-xs'"></i>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-bold text-onas-text-title">{{ tx.numeroDemande }}</span>
+                  <span class="text-[10px] text-onas-text-muted font-normal" *ngIf="tx.sicPrestationNumber">
+                    SIC: {{ tx.sicPrestationNumber }}
+                  </span>
+                </div>
+              </div>
+            </td>
+
+            <!-- Date & Heure -->
+            <td class="text-xs text-onas-text-muted py-4 px-4 text-center">
+              <span class="p-column-title font-bold uppercase text-[9px] mb-2 text-onas-text-muted block lg:hidden tracking-widest text-center">{{ 'admin_paiements.table.date' | translate }}</span>
+              {{ (tx.paymentDate || tx.createdAtUtc) | date:'dd/MM/yyyy HH:mm' }}
+            </td>
+
+            <!-- Mode -->
+            <td class="text-xs text-center py-4 px-4">
+              <span class="p-column-title font-bold uppercase text-[9px] mb-2 text-onas-text-muted block lg:hidden tracking-widest text-center">{{ 'admin_paiements.table.mode' | translate }}</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-onas-ui-bg-pill rounded-full text-[10px] font-bold text-onas-ui-text-accent uppercase tracking-wider">
+                <i [class]="getPaymentMethodIcon(tx.paymentMethod) + ' text-[10px]'"></i>
+                {{ getShortPaymentMethodLabel(tx.paymentMethod) }}
+              </span>
+            </td>
+
+            <!-- Montant -->
+            <td class="text-sm font-black text-onas-text-title py-4 px-4 text-end">
+              <span class="p-column-title font-bold uppercase text-[9px] mb-2 text-onas-text-muted block lg:hidden tracking-widest text-end">{{ 'admin_paiements.table.montant' | translate }}</span>
+              {{ tx.quoteAmount | number:'1.3-3' }} {{ tx.currency }}
+            </td>
+
+            <!-- Statut Financier -->
+            <td class="py-4 px-4 text-center">
+              <span class="p-column-title font-bold uppercase text-[9px] mb-2 text-onas-text-muted block lg:hidden tracking-widest text-center">{{ 'admin_paiements.table.statut' | translate }}</span>
+              <p-tag 
+                [severity]="getBranchementStatusSeverity(tx.status)" 
+                [value]="('admin_paiements.statuses.' + tx.status) | translate" 
+                styleClass="rounded-full px-2.5 py-0.5 font-bold text-[9px] uppercase tracking-wider shadow-sm">
+              </p-tag>
+            </td>
+
+            <!-- Traitement -->
+            <td class="py-4 px-4 text-center">
+              <span class="p-column-title font-bold uppercase text-[9px] mb-2 text-onas-text-muted block lg:hidden tracking-widest text-center">{{ 'admin_paiements.table.traitement' | translate }}</span>
+              <p-tag 
+                *ngIf="tx.isProcessedByAdmin"
+                severity="success" 
+                [value]="'admin_paiements.filters.traite' | translate" 
+                icon="pi pi-check"
+                styleClass="rounded-full px-2.5 py-0.5 font-bold text-[9px] uppercase tracking-wider shadow-sm">
+              </p-tag>
+              <p-tag 
+                *ngIf="!tx.isProcessedByAdmin"
+                severity="warn" 
+                [value]="'admin_paiements.filters.a_traiter' | translate" 
+                icon="pi pi-clock"
+                styleClass="rounded-full px-2.5 py-0.5 font-bold text-[9px] uppercase tracking-wider shadow-sm">
+              </p-tag>
+            </td>
+
+            <!-- Actions -->
+            <td class="text-center py-4 px-4">
+              <span class="p-column-title font-bold uppercase text-[9px] mb-2 text-onas-text-muted block lg:hidden tracking-widest text-center">{{ 'admin_paiements.table.actions' | translate }}</span>
+              <div class="flex justify-center items-center gap-1.5">
+                <p-button 
+                  icon="pi pi-eye" 
+                  severity="secondary" 
+                  [text]="true"
+                  [pTooltip]="'admin_paiements.table.voir_details' | translate" 
+                  tooltipPosition="top"
+                  (click)="openPaymentDetail(tx.id)"
+                  styleClass="rounded-xl w-8 h-8 p-0 border border-onas-border-card hover:bg-onas-ui-hover">
+                </p-button>
+
+                <p-button 
+                  *ngIf="canMarkProcessed(tx)"
+                  icon="pi pi-check" 
+                  severity="success" 
+                  [text]="true"
+                  [pTooltip]="'admin_paiements.table.marquer_traite' | translate" 
+                  tooltipPosition="top"
+                  (click)="openProcessModal(tx)"
+                  styleClass="rounded-xl w-8 h-8 p-0 border border-green-200 hover:bg-green-50 text-green-600">
+                </p-button>
+              </div>
+            </td>
+          </tr>
+        </ng-template>
+
+        <ng-template pTemplate="emptymessage">
+          <tr>
+            <td colspan="7" class="p-0 border-0">
+              <app-empty-state 
+                [title]="'admin_paiements.table.empty' | translate" 
+                description="Aucun règlement de devis ne correspond aux critères de recherche." 
+                icon="pi pi-wallet">
+              </app-empty-state>
+            </td>
+          </tr>
+        </ng-template>
+      </p-table>
+    </div>
+  </div>
+
+  <!-- MODAL: DETAILS DE LA TRANSACTION -->
+  <p-dialog 
+    [(visible)]="showDetailModal" 
+    [header]="'admin_paiements.details.title' | translate" 
+    [modal]="true" 
+    [dismissableMask]="true"
+    [style]="{ width: '750px', maxWidth: '95vw' }"
+    styleClass="rounded-2xl overflow-hidden shadow-2xl border-0">
+    
+    <div *ngIf="loadingDetail()" class="flex justify-center items-center py-16">
+      <i class="pi pi-spin pi-spinner text-3xl text-onas-ui-text-accent"></i>
+    </div>
+
+    <div *ngIf="!loadingDetail() && selectedPayment() as detail" class="flex flex-col gap-6 py-2">
+      <!-- Header Banner -->
+      <div class="bg-onas-ui-hover p-4 rounded-xl flex items-center justify-between flex-wrap gap-4 border border-onas-border-card">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-onas-bg-card flex items-center justify-center shadow-sm">
+            <i [class]="getPaymentMethodIcon(detail.paymentMethod) + ' text-onas-ui-text-accent text-lg'"></i>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-xs font-black text-onas-text-title">{{ detail.numeroDemande }}</span>
+            <span class="text-[10px] text-onas-text-muted">Prestation SIC : {{ detail.sicPrestationNumber || '-' }}</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Statut financier -->
+          <p-tag 
+            [severity]="getBranchementStatusSeverity(detail.status)" 
+            [value]="('admin_paiements.statuses.' + detail.status) | translate" 
+            styleClass="rounded-full px-2.5 py-0.5 font-bold text-[9px] uppercase tracking-wider shadow-sm">
+          </p-tag>
+          <!-- Statut administratif -->
+          <p-tag 
+            *ngIf="detail.isProcessedByAdmin"
+            severity="success" 
+            [value]="'admin_paiements.filters.traite' | translate" 
+            icon="pi pi-check"
+            styleClass="rounded-full px-2.5 py-0.5 font-bold text-[9px] uppercase tracking-wider">
+          </p-tag>
+          <p-tag 
+            *ngIf="!detail.isProcessedByAdmin"
+            severity="warn" 
+            [value]="'admin_paiements.filters.a_traiter' | translate" 
+            icon="pi pi-clock"
+            styleClass="rounded-full px-2.5 py-0.5 font-bold text-[9px] uppercase tracking-wider">
+          </p-tag>
+        </div>
+      </div>
+
+      <!-- Section 1: Informations générales -->
+      <div class="bg-onas-bg-card border border-onas-border-card rounded-xl p-4 flex flex-col gap-3">
+        <h3 class="text-xs font-bold text-onas-text-title border-b border-onas-border-subtle pb-2">
+          {{ 'admin_paiements.details.section_info' | translate }}
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs">
+          <div>
+            <span class="text-[10px] text-onas-text-muted block font-semibold">{{ 'admin_paiements.details.citoyen' | translate }}</span>
+            <span class="font-bold text-onas-text-body">{{ detail.citizenName || detail.citizenLogin }}</span>
+          </div>
+          <div>
+            <span class="text-[10px] text-onas-text-muted block font-semibold">{{ 'admin_paiements.details.montant' | translate }}</span>
+            <span class="font-black text-onas-text-title text-sm">{{ detail.quoteAmount | number:'1.3-3' }} {{ detail.currency }}</span>
+          </div>
+          <div>
+            <span class="text-[10px] text-onas-text-muted block font-semibold">{{ 'admin_paiements.details.mode' | translate }}</span>
+            <span class="font-bold text-onas-ui-text-accent">{{ getShortPaymentMethodLabel(detail.paymentMethod) }}</span>
+          </div>
+          <div>
+            <span class="text-[10px] text-onas-text-muted block font-semibold">{{ 'admin_paiements.details.quote_id' | translate }}</span>
+            <span class="font-bold text-onas-text-body">{{ detail.quoteId || '-' }}</span>
+          </div>
+          <div>
+            <span class="text-[10px] text-onas-text-muted block font-semibold">{{ 'admin_paiements.details.quote_type' | translate }}</span>
+            <span class="font-bold text-onas-text-body">{{ detail.quoteType === 'FullWorks' ? 'Travaux Complets' : 'Assistance Technique' }}</span>
+          </div>
+          <div>
+            <span class="text-[10px] text-onas-text-muted block font-semibold">{{ 'admin_paiements.details.date_paiement' | translate }}</span>
+            <span class="font-bold text-onas-text-body">{{ (detail.paymentDate || detail.createdAtUtc) | date:'dd/MM/yyyy HH:mm' }}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Détails spécifiques WEB ClickToPay -->
+      <div *ngIf="detail.paymentMethod === 'WebClickToPay'" class="bg-blue-50/50 border border-blue-200/60 rounded-xl p-4 flex flex-col gap-3">
+        <h3 class="text-xs font-bold text-blue-900 border-b border-blue-200/60 pb-2 flex items-center gap-2">
+          <i class="pi pi-credit-card text-xs"></i>
+          {{ 'admin_paiements.details.section_web' | translate }}
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs">
+          <div>
+            <span class="text-[10px] text-blue-700 block font-semibold">{{ 'admin_paiements.details.auth_code' | translate }}</span>
+            <span class="font-black text-blue-950 font-mono text-sm">{{ detail.authorizationCode || 'N/A' }}</span>
+          </div>
+          <div>
+            <span class="text-[10px] text-blue-700 block font-semibold">{{ 'admin_paiements.details.ext_ref' | translate }}</span>
+            <span class="font-mono text-blue-950">{{ detail.externalTransactionId || '-' }}</span>
+          </div>
+          <div>
+            <span class="text-[10px] text-blue-700 block font-semibold">{{ 'admin_paiements.details.card_mask' | translate }}</span>
+            <span class="font-mono text-blue-950">{{ detail.cardMask || '****-****-****-****' }}</span>
+          </div>
+        </div>
+
+        <div class="mt-2 pt-3 border-t border-blue-200/60 flex justify-end" *ngIf="detail.status === 'Succeeded'">
+          <p-button 
+            [label]="'admin_paiements.details.btn_pdf_summary' | translate" 
+            icon="pi pi-file-pdf" 
+            severity="info" 
+            [outlined]="true"
+            [loading]="downloadingDoc()"
+            (onClick)="downloadWebSlip(detail.id)"
+            styleClass="rounded-xl font-bold text-xs px-4 py-2">
+          </p-button>
+        </div>
+      </div>
+
+      <!-- Section 3: Détails spécifiques Preuve CCP / Virement -->
+      <div *ngIf="detail.paymentMethod === 'CcpTransfer' || detail.paymentMethod === 'BankTransfer'" class="bg-amber-50/50 border border-amber-200/60 rounded-xl p-4 flex flex-col gap-3">
+        <h3 class="text-xs font-bold text-amber-900 border-b border-amber-200/60 pb-2 flex items-center gap-2">
+          <i class="pi pi-file text-xs"></i>
+          {{ 'admin_paiements.details.section_proof' | translate }}
+        </h3>
+        <div class="grid grid-cols-2 gap-4 text-xs">
+          <div>
+            <span class="text-[10px] text-amber-700 block font-semibold">{{ 'admin_paiements.details.ext_ref' | translate }}</span>
+            <span class="font-bold text-amber-950">{{ detail.externalTransactionId || '-' }}</span>
+          </div>
+          <div>
+            <span class="text-[10px] text-amber-700 block font-semibold">Fichier transmis</span>
+            <span class="font-semibold text-amber-950">{{ detail.proofDocumentFileName || 'Justificatif' }}</span>
+            <span class="text-[10px] text-amber-600 block" *ngIf="detail.proofDocumentSizeBytes">
+              ({{ (detail.proofDocumentSizeBytes / 1024) | number:'1.1-1' }} Ko)
+            </span>
+          </div>
+        </div>
+
+        <div class="mt-2 pt-3 border-t border-amber-200/60 flex items-center justify-end gap-2" *ngIf="detail.hasProofDocument">
+          <p-button 
+            [label]="'admin_paiements.details.btn_consult_proof' | translate" 
+            icon="pi pi-eye" 
+            severity="warn" 
+            [outlined]="true"
+            [loading]="previewLoading()"
+            (onClick)="previewProof(detail.id, detail.proofDocumentFileName)"
+            styleClass="rounded-xl font-bold text-xs px-4 py-2">
+          </p-button>
+          <p-button 
+            [label]="'admin_paiements.details.btn_download_proof' | translate" 
+            icon="pi pi-download" 
+            severity="warn" 
+            [outlined]="true"
+            [loading]="downloadingDoc()"
+            (onClick)="downloadProof(detail.id, detail.proofDocumentFileName)"
+            styleClass="rounded-xl font-bold text-xs px-4 py-2">
+          </p-button>
+        </div>
+      </div>
+
+      <!-- Section 4: Détails spécifiques Facilité -->
+      <div *ngIf="detail.paymentMethod === 'Facility'" class="bg-emerald-50/50 border border-emerald-200/60 rounded-xl p-4 flex flex-col gap-3">
+        <h3 class="text-xs font-bold text-emerald-900 border-b border-emerald-200/60 pb-2 flex items-center gap-2">
+          <i class="pi pi-calculator text-xs"></i>
+          {{ 'admin_paiements.details.section_facility' | translate }}
+        </h3>
+
+        <!-- Échéancier snapshot -->
+        <div *ngIf="detail.facilitySimulation as sim" class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+          <div class="bg-white/60 p-2.5 rounded-lg border border-emerald-200/50">
+            <span class="text-[9px] text-emerald-700 block font-bold uppercase">1er Versement</span>
+            <span class="font-black text-emerald-950">{{ sim.firstPaymentAmount | number:'1.3-3' }} DT</span>
+          </div>
+          <div class="bg-white/60 p-2.5 rounded-lg border border-emerald-200/50">
+            <span class="text-[9px] text-emerald-700 block font-bold uppercase">Montant Crédit</span>
+            <span class="font-black text-emerald-950">{{ sim.creditAmount | number:'1.3-3' }} DT</span>
+          </div>
+          <div class="bg-white/60 p-2.5 rounded-lg border border-emerald-200/50">
+            <span class="text-[9px] text-emerald-700 block font-bold uppercase">Échéances Trimestrielles</span>
+            <span class="font-black text-emerald-950">{{ sim.installmentCount }} trimestres</span>
+          </div>
+          <div class="bg-white/60 p-2.5 rounded-lg border border-emerald-200/50">
+            <span class="text-[9px] text-emerald-700 block font-bold uppercase">Montant Échéance</span>
+            <span class="font-black text-emerald-950">{{ (sim.installmentAmount || 0) | number:'1.3-3' }} DT</span>
+          </div>
+        </div>
+
+        <p class="text-[11px] text-emerald-800 italic mt-1">
+          {{ 'admin_paiements.details.first_payment_note' | translate }}
+        </p>
+
+        <div class="mt-2 pt-3 border-t border-emerald-200/60 flex items-center justify-end gap-2" *ngIf="detail.hasCommitmentDocument">
+          <p-button 
+            [label]="'admin_paiements.details.btn_consult_commitment' | translate" 
+            icon="pi pi-eye" 
+            severity="success" 
+            [outlined]="true"
+            [loading]="previewLoading()"
+            (onClick)="previewCommitment(detail.id, detail.commitmentDocumentFileName)"
+            styleClass="rounded-xl font-bold text-xs px-4 py-2">
+          </p-button>
+          <p-button 
+            [label]="'admin_paiements.details.btn_download_commitment' | translate" 
+            icon="pi pi-download" 
+            severity="success" 
+            [outlined]="true"
+            [loading]="downloadingDoc()"
+            (onClick)="downloadCommitment(detail.id, detail.commitmentDocumentFileName)"
+            styleClass="rounded-xl font-bold text-xs px-4 py-2">
+          </p-button>
+        </div>
+      </div>
+
+      <!-- Section 5: Traitement administratif SIC -->
+      <div class="bg-onas-ui-hover border border-onas-border-card rounded-xl p-4 flex flex-col gap-2">
+        <h3 class="text-xs font-bold text-onas-text-title">{{ 'admin_paiements.details.traitement_statut' | translate }}</h3>
+        
+        <div *ngIf="detail.isProcessedByAdmin" class="flex flex-col gap-1 text-xs">
+          <div class="flex items-center gap-2 text-green-700 font-bold">
+            <i class="pi pi-check-circle"></i>
+            <span>{{ 'admin_paiements.details.traite_par' | translate }} {{ detail.processedByAdminLogin }} {{ 'admin_paiements.details.traite_le' | translate }} {{ detail.processedAtUtc | date:'dd/MM/yyyy HH:mm' }}</span>
+          </div>
+          <p class="text-[11px] text-onas-text-muted mt-1" *ngIf="detail.adminProcessingNotes">
+            <span class="font-bold">{{ 'admin_paiements.details.notes' | translate }} :</span> {{ detail.adminProcessingNotes }}
+          </p>
+        </div>
+
+        <div *ngIf="!detail.isProcessedByAdmin && canMarkProcessed(detail)" class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+          <span class="text-amber-700 font-semibold flex items-center gap-1.5">
+            <i class="pi pi-info-circle"></i>
+            {{ isAr() ? 'لم تتم المصادقة على هذه المعاملة بعد.' : 'Cette transaction n\'a pas encore été validée.' }}
+          </span>
+          <p-button 
+            [label]="'admin_paiements.details.btn_mark_processed' | translate" 
+            icon="pi pi-check" 
+            severity="success" 
+            (onClick)="openProcessModal(detail)"
+            styleClass="rounded-xl font-bold text-xs px-4 py-2">
+          </p-button>
+        </div>
+        <div *ngIf="!detail.isProcessedByAdmin && !canMarkProcessed(detail)" class="text-xs text-onas-text-muted italic flex items-center gap-1.5">
+          <i class="pi pi-exclamation-circle text-amber-500"></i>
+          {{ isAr() ? 'الشروط المسبقة غير مستوفاة للمصادقة على هذه المعاملة.' : 'Les conditions préalables ne sont pas satisfaites pour valider cette transaction.' }}
+        </div>
+      </div>
+    </div>
+
+    <ng-template pTemplate="footer">
+      <div class="flex justify-end gap-2 pt-2">
+        <p-button 
+          [label]="'admin_paiements.details.btn_close' | translate" 
+          icon="pi pi-times" 
+          severity="secondary" 
+          [text]="true"
+          (onClick)="closeDetailModal()"
+          styleClass="rounded-xl font-bold text-xs px-5 py-2">
+        </p-button>
+      </div>
+    </ng-template>
+  </p-dialog>
+
+  <!-- MODAL: CONFIRMATION MARQUER TRAITÉ DANS LE SIC -->
+  <p-dialog 
+    [(visible)]="showProcessModal" 
+    [header]="'admin_paiements.confirm_dialog.title' | translate" 
+    [modal]="true" 
+    [dismissableMask]="true"
+    [style]="{ width: '520px', maxWidth: '90vw' }"
+    styleClass="rounded-2xl overflow-hidden shadow-2xl border-0">
+
+    <div class="flex flex-col gap-4 py-2 text-xs">
+      <div class="bg-amber-50 border border-amber-200 p-3.5 rounded-xl flex items-start gap-3">
+        <i class="pi pi-exclamation-triangle text-amber-600 text-lg mt-0.5"></i>
+        <p class="text-amber-900 leading-relaxed">
+          {{ 'admin_paiements.confirm_dialog.message' | translate }}
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-1.5 mt-2">
+        <label class="text-[11px] font-bold text-onas-text-title">{{ 'admin_paiements.details.notes' | translate }}</label>
+        <textarea 
+          [(ngModel)]="processingNotes" 
+          rows="3" 
+          [placeholder]="'admin_paiements.confirm_dialog.notes_placeholder' | translate"
+          class="w-full rounded-xl border border-onas-border-card p-3 text-xs font-semibold text-onas-text-body bg-onas-bg-card outline-none focus:border-onas-ui-text-accent resize-none">
+        </textarea>
+      </div>
+    </div>
+
+    <ng-template pTemplate="footer">
+      <div class="flex justify-end gap-2 pt-2">
+        <p-button 
+          [label]="'admin_paiements.confirm_dialog.btn_cancel' | translate" 
+          icon="pi pi-times" 
+          severity="secondary" 
+          [text]="true"
+          (onClick)="closeProcessModal()"
+          styleClass="rounded-xl font-bold text-xs px-4 py-2">
+        </p-button>
+        <p-button 
+          [label]="'admin_paiements.confirm_dialog.btn_confirm' | translate" 
+          icon="pi pi-check" 
+          severity="success" 
+          [loading]="processingAction()"
+          (onClick)="confirmProcess()"
+          styleClass="rounded-xl font-bold text-xs px-5 py-2">
+        </p-button>
+      </div>
+    </ng-template>
+  </p-dialog>
+
+  <!-- MODAL: APERÇU DU JUSTIFICATIF DE PAIEMENT -->
+  <p-dialog 
+    [(visible)]="previewVisible" 
+    [modal]="true" 
+    [style]="{ width: '90vw', maxWidth: '1000px', height: '90vh' }"
+    [contentStyle]="{ height: 'calc(100% - 50px)', padding: '0' }"
+    [draggable]="false"
+    [resizable]="false"
+    [dismissableMask]="true"
+    (onHide)="closePreview()"
+    styleClass="rounded-2xl overflow-hidden shadow-2xl font-sans animate-fadein"
+    [dir]="isAr() ? 'rtl' : 'ltr'">
+    
+    <ng-template pTemplate="header">
+      <div class="flex flex-col text-start">
+        <div class="text-base font-bold text-onas-text-title">
+          {{ (currentPreviewType === 'commitment' ? 'admin_paiements.details.commitment_preview_title' : 'admin_paiements.details.proof_preview_title') | translate }}
+        </div>
+        @if (previewFileName) {
+          <div class="mt-0.5 text-xs font-medium text-onas-text-muted select-all">
+            {{ previewFileName }}
+          </div>
+        }
+      </div>
+    </ng-template>
+    
+    @if (previewLoading()) {
+      <div class="flex justify-center items-center h-full bg-slate-50 dark:bg-zinc-950">
+        <i class="pi pi-spin pi-spinner text-4xl text-[#09549e]"></i>
+      </div>
+    } @else {
+      <div class="w-full h-full flex flex-col bg-slate-50 dark:bg-zinc-950 p-4">
+        @if (isPdfPreview() && previewSafeUrl) {
+          <iframe 
+            [src]="previewSafeUrl" 
+            class="w-full h-full border-0 rounded-xl shadow-sm bg-white"
+            [title]="isAr() ? 'معاينة PDF' : 'Aperçu PDF'">
+          </iframe>
+        } @else if (isImagePreview() && previewSafeUrl) {
+          <div class="w-full h-full flex items-center justify-center overflow-auto p-4 bg-zinc-900/5 dark:bg-black/40 rounded-xl border border-dashed border-slate-200 dark:border-zinc-800">
+            <img 
+              [src]="previewSafeUrl" 
+              class="max-w-full max-h-full object-contain rounded-lg shadow-md"
+              [alt]="previewFileName" />
+          </div>
+        } @else {
+          <div class="w-full h-full flex flex-col items-center justify-center gap-4 text-center p-8 bg-white dark:bg-zinc-900 rounded-xl shadow-sm border border-slate-200 dark:border-zinc-800">
+            <div class="w-16 h-16 rounded-full bg-amber-50 dark:bg-amber-950/20 text-amber-500 flex items-center justify-center">
+              <i class="pi pi-exclamation-triangle text-3xl"></i>
+            </div>
+            <div class="flex flex-col gap-1 max-w-md">
+              <span class="text-base font-bold text-onas-text-title">{{ isAr() ? 'المعاينة غير متاحة' : 'Aperçu indisponible' }}</span>
+              <span class="text-sm text-onas-text-muted">
+                {{ isAr() ? 'تنسيق هذا الملف لا يدعم المعاينة المباشرة. يرجى تحميله لمعاينته على جهازك.' : 'Le format de ce fichier ne supporte pas l\'aperçu en ligne. Veuillez le télécharger pour le consulter sur votre appareil.' }}
+              </span>
+            </div>
+          </div>
+        }
+      </div>
+    }
+
+    <ng-template pTemplate="footer">
+      <div class="flex justify-end gap-2 pt-2">
+        <p-button 
+          [label]="(currentPreviewType === 'commitment' ? 'admin_paiements.details.btn_download_commitment' : 'admin_paiements.details.btn_download_proof') | translate" 
+          icon="pi pi-download" 
+          [severity]="currentPreviewType === 'commitment' ? 'success' : 'secondary'" 
+          [outlined]="true"
+          [loading]="downloadingDoc()"
+          (onClick)="downloadCurrentPreview()"
+          styleClass="rounded-xl font-bold text-xs px-4 py-2">
+        </p-button>
+        <p-button 
+          [label]="'admin_paiements.details.btn_close' | translate" 
+          icon="pi pi-times" 
+          severity="secondary" 
+          [text]="true"
+          (onClick)="closePreview()"
+          styleClass="rounded-xl font-bold text-xs px-5 py-2">
+        </p-button>
+      </div>
+    </ng-template>
+  </p-dialog>
+</div>

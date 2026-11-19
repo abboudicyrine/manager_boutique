@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MongoDB.Driver" Version="2.10.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GestionMetierGmf\GestionMetierGmf.csproj" />
+    <ProjectReference Include="..\IGestionMetier\IGestionMetier.csproj" />
+    <ProjectReference Include="..\..\..\portail-citoyen\rest-api-citoyen\ObjetMetier\ObjetMetier.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Models\SicPrestationVerificationResult.cs" />
+  </ItemGroup>
+
+</Project>

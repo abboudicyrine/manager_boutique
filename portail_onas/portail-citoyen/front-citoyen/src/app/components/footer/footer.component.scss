@@ -1,0 +1,14 @@
+.footer .copyright {
+  font-size: 14px;
+  margin-top: 10px;
+  transition: transform 0.3s ease; /* Add transition for smooth animation */
+}
+
+.footer .copyright:hover {
+  transform: translateX(10px); /* Move the element 10px to the right on hover */
+}
+
+/* Footer links */
+.footer a {
+  color: #004a8a; /* Set link color to blue */
+}

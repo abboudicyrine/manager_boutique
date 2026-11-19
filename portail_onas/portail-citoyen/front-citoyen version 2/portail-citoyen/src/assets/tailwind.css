@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@plugin 'tailwindcss-primeui';
+
+@custom-variant dark (&:where([class*="app-dark"], [class*="app-dark"] *));
+
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1920px;
+
+  --color-onas-primary: var(--onas-primary);
+  --color-onas-accent: var(--onas-accent);
+  --color-onas-bg-card: var(--onas-bg-card);
+  --color-onas-bg-soft: var(--onas-bg-soft);
+  --color-onas-border-card: var(--onas-border-card);
+  --color-onas-border-subtle: var(--onas-border-subtle);
+  --color-onas-text-title: var(--onas-text-title);
+  --color-onas-text-body: var(--onas-text-body);
+  --color-onas-text-muted: var(--onas-text-muted);
+  --color-onas-text-muted-alt: var(--onas-text-muted-alt);
+
+  --color-onas-ui-hover: var(--onas-ui-hover);
+  --color-onas-ui-border-hover: var(--onas-ui-border-hover);
+  --color-onas-ui-bg-pill: var(--onas-ui-bg-pill);
+  --color-onas-ui-text-accent: var(--onas-ui-text-accent);
+  --color-onas-ui-text-title: var(--onas-ui-text-title);
+}
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}

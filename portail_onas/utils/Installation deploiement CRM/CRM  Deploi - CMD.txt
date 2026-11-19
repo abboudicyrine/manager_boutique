@@ -1,0 +1,16 @@
+ ((Portail Administration ONAS))
+    FRONT : ng build portail-administration --configuration production
+    BACKEND : 
+         Build :  dotnet build
+                  dotnet publish -f net6.0 -c Release --self-contained false
+
+  //***********************************************************//
+ ((Portail citoyen ONAS))
+    FRONT : ng build portail-citoyen --configuration production
+    BACKEND : 
+         Build :  dotnet build
+                  dotnet publish -f net6.0 -c Release --self-contained false
+
+ //***********************************************************//
+ ((ONAS - Office National de l'Assainissement))
+     FRONT : ng build public-site --configuration production

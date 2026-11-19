@@ -1,0 +1,24 @@
+#feature_forme_mission_onas ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+#feature_forme_mission_onas li::before {
+  content: "-";
+  margin-right: 0.5em; /* Adjust as needed for spacing */
+}
+.card {
+  margin-bottom: 20px; /* Adjust the value as needed */
+  transition: transform 0.3s ease-in-out;
+  font-size: medium;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card:hover {
+  background: linear-gradient(to bottom, #4facfe, #ffffff);
+  transition: background 0.2s;
+}

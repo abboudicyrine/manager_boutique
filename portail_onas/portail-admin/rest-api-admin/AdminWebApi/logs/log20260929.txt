@@ -1,0 +1,136 @@
+2026-09-29 21:35:35.252 +01:00 [Information] User profile is available. Using '"C:\Users\Ahmed-ThinkPad\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-09-29 21:35:37.797 +01:00 [Information] Début synchro : 21:35:37
+2026-09-29 21:35:37.875 +01:00 [Information] Début synchro des encaissement WEB à :21:35:37
+2026-09-29 21:35:37.881 +01:00 [Information] Fin synchro des encaissements WEB avec 0 encaissements à : 21:35:37
+2026-09-29 21:35:37.889 +01:00 [Information] Début synchro des abonnements à :21:35:37
+2026-09-29 21:35:43.998 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - -
+2026-09-29 21:35:44.111 +01:00 [Warning] Failed to determine the https port for redirect.
+2026-09-29 21:35:44.191 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:44.208 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Authentification - - - 204 - - 219.4102ms
+2026-09-29 21:35:44.225 +01:00 [Information] Request starting HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42
+2026-09-29 21:35:44.236 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:44.248 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-09-29 21:35:44.319 +01:00 [Information] Route matched with "{action = \"Authentification\", controller = \"Authentification\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Authentification(ObjetMetier.Administrateur)" on controller "AdminWebApi.Controllers.AuthentificationController" ("AdminWebApi").
+2026-09-29 21:35:44.848 +01:00 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType4`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[ObjetMetier.Administrateur, ObjetMetier, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2026-09-29 21:35:44.995 +01:00 [Information] Executed action "AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)" in 659.2738ms
+2026-09-29 21:35:44.995 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AuthentificationController.Authentification (AdminWebApi)"'
+2026-09-29 21:35:44.996 +01:00 [Information] Request finished HTTP/1.1 POST http://localhost:50640/api/Authentification application/json 42 - 200 - application/json;+charset=utf-8 770.9710ms
+2026-09-29 21:35:45.088 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - -
+2026-09-29 21:35:45.093 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:45.094 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/Dashboard/statistics - - - 204 - - 5.2531ms
+2026-09-29 21:35:45.096 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - -
+2026-09-29 21:35:45.226 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:45.226 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-09-29 21:35:45.230 +01:00 [Information] Route matched with "{action = \"GetStatistics\", controller = \"Dashboard\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GetStatistics()" on controller "AdminWebApi.Controllers.DashboardController" ("AdminWebApi").
+2026-09-29 21:35:45.268 +01:00 [Information] Dashboard statistics query started.
+2026-09-29 21:35:45.268 +01:00 [Information] Citizen query started.
+2026-09-29 21:35:45.301 +01:00 [Information] Citizen query completed in 30 ms: 8
+2026-09-29 21:35:45.301 +01:00 [Information] BranchementEntity query started.
+2026-09-29 21:35:45.314 +01:00 [Information] Submitted requests query completed in 12 ms: 1
+2026-09-29 21:35:45.315 +01:00 [Information] Pending query started.
+2026-09-29 21:35:45.318 +01:00 [Information] Pending requests query completed in 2 ms: 0
+2026-09-29 21:35:45.319 +01:00 [Information] Documents query started.
+2026-09-29 21:35:45.433 +01:00 [Information] Documents query completed in 113 ms: 4
+2026-09-29 21:35:45.433 +01:00 [Information] Recent requests query started.
+2026-09-29 21:35:45.545 +01:00 [Information] Recent requests query completed in 111 ms: 1
+2026-09-29 21:35:45.545 +01:00 [Information] Dashboard completed in 277 ms
+2026-09-29 21:35:45.548 +01:00 [Information] Executing "OkObjectResult", writing value of type '"AdminWebApi.Controllers.DashboardStatisticsDto"'.
+2026-09-29 21:35:45.601 +01:00 [Information] Executed action "AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)" in 371.0746ms
+2026-09-29 21:35:45.602 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.DashboardController.GetStatistics (AdminWebApi)"'
+2026-09-29 21:35:45.602 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/Dashboard/statistics - - - 200 - application/json;+charset=utf-8 506.6397ms
+2026-09-29 21:35:48.368 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/payments/search?page=1&pageSize=10 - -
+2026-09-29 21:35:48.368 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:48.369 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/payments/search?page=1&pageSize=10 - - - 204 - - 0.9358ms
+2026-09-29 21:35:48.370 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/payments/search?page=1&pageSize=10 - -
+2026-09-29 21:35:48.372 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:48.376 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdminPaymentsController.Search (AdminWebApi)"'
+2026-09-29 21:35:48.417 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminPayments\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(ObjetMetier.PaiementDevis.AdminPaymentSearchRequestDto, System.Threading.CancellationToken)" on controller "AdminWebApi.Controllers.AdminPaymentsController" ("AdminWebApi").
+2026-09-29 21:35:48.588 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.PaiementDevis.AdminPaymentSearchResultDto"'.
+2026-09-29 21:35:48.662 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdminPaymentsController.Search (AdminWebApi)" in 244.1536ms
+2026-09-29 21:35:48.662 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/payments/search?page=1&pageSize=10 - -
+2026-09-29 21:35:48.663 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:48.663 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdminPaymentsController.Search (AdminWebApi)"'
+2026-09-29 21:35:48.664 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdminPaymentsController.Search (AdminWebApi)"'
+2026-09-29 21:35:48.665 +01:00 [Information] Route matched with "{action = \"Search\", controller = \"AdminPayments\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(ObjetMetier.PaiementDevis.AdminPaymentSearchRequestDto, System.Threading.CancellationToken)" on controller "AdminWebApi.Controllers.AdminPaymentsController" ("AdminWebApi").
+2026-09-29 21:35:48.667 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/payments/search?page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 297.3578ms
+2026-09-29 21:35:48.675 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.PaiementDevis.AdminPaymentSearchResultDto"'.
+2026-09-29 21:35:48.676 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdminPaymentsController.Search (AdminWebApi)" in 11.338ms
+2026-09-29 21:35:48.677 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdminPaymentsController.Search (AdminWebApi)"'
+2026-09-29 21:35:48.678 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/payments/search?page=1&pageSize=10 - - - 200 - application/json;+charset=utf-8 15.6329ms
+2026-09-29 21:35:53.131 +01:00 [Error] Error synchronizing module 'ABN'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GestionMetierGmf.GestionGmfSyntheseAbn.ListAbnEtPdlDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfSyntheseAbn.cs:line 18
+   at AdminWebApi.Synchronisation.SynchroniserAbonnements(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 323
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 173
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 91
+2026-09-29 21:35:53.140 +01:00 [Information] Début synchro des points de livraison à :21:35:53
+2026-09-29 21:35:53.438 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/payments/6abc0f66315177805475de85 - -
+2026-09-29 21:35:53.439 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:53.439 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/payments/6abc0f66315177805475de85 - - - 204 - - 0.9424ms
+2026-09-29 21:35:53.442 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/payments/6abc0f66315177805475de85 - -
+2026-09-29 21:35:53.443 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:35:53.444 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdminPaymentsController.GetDetail (AdminWebApi)"'
+2026-09-29 21:35:53.455 +01:00 [Information] Route matched with "{action = \"GetDetail\", controller = \"AdminPayments\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetDetail(System.String, System.Threading.CancellationToken)" on controller "AdminWebApi.Controllers.AdminPaymentsController" ("AdminWebApi").
+2026-09-29 21:35:53.557 +01:00 [Information] Executing "OkObjectResult", writing value of type '"ObjetMetier.PaiementDevis.AdminPaymentDetailDto"'.
+2026-09-29 21:35:53.583 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdminPaymentsController.GetDetail (AdminWebApi)" in 127.7975ms
+2026-09-29 21:35:53.583 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdminPaymentsController.GetDetail (AdminWebApi)"'
+2026-09-29 21:35:53.584 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/payments/6abc0f66315177805475de85 - - - 200 - application/json;+charset=utf-8 141.5616ms
+2026-09-29 21:36:01.925 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/payments/6abc0f66315177805475de85/commitment?download=true - -
+2026-09-29 21:36:01.925 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:36:01.925 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/payments/6abc0f66315177805475de85/commitment?download=true - - - 204 - - 0.9577ms
+2026-09-29 21:36:01.928 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/payments/6abc0f66315177805475de85/commitment?download=true - -
+2026-09-29 21:36:01.931 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:36:01.932 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdminPaymentsController.GetCommitmentDocument (AdminWebApi)"'
+2026-09-29 21:36:01.937 +01:00 [Information] Route matched with "{action = \"GetCommitmentDocument\", controller = \"AdminPayments\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCommitmentDocument(System.String, Boolean, System.Threading.CancellationToken)" on controller "AdminWebApi.Controllers.AdminPaymentsController" ("AdminWebApi").
+2026-09-29 21:36:01.964 +01:00 [Information] Executing "FileStreamResult", sending file with download name '"Engagement de paiement.pdf"' ...
+2026-09-29 21:36:02.006 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdminPaymentsController.GetCommitmentDocument (AdminWebApi)" in 68.6893ms
+2026-09-29 21:36:02.007 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdminPaymentsController.GetCommitmentDocument (AdminWebApi)"'
+2026-09-29 21:36:02.007 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/payments/6abc0f66315177805475de85/commitment?download=true - - - 200 34134 application/pdf 79.0154ms
+2026-09-29 21:36:08.156 +01:00 [Error] Error synchronizing module 'PDL'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GestionMetierGmf.GestionGmfSyntheseAbn.ListAbnEtPdlDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfSyntheseAbn.cs:line 18
+   at AdminWebApi.Synchronisation.SynchroniserPointsDeLivraison(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 348
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 177
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 91
+2026-09-29 21:36:08.168 +01:00 [Information] Début synchro des relèves à :21:36:08
+2026-09-29 21:36:19.216 +01:00 [Information] Request starting HTTP/1.1 OPTIONS http://localhost:50640/api/admin/payments/6abc0f66315177805475de85/commitment?download=true - -
+2026-09-29 21:36:19.216 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:36:19.216 +01:00 [Information] Request finished HTTP/1.1 OPTIONS http://localhost:50640/api/admin/payments/6abc0f66315177805475de85/commitment?download=true - - - 204 - - 0.9379ms
+2026-09-29 21:36:19.218 +01:00 [Information] Request starting HTTP/1.1 GET http://localhost:50640/api/admin/payments/6abc0f66315177805475de85/commitment?download=true - -
+2026-09-29 21:36:19.219 +01:00 [Information] CORS policy execution successful.
+2026-09-29 21:36:19.220 +01:00 [Information] Executing endpoint '"AdminWebApi.Controllers.AdminPaymentsController.GetCommitmentDocument (AdminWebApi)"'
+2026-09-29 21:36:19.220 +01:00 [Information] Route matched with "{action = \"GetCommitmentDocument\", controller = \"AdminPayments\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCommitmentDocument(System.String, Boolean, System.Threading.CancellationToken)" on controller "AdminWebApi.Controllers.AdminPaymentsController" ("AdminWebApi").
+2026-09-29 21:36:19.226 +01:00 [Information] Executing "FileStreamResult", sending file with download name '"Engagement de paiement.pdf"' ...
+2026-09-29 21:36:19.229 +01:00 [Information] Executed action "AdminWebApi.Controllers.AdminPaymentsController.GetCommitmentDocument (AdminWebApi)" in 8.3746ms
+2026-09-29 21:36:19.229 +01:00 [Information] Executed endpoint '"AdminWebApi.Controllers.AdminPaymentsController.GetCommitmentDocument (AdminWebApi)"'
+2026-09-29 21:36:19.229 +01:00 [Information] Request finished HTTP/1.1 GET http://localhost:50640/api/admin/payments/6abc0f66315177805475de85/commitment?download=true - - - 200 34134 application/pdf 11.1856ms
+2026-09-29 21:36:23.192 +01:00 [Error] Error synchronizing module 'HREL'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfReleve.ListReleveDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfReleve.cs:line 14
+   at AdminWebApi.Synchronisation.SynchroniserHistoReleve(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 373
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 181
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 91
+2026-09-29 21:36:23.201 +01:00 [Information] Début synchro de l'historique des factures à :21:36:23
+2026-09-29 21:36:38.218 +01:00 [Error] Error synchronizing module 'HFACT'.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Délai d'expiration de la demande de connexion
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at GMF.GestionMetierGmf.GestionGmfFacture.ListHistoFacturesDepuisGmf() in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\GestionMetierGmf\GestionGmfFacture.cs:line 14
+   at AdminWebApi.Synchronisation.SynchroniserHistoFacture(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 398
+   at AdminWebApi.Synchronisation.SynchronisationTotal(String nomObjet, InitSynchro initSynchro, String numLot) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 185
+   at AdminWebApi.Synchronisation.SynchroniserToutSelonConfig(InitSynchro initSynchro) in C:\ARABSOFT\portail_onas\portail-admin\rest-api-admin\AdminWebApi\Synchronisation.cs:line 91
+2026-09-29 21:36:38.227 +01:00 [Information] Début synchro des histo réclamation à :21:36:38

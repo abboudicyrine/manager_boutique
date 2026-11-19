@@ -1,0 +1,252 @@
+/* ============================================================
+   ONAS Custom Dashboard Dialog Polish
+   ============================================================ */
+
+/* 1. Modal Overlay (Mask) Fixes */
+.p-dialog-mask {
+    z-index: 2000 !important;
+    /* Above sidebar (999) and topbar */
+    background-color: rgba(15, 23, 42, 0.42) !important;
+    /* Deep soft overlay */
+    backdrop-filter: blur(4px) !important;
+    /* Soft blur */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 1rem !important;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+}
+
+/* 2. Dialog Container Styling */
+.onas-dashboard-dialog {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 90vw !important;
+    max-width: 900px !important;
+    /* Max-width around 900px */
+    max-height: 80vh !important;
+    /* Max-height 80vh */
+    border-radius: 24px !important;
+    /* Premium rounded corners */
+    overflow: hidden !important;
+    border: 1px solid var(--onas-border-card, rgba(226, 232, 240, 0.8)) !important;
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.22) !important;
+    /* Soft shadow */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+
+    /* Glass card effect in light mode */
+    background: var(--onas-bg-card, rgba(255, 255, 255, 0.95)) !important;
+    backdrop-filter: blur(12px) !important;
+
+    @media (min-width: 1200px) {
+        width: 70vw !important;
+        /* 70vw on desktop */
+    }
+
+    @media (max-width: 768px) {
+        width: 95vw !important;
+        /* 95vw on mobile */
+        max-height: 85vh !important;
+    }
+
+    .p-dialog-header {
+        background: transparent !important;
+        border-bottom: 1px solid var(--onas-border-subtle, rgba(226, 232, 240, 0.4)) !important;
+        padding: 1.25rem 1.75rem !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+
+        .p-dialog-title {
+            font-size: 1.15rem !important;
+            font-weight: 800 !important;
+            color: var(--onas-text-title, #0f172a) !important;
+            letter-spacing: -0.02em !important;
+        }
+
+        .p-dialog-header-icons {
+            display: flex !important;
+            align-items: center !important;
+            gap: 0.5rem !important;
+        }
+
+        .p-dialog-header-icon,
+        .p-dialog-close-button,
+        .p-dialog-header-close {
+            width: 2.25rem !important;
+            height: 2.25rem !important;
+            border-radius: 50% !important;
+            background: var(--onas-bg-soft, rgba(241, 245, 249, 0.8)) !important;
+            border: none !important;
+            color: var(--onas-text-muted, #64748b) !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            transition: all 0.2s ease !important;
+            cursor: pointer !important;
+
+            &:hover {
+                background: var(--onas-ui-hover, rgba(226, 232, 240, 1)) !important;
+                color: var(--p-red-600, #dc2626) !important;
+                transform: scale(1.05);
+            }
+        }
+    }
+
+    .p-dialog-content {
+        background: transparent !important;
+        padding: 1.5rem !important;
+        overflow-y: auto !important;
+        /* content scroll inside modal if needed */
+        overflow-x: hidden !important;
+        flex-grow: 1 !important;
+
+        /* Scrollbar styling for smooth experience */
+        &::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: var(--onas-border-subtle, rgba(226, 232, 240, 0.8));
+            border-radius: 3px;
+        }
+    }
+}
+
+/* Dark mode adjustment for dialog background */
+.app-dark {
+    .onas-dashboard-dialog {
+        background: var(--onas-bg-card, rgba(20, 20, 25, 0.95)) !important;
+        border-color: var(--onas-border-card, rgba(63, 63, 70, 0.4)) !important;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+
+        .p-dialog-header {
+            border-bottom-color: var(--onas-border-subtle, rgba(63, 63, 70, 0.2)) !important;
+
+            .p-dialog-title {
+                color: var(--onas-text-title, #f4f4f5) !important;
+            }
+
+            .p-dialog-header-icon,
+            .p-dialog-close-button,
+            .p-dialog-header-close {
+                background: var(--onas-bg-soft, rgba(39, 39, 42, 0.8)) !important;
+                color: var(--onas-text-muted, #a1a1aa) !important;
+
+                &:hover {
+                    background: var(--onas-ui-hover, rgba(63, 63, 70, 1)) !important;
+                    color: var(--p-red-400, #f87171) !important;
+                }
+            }
+        }
+
+        .p-dialog-content {
+            &::-webkit-scrollbar-thumb {
+                background: var(--onas-border-subtle, rgba(63, 63, 70, 0.8));
+            }
+        }
+    }
+}
+
+/* 3. Responsive Table containment inside Dialog */
+.onas-dashboard-dialog {
+    .p-datatable {
+        border: 1px solid var(--onas-border-subtle, rgba(226, 232, 240, 0.4)) !important;
+        border-radius: 16px !important;
+        overflow: hidden !important;
+    }
+
+    .p-datatable-wrapper {
+        overflow-x: auto !important;
+        /* horizontal scroll inside the table container only */
+        max-width: 100% !important;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Compact readable rows inside Dialog tables */
+    .p-datatable .p-datatable-tbody>tr>td {
+        padding: 0.75rem 1.25rem !important;
+        /* Compact rows */
+        font-size: 0.85rem !important;
+        white-space: nowrap !important;
+        /* Avoid wrapping of important details */
+    }
+
+    /* Blue table header premium styling */
+    .p-datatable .p-datatable-thead>tr>th {
+        background: linear-gradient(135deg, var(--onas-primary, #2563eb), var(--onas-primary, #3b82f6)) !important;
+        color: #ffffff !important;
+        font-weight: 700 !important;
+        font-size: 0.75rem !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.10em !important;
+        padding: 1rem 1.25rem !important;
+        white-space: nowrap !important;
+    }
+}
+
+/* RTL / Arabic standard fixes for tables in dialog */
+[dir="rtl"] {
+    .onas-dashboard-dialog {
+        .p-dialog-header {
+            flex-direction: row-reverse !important;
+        }
+
+        .p-datatable .p-datatable-tbody>tr>td {
+            text-align: right !important;
+        }
+
+        .p-datatable .p-datatable-thead>tr>th {
+            text-align: right !important;
+        }
+    }
+}
+
+/* 4. Timeline custom full-width alignment */
+.custom-timeline {
+    width: 100% !important;
+
+    .p-timeline-event {
+        min-height: auto !important;
+    }
+
+    .p-timeline-event-opposite {
+        display: none !important; /* Hide the opposite side to make timeline left-aligned and span full width */
+    }
+
+    .p-timeline-event-content {
+        padding: 0 0 0 1.5rem !important; /* Spacing between marker and event card */
+        width: 100% !important;
+    }
+    
+    .p-timeline-event-separator {
+        align-items: center !important;
+    }
+}
+
+/* RTL Support for Timeline */
+[dir="rtl"] {
+    .custom-timeline {
+        .p-timeline-event-content {
+            padding: 0 1.5rem 0 0 !important;
+        }
+    }
+}
+
+/* Specific column wrapping for reclamations list table */
+app-reclamations-list {
+    .p-datatable .p-datatable-thead > tr > th:nth-child(3),
+    .p-datatable .p-datatable-tbody > tr > td:nth-child(3) {
+        white-space: normal !important;
+        word-break: break-word !important;
+        overflow-wrap: anywhere !important;
+        line-height: 1.4 !important;
+    }
+}

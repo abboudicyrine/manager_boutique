@@ -1,0 +1,117 @@
+.ng-select.custom {
+  border: 0px;
+  min-height: 0px;
+  border-radius: 0;
+}
+.ng-select.custom ::ng-deep .ng-select-container {
+  min-height: 0px;
+  border-radius: 20px;
+}
+.landscape-image {
+  object-fit: contain;
+  height: 40%; /* or adjust as needed */
+  width: 100%; /* ensure full width */
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px; /* Adjust margin as needed */
+}
+
+.table th,
+.table td {
+  padding: 8px; /* Adjust padding as needed */
+  text-align: center; /* Adjust alignment as needed */
+}
+
+.table th {
+  background-color: #004a8a; /* Dark background color for header */
+  color: #fff; /* Text color for header */
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f2f2f2; /* Alternate row background color */
+}
+.card-body select {
+  width: 100%; /* Ensure the select element fills its parent's width */
+  padding: 0.375rem 0.75rem; /* Add padding to the select element */
+  font-size: 1rem; /* Set font size for consistency */
+  line-height: 1.5; /* Set line height for consistency */
+  border-radius: 0.25rem; /* Add border radius to style the select box */
+  border: 1px solid #ced4da; /* Add border to the select box */
+}
+
+/* Customize appearance of the dropdown arrow */
+.card-body select::-ms-expand {
+  display: none; /* Hide the default arrow in IE */
+}
+
+.card-body select:focus {
+  outline: none; /* Remove focus outline */
+  border-color: #004a8a; /* Change border color on focus */
+}
+.card-body p {
+  font-size: 1rem; /* Set font size for consistency */
+  line-height: 1.5; /* Set line height for consistency */
+  margin: 0; /* Remove default margin to avoid extra space */
+}
+.card table {
+  width: 100%; /* Ensure the table fills its container */
+  border-collapse: collapse; /* Collapse border spacing */
+}
+
+.card table img {
+  display: block; /* Ensure images are displayed as block elements */
+  max-width: 100%; /* Ensure images do not exceed the width of their container */
+  height: auto; /* Maintain aspect ratio of images */
+  margin: auto; /* Center images horizontally */
+  transition: max-width 0.3s ease, margin-left 0.3s ease; /* Add transition effect for smooth resizing and movement */
+}
+
+.card table img.hovered {
+  max-width: 200%; /* Increase max-width when the image is hovered */
+  margin-left: -50%; /* Shift the image to the left by half of its width */
+}
+.card table img {
+  display: block; /* Ensure images are displayed as block elements */
+  max-width: 100%; /* Ensure images do not exceed the width of their container */
+  height: auto; /* Maintain aspect ratio of images */
+  margin: auto; /* Center images horizontally */
+  transition: max-width 0.3s ease; /* Add transition effect for smooth resizing */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a subtle shadow to the images */
+}
+
+.card table img.expanded {
+  max-width: 200%; /* Increase max-width when the image is expanded */
+  margin-inline-start: -70%; /* Shift the image to the left by half of its width */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Increase the shadow intensity for expanded images */
+}
+/* Responsive layout */
+@media (max-width: 768px) {
+  .col-md-5.offset-md-1 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 20px; /* Add some space between the cards */
+  }
+
+  .card {
+    margin-bottom: 20px; /* Add some space between the cards */
+  }
+
+  .card-body {
+    padding: 15px; /* Adjust padding for better spacing */
+  }
+
+  .image-container {
+    height: auto; /* Ensure image container adjusts its height based on content */
+  }
+
+  .row_t{
+    display: flex;
+      flex-wrap: wrap;
+      margin-right: -15px;
+      margin-left: -15px;
+      align-items: baseline;
+  }
+}

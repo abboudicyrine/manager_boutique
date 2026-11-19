@@ -1,0 +1,32 @@
+th {
+  background-color: #f2f2f2; /* Background color */
+}
+
+tr th {
+  padding: 10px; /* Padding */
+  border-bottom: 2px solid #ddd; /* Bottom border */
+  font-weight: bold; /* Make the text bold */
+  font-size: 14px; /* Increase the font size */
+  text-align: center;
+}
+
+/* Optional: Hover effect */
+th:hover {
+  background-color: #e0e0e0;
+}
+/* CSS for table cells */
+td {
+  padding: 8px; /* Padding */
+  border: 1px solid #ddd; /* Border */
+  text-align: left; /* Text alignment */
+  font-weight: bold; /* Make the text bold */
+  text-align: center;
+}
+
+/* Optional: Hover effect */
+td:hover {
+  background-color: #f2f2f2; /* Background color on hover */
+}
+table {
+  width: 100%;
+}

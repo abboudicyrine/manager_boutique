@@ -1,0 +1,4 @@
+{
+  "landingUrl": "http://172.16.53.24:8193/crm-onas/",
+  "restApiDynamic": "http://172.16.50.17:9030/"
+}

@@ -1,0 +1,304 @@
+.ai-chatbot-container {
+    position: fixed;
+    bottom: 1.5rem; // 24px
+    left: 1.5rem; // ALWAYS LEFT
+    right: auto;
+    z-index: 1060;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    &.is-open {
+        .fab-button {
+            background: #ef4444 !important; // Modern red
+            transform: scale(0.9) rotate(90deg);
+        }
+    }
+}
+
+.fab-button {
+    background: linear-gradient(135deg, #09549e 0%, #226a7b 100%) !important;
+    border: none !important;
+    width: 64px !important;
+    height: 64px !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 8px 32px -4px rgba(9, 84, 158, 0.4) !important;
+
+    &:hover {
+        transform: scale(1.08) translateY(-4px);
+        box-shadow: 0 12px 40px -4px rgba(9, 84, 158, 0.5) !important;
+    }
+}
+
+.chat-window {
+    position: absolute;
+    bottom: 5rem;
+    left: 0; // Aligned with the container's left
+    width: 380px;
+    height: 560px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    animation: premiumEntrance 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+    transform-origin: bottom left; // Opens from bottom-left
+    z-index: 1050;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-effect {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+:host-context(.app-dark) .glass-effect {
+    background: rgba(15, 23, 42, 0.92);
+}
+
+.chat-header {
+    background: linear-gradient(135deg, #09549e 0%, #226a7b 100%);
+    height: 72px;
+
+    // Header always maintains Brand (Left) and Actions (Right)
+    // regardless of RTL to ensure visual rhythm consistency
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+:host-context([dir='rtl']) .chat-header {
+    flex-direction: row !important; // Force LTR-like structure for header
+
+    .brand-text {
+        align-items: flex-start !important;
+        text-align: left !important;
+    }
+}
+
+.avatar-container {
+    width: 42px;
+    height: 42px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    .status-indicator {
+        position: absolute;
+        bottom: 2px;
+        right: 2px;
+        width: 10px;
+        height: 10px;
+        background: #22c55e;
+        border: 2px solid #09549e;
+        border-radius: 50%;
+    }
+
+    i {
+        font-size: 1.25rem; // pi-sparkles 20px
+    }
+}
+
+.action-btn {
+    width: 32px !important;
+    height: 32px !important;
+    background: transparent !important;
+    border: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    i {
+        font-size: 0.875rem !important; // small icons
+    }
+
+    &:hover {
+        background: rgba(255, 255, 255, 0.16) !important;
+    }
+}
+
+.message-bubble {
+    max-width: 84%;
+    border-radius: 18px;
+    line-height: 1.55;
+    width: fit-content;
+}
+
+.user-bubble {
+    background: linear-gradient(135deg, #09549e 0%, #1d4ed8 100%);
+    border-radius: 18px 18px 0 18px;
+    box-shadow: 0 4px 12px -2px rgba(9, 84, 158, 0.2);
+}
+
+:host-context([dir='rtl']) .user-bubble {
+    border-radius: 18px 18px 18px 0;
+}
+
+.assistant-bubble {
+    border-radius: 18px 18px 18px 0;
+    box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.05);
+}
+
+:host-context([dir='rtl']) .assistant-bubble {
+    border-radius: 18px 18px 0 18px;
+}
+
+.quick-actions-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 100%;
+}
+
+.quick-action-chip {
+    background: transparent;
+    color: #09549e;
+    border-color: rgba(9, 84, 158, 0.3);
+    cursor: pointer;
+    font-size: 11px;
+    line-height: 1;
+    white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    &:hover {
+        background: #09549e;
+        color: white !important;
+        border-color: #09549e;
+        transform: translateY(-1px);
+    }
+}
+
+:host-context(.app-dark) .quick-action-chip {
+    color: #3b82f6;
+    border-color: rgba(59, 130, 246, 0.3);
+    &:hover {
+        background: #3b82f6;
+        color: white !important;
+    }
+}
+
+.input-wrapper {
+    height: 48px;
+
+    input {
+        &::placeholder {
+            opacity: 0.5;
+        }
+    }
+}
+
+.send-btn {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #09549e 0%, #226a7b 100%);
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:disabled {
+        background: #e2e8f0 !important;
+        cursor: not-allowed;
+        transform: none !important;
+        box-shadow: none !important;
+
+        i {
+            color: #94a3b8 !important;
+        }
+    }
+
+    &:hover:not(:disabled) {
+        transform: scale(1.05);
+        box-shadow: 0 4px 12px rgba(9, 84, 158, 0.3);
+    }
+}
+
+.typing-dot {
+    width: 5px;
+    height: 5px;
+    background: #94a3b8;
+    border-radius: 50%;
+    animation: typingBounce 1.4s infinite ease-in-out;
+    &.delay-100 {
+        animation-delay: 0.2s;
+    }
+    &.delay-200 {
+        animation-delay: 0.4s;
+    }
+}
+
+@keyframes typingBounce {
+    0%,
+    80%,
+    100% {
+        transform: scale(0);
+    }
+    40% {
+        transform: scale(1);
+    }
+}
+
+@keyframes premiumEntrance {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes softPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(9, 84, 158, 0.3);
+    }
+    70% {
+        box-shadow: 0 0 0 12px rgba(9, 84, 158, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(9, 84, 158, 0);
+    }
+}
+
+.animate-soft-pulse {
+    animation: softPulse 3s infinite;
+}
+
+// Responsive Overrides
+@media (max-width: 1024px) {
+    .chat-window {
+        width: 340px;
+        height: 520px;
+    }
+    .fab-button {
+        width: 56px !important;
+        height: 56px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .ai-chatbot-container {
+        bottom: 1rem;
+        left: 1rem;
+        right: auto !important;
+    }
+    .chat-window {
+        width: calc(100vw - 2rem);
+        height: 70vh;
+        bottom: 4.5rem;
+        border-radius: 20px;
+    }
+    .fab-button {
+        width: 52px !important;
+        height: 52px !important;
+    }
+}
