@@ -1,0 +1,12 @@
+/* Global styles */
+@use 'primeicons/primeicons.css';
+@use './layout/layout.scss';
+
+.p-toast {
+  z-index: 12000 !important;
+}
+
+.p-select-overlay,
+.p-dropdown-panel {
+  z-index: 1100;
+}

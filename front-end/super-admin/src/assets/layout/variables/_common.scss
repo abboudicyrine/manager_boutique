@@ -1,0 +1,54 @@
+:root {
+    --primary-color: var(--p-primary-color);
+    --primary-contrast-color: var(--p-primary-contrast-color);
+    --text-color: var(--p-text-color);
+    --text-color-secondary: var(--p-text-muted-color);
+    --surface-border: var(--p-content-border-color);
+    --surface-card: var(--p-content-background);
+    --surface-hover: var(--p-content-hover-background);
+    --surface-overlay: var(--p-overlay-popover-background);
+    --transition-duration: var(--p-transition-duration);
+    --maskbg: var(--p-mask-background);
+    --content-border-radius: var(--p-content-border-radius);
+    --layout-section-transition-duration: 0.2s;
+    --element-transition-duration: var(--p-transition-duration);
+    --focus-ring-width: var(--p-focus-ring-width);
+    --focus-ring-style: var(--p-focus-ring-style);
+    --focus-ring-color: var(--p-focus-ring-color);
+    --focus-ring-offset: var(--p-focus-ring-offset);
+    --focus-ring-shadow: var(--p-focus-ring-shadow);
+
+    /* ONAS Theme Variables */
+    --onas-primary: #2495cd;
+    --onas-accent: #226a7b;
+    --onas-secondary: #e29b53;
+    --onas-third: #39889e;
+    --onas-bg-card: #ffffff;
+    --onas-bg-soft: #f8fafc; /* slate-50 */
+    --onas-border-card: #e2e8f0; /* slate-200 */
+    --onas-border-subtle: #f1f5f9; /* slate-100 */
+    --onas-text-title: #1e293b; /* slate-800 */
+    --onas-text-body: #475569; /* slate-600 */
+    --onas-text-muted: #64748b; /* slate-500 */
+    --onas-text-muted-alt: #94a3b8; /* slate-400 */
+
+    /* Adaptive UI Elements */
+    --onas-ui-hover: var(--p-blue-50);
+    --onas-ui-border-hover: var(--p-blue-100);
+    --onas-ui-bg-pill: var(--p-blue-50);
+    --onas-ui-text-accent: var(--p-blue-700);
+    --onas-ui-text-title: var(--p-blue-900);
+    --onas-ui-gradient-pill: linear-gradient(135deg, var(--p-blue-50), var(--p-blue-100));
+
+    /* ONAS Table Theme Variables */
+    --onas-table-header-bg: var(--onas-primary);
+    --onas-table-header-bg-alt: #2495cd; /* darker blue for gradient */
+    --onas-table-header-text: #ffffff;
+
+    /* ONAS Geometry Standard Radius Tokens */
+    --onas-table-container-radius: 1rem; /* 16px - rounded-2xl */
+    --onas-table-header-radius: 1rem;    /* 16px - matches container */
+    --onas-empty-state-radius: 1rem;     /* 16px - rounded-2xl */
+    --onas-search-card-radius: 1rem;     /* 16px - rounded-2xl */
+    --onas-content-card-radius: 1rem;    /* 16px - rounded-2xl */
+}

@@ -1,0 +1,93 @@
+/* Global App Shell Background System (Authenticated Pages) */
+:root {
+    --onas-shell-bg-opacity: 1.22;
+    --onas-shell-bg-blur: 3px;
+    --onas-shell-bg-overlay: 0.72;
+    --onas-shell-bg-animation-speed: 60s;
+}
+
+.app-dark {
+    --onas-shell-bg-opacity: 1.12;
+    --onas-shell-bg-blur: 4px;
+    --onas-shell-bg-overlay: 0.85;
+}
+
+.layout-wrapper {
+    position: relative;
+    overflow-x: hidden;
+}
+
+.app-shell-background-layer {
+    position: fixed;
+    inset: 0;
+    z-index: -1; /* Behind all content including sidebar/topbar if needed, but usually we want it behind main content */
+    pointer-events: none;
+    overflow: hidden;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: -5%;
+        background-image: url('/assets/images/background_onas_blue_green_dashbored.png');
+        background-size: cover;
+        background-position: center;
+        opacity: var(--onas-shell-bg-opacity);
+        filter: blur(var(--onas-shell-bg-blur)) brightness(1.05);
+        animation: shell-bg-subtle-motion var(--onas-shell-bg-animation-speed) ease-in-out infinite alternate;
+        transition: opacity 0.5s ease, filter 0.5s ease;
+
+        @media (prefers-reduced-motion: reduce) {
+            animation: none;
+        }
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        /* Professional Gradient Overlay using ONAS brand colors */
+        background: linear-gradient(
+            135deg, 
+            rgba(255, 255, 255, var(--onas-shell-bg-overlay)) 0%, 
+            rgba(248, 250, 252, var(--onas-shell-bg-overlay)) 50%, 
+            rgba(241, 245, 249, var(--onas-shell-bg-overlay)) 100%
+        );
+        backdrop-filter: blur(1px);
+    }
+
+    .app-dark &::after {
+        background: linear-gradient(
+            135deg, 
+            rgba(9, 9, 11, var(--onas-shell-bg-overlay)) 0%, 
+            rgba(15, 23, 42, var(--onas-shell-bg-overlay)) 50%, 
+            rgba(2, 44, 34, calc(var(--onas-shell-bg-overlay) - 0.1)) 100%
+        );
+    }
+}
+
+@keyframes shell-bg-subtle-motion {
+    0% { transform: scale(1) translate(0, 0); }
+    100% { transform: scale(1.08) translate(-1%, -0.5%); }
+}
+
+/* RTL Support for background motion */
+[dir="rtl"] {
+    .app-shell-background-layer::before {
+        animation-name: shell-bg-subtle-motion-rtl;
+    }
+}
+
+@keyframes shell-bg-subtle-motion-rtl {
+    0% { transform: scale(1) translate(0, 0); }
+    100% { transform: scale(1.08) translate(1%, -0.5%); }
+}
+
+/* Cleanup dashboard-specific legacy background if needed */
+.dashboard-page-shell {
+    position: relative;
+    /* Remove relative layering that might conflict or duplicate */
+}
+
+.dashboard-bg-layer {
+    display: none; /* Disable the old one */
+}

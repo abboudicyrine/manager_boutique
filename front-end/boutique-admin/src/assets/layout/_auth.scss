@@ -1,0 +1,80 @@
+/* Auth Pages Background System */
+.auth-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 1rem;
+    overflow: hidden;
+    background-color: #f8fafc; // Fallback light
+
+    .app-dark & {
+        background-color: #09090b; // Fallback dark
+    }
+}
+
+.auth-background-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: -5%;
+        /* Image path from public/assets/images/ */
+        background-image: url('/assets/images/background_onas_blue_green_auth.png');
+        background-size: cover;
+        background-position: center;
+        filter: blur(1px) brightness(0.95);
+        animation: auth-bg-subtle-motion 60s ease-in-out infinite alternate;
+        
+        @media (prefers-reduced-motion: reduce) {
+            animation: none;
+        }
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        /* Professional Gradient Overlay: Blue to Green (ONAS Brand) */
+        background: linear-gradient(
+            135deg, 
+            rgba(30, 64, 175, 0.25) 0%,   /* Blue-800 */
+            rgba(255, 255, 255, 0.1) 50%, 
+            rgba(5, 150, 105, 0.2) 100%   /* Emerald-600 */
+        );
+        backdrop-filter: blur(4px);
+    }
+
+    .app-dark &::after {
+        background: linear-gradient(
+            135deg, 
+            rgba(15, 23, 42, 0.7) 0%,   /* Slate-900 */
+            rgba(9, 9, 11, 0.5) 50%, 
+            rgba(2, 44, 34, 0.6) 100%    /* Emerald-950 */
+        );
+        backdrop-filter: blur(4px);
+    }
+}
+
+@keyframes auth-bg-subtle-motion {
+    0% { transform: scale(1) translate(0, 0); }
+    100% { transform: scale(1.1) translate(-1%, -1%); }
+}
+
+/* RTL Support for background motion if needed */
+[dir="rtl"] {
+    .auth-background-layer::before {
+        animation-name: auth-bg-subtle-motion-rtl;
+    }
+}
+
+@keyframes auth-bg-subtle-motion-rtl {
+    0% { transform: scale(1) translate(0, 0); }
+    100% { transform: scale(1.1) translate(1%, -1%); }
+}

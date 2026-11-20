@@ -1,0 +1,78 @@
+{
+  "dir": "ltr",
+  "brand": {
+    "name": "Boutique Manager",
+    "portal": "Gestion de Boutique",
+    "subtitle": "Espace d'administration boutique"
+  },
+  "common": {
+    "loading": "Chargement en cours...",
+    "search": "Rechercher...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "actions": "Actions",
+    "status": "Statut",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "expired": "Expiré",
+    "pending": "En attente",
+    "currency": "TND",
+    "profile": "Profil Boutique",
+    "settings": "Paramètres",
+    "logout": "Déconnexion"
+  },
+  "menu": {
+    "dashboard": "Tableau de bord",
+    "suppliers": "Fournisseurs",
+    "invoices": "Factures",
+    "payments": "Règlements Espèces",
+    "settings": "Paramètres"
+  },
+  "dashboard": {
+    "title": "Tableau de bord Boutique",
+    "subtitle": "Suivi des fournisseurs, factures, photos et règlements",
+    "total_suppliers": "Total Fournisseurs",
+    "unpaid_invoices": "Factures En Attente",
+    "total_due": "Total Dû",
+    "cash_paid_month": "Règlements Espèces (Mois)"
+  },
+  "suppliers": {
+    "title": "Fournisseurs",
+    "subtitle": "Gestion du carnet de fournisseurs et soldes",
+    "new_supplier": "Nouveau Fournisseur",
+    "empty": "Aucun fournisseur enregistré."
+  },
+  "invoices": {
+    "title": "Factures & Photos",
+    "subtitle": "Factures d'achats avec photos justificatives et assistance OCR",
+    "new_invoice": "Nouvelle Facture",
+    "empty": "Aucune facture enregistrée."
+  },
+  "payments": {
+    "title": "Règlements Espèces",
+    "subtitle": "Historique des paiements en espèces aux fournisseurs (TND - 3 décimales)",
+    "new_payment": "Nouveau Paiement Espèces",
+    "empty": "Aucun règlement enregistré."
+  },
+  "settings": {
+    "title": "Paramètres de la Boutique",
+    "subtitle": "Informations de la boutique et statut de l'abonnement"
+  },
+  "primeng": {
+    "clear": "Effacer",
+    "apply": "Appliquer",
+    "accept": "Accepter",
+    "reject": "Rejeter",
+    "choose": "Choisir",
+    "upload": "Téléverser",
+    "cancel": "Annuler",
+    "dayNames": ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"],
+    "dayNamesShort": ["Dim", "Lun", "Mar", "Mer", "Jeu", "Ven", "Sam"],
+    "dayNamesMin": ["Di", "Lu", "Ma", "Me", "Je", "Ve", "Sa"],
+    "monthNames": ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"],
+    "monthNamesShort": ["Jan", "Fév", "Mar", "Avr", "Mai", "Juin", "Juil", "Aoû", "Sep", "Oct", "Nov", "Déc"],
+    "today": "Aujourd'hui",
+    "emptyMessage": "Aucun résultat trouvé",
+    "emptyFilterMessage": "Aucun résultat trouvé"
+  }
+}
