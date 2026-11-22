@@ -1,10 +1,20 @@
 import { Routes } from '@angular/router';
 import { AppLayout } from './core/layout/component/app.layout';
+import { authGuard } from './core/guards/auth.guard';
 
 export const routes: Routes = [
     {
+        path: 'auth/login',
+        loadComponent: () => import('./features/auth/login.component').then((m) => m.LoginComponent)
+    },
+    {
+        path: 'auth/access-denied',
+        loadComponent: () => import('./features/auth/access-denied.component').then((m) => m.AccessDeniedComponent)
+    },
+    {
         path: '',
         component: AppLayout,
+        canActivate: [authGuard],
         children: [
             { path: '', redirectTo: 'dashboard', pathMatch: 'full' },
             {

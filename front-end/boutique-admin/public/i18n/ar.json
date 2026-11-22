@@ -21,6 +21,28 @@
     "settings": "الإعدادات",
     "logout": "تسجيل الخروج"
   },
+  "auth": {
+    "email_label": "البريد الإلكتروني",
+    "email_placeholder": "boutique@example.tn",
+    "email_required": "البريد الإلكتروني مطلوب.",
+    "email_invalid": "صيغة البريد الإلكتروني غير صالحة.",
+    "password_label": "كلمة المرور",
+    "password_placeholder": "••••••••",
+    "password_required": "كلمة المرور مطلوبة.",
+    "btn_login": "تسجيل الدخول",
+    "logging_in": "جاري تسجيل الدخول...",
+    "access_denied_title": "تم رفض الوصول",
+    "access_denied_desc": "حسابك لا يملك الصلاحيات الكافية للوصول إلى هذا الفضاء التجاري.",
+    "btn_back_login": "العودة لتسجيل الدخول",
+    "invalid_credentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+    "account_suspended": "هذا الحساب معلق. يرجى الاتصال بالإدارة.",
+    "tenant_suspended": "هذا المحل معلق. يرجى الاتصال بالإدارة.",
+    "session_expired": "انتهت صلاحية جلستك. يرجى تسجيل الدخول مجدداً.",
+    "required_fields": "يجب ملء جميع الحقول المطلوبة.",
+    "network_error": "تعذر الاتصال بخادم الواجهة الخلفية (تأكد من تشغيل الخادم).",
+    "role_not_allowed": "الوصول مخصص حصرياً لحسابات مسؤولي المحلات.",
+    "generic_error": "حدث خطأ أثناء تسجيل الدخول."
+  },
   "menu": {
     "dashboard": "لوحة القيادة",
     "suppliers": "المزودون",

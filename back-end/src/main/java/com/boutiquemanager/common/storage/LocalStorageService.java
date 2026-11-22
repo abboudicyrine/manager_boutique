@@ -13,7 +13,7 @@ import java.util.UUID;
 /**
  * Local file storage implementation providing secure path traversal prevention,
  * strict validation, and structured directory organization for boutique invoices:
- * uploads/{ownerUserId}/invoices/{invoiceId}/
+ * uploads/{tenantId}/invoices/{invoiceId}/
  */
 @Service
 public class LocalStorageService implements FileStorageService {
@@ -27,9 +27,9 @@ public class LocalStorageService implements FileStorageService {
     }
 
     @Override
-    public String storeInvoiceFile(UUID ownerUserId, UUID invoiceId, String originalFilename, InputStream inputStream, long size, String contentType) {
-        if (ownerUserId == null || invoiceId == null) {
-            throw new IllegalArgumentException("Owner User ID and Invoice ID must not be null");
+    public String storeInvoiceFile(UUID tenantId, UUID invoiceId, String originalFilename, InputStream inputStream, long size, String contentType) {
+        if (tenantId == null || invoiceId == null) {
+            throw new IllegalArgumentException("Tenant ID and Invoice ID must not be null");
         }
 
         validateFile(originalFilename, size, contentType);
@@ -37,8 +37,8 @@ public class LocalStorageService implements FileStorageService {
         String sanitizedExtension = extractAndSanitizeExtension(originalFilename);
         String uniqueFilename = UUID.randomUUID() + (sanitizedExtension.isEmpty() ? "" : "." + sanitizedExtension);
 
-        // Relative path according to AGENTS.md: {ownerUserId}/invoices/{invoiceId}/{uniqueFilename}
-        String relativeFolder = ownerUserId + "/invoices/" + invoiceId;
+        // Relative path: {tenantId}/invoices/{invoiceId}/{uniqueFilename}
+        String relativeFolder = tenantId + "/invoices/" + invoiceId;
         String relativeFilePath = relativeFolder + "/" + uniqueFilename;
 
         Path targetDir = rootPath.resolve(relativeFolder).normalize();
@@ -49,7 +49,6 @@ public class LocalStorageService implements FileStorageService {
             Path targetFile = targetDir.resolve(uniqueFilename).normalize();
             validatePathTraversal(targetFile);
 
-            // Never delete or overwrite silently
             if (Files.exists(targetFile)) {
                 throw new IllegalStateException("Target file already exists: " + uniqueFilename);
             }

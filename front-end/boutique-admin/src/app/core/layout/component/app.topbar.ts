@@ -7,6 +7,7 @@ import { TooltipModule } from 'primeng/tooltip';
 import { TranslateModule } from '@ngx-translate/core';
 import { LayoutService } from '../service/layout.service';
 import { LanguageService } from '../../services/language.service';
+import { AuthService } from '../../services/auth.service';
 
 @Component({
     selector: 'app-topbar',
@@ -68,8 +69,21 @@ import { LanguageService } from '../../services/language.service';
                     <div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold text-xs">
                         BA
                     </div>
-                    <span class="hidden md:inline text-xs font-medium text-slate-700 dark:text-slate-200">Ma Boutique</span>
+                    <span class="hidden md:inline text-xs font-medium text-slate-700 dark:text-slate-200">
+                        {{ authService.currentUser()?.nomComplet || 'Ma Boutique' }}
+                    </span>
                 </div>
+
+                <!-- Logout Button -->
+                <button
+                    type="button"
+                    class="layout-topbar-action text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-950/40"
+                    (click)="authService.logout()"
+                    [pTooltip]="'common.logout' | translate"
+                    tooltipPosition="bottom"
+                >
+                    <i class="pi pi-sign-out"></i>
+                </button>
             </div>
         </div>
     `
@@ -77,6 +91,7 @@ import { LanguageService } from '../../services/language.service';
 export class AppTopbar {
     layoutService = inject(LayoutService);
     languageService = inject(LanguageService);
+    authService = inject(AuthService);
 
     changeLanguage(lang: string) {
         this.languageService.setLanguage(lang);

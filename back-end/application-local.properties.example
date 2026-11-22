@@ -1,0 +1,12 @@
+# ===================================================================
+# Boutique Manager API - Local Development Configuration Template
+# ===================================================================
+# Copy this file to 'application-local.properties' in back-end/
+# 'application-local.properties' is Git-ignored and will NEVER be committed.
+
+# Local PostgreSQL Database Password
+spring.datasource.password=admin
+
+# Super Admin Recovery Password (Target email is pre-configured to cyrineaboudi6@gmail.com)
+# The user only needs to enter their desired password here:
+app.recovery.super-admin.password=VotreMotDePasseFort123!

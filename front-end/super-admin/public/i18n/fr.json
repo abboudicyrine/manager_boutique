@@ -21,6 +21,20 @@
     "settings": "Paramètres",
     "logout": "Déconnexion"
   },
+  "auth": {
+    "email_label": "Adresse Email",
+    "email_placeholder": "admin@boutiquemanager.com",
+    "email_required": "L'adresse email est requise.",
+    "email_invalid": "Format d'adresse email invalide.",
+    "password_label": "Mot de passe",
+    "password_placeholder": "••••••••",
+    "password_required": "Le mot de passe est requis.",
+    "btn_login": "Se connecter",
+    "logging_in": "Connexion en cours...",
+    "access_denied_title": "Accès refusé",
+    "access_denied_desc": "Votre compte ne dispose pas des privilèges nécessaires pour accéder au portail Super Administration.",
+    "btn_back_login": "Retour à la connexion"
+  },
   "menu": {
     "dashboard": "Tableau de bord",
     "admin_boutiques": "Comptes Admin Boutique",

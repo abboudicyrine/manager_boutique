@@ -63,3 +63,12 @@ wwwroot/
 # File uploads (local storage - ignore all uploaded files except .gitkeep)
 uploads/*
 !uploads/.gitkeep
+
+# Local application configuration and secrets (never commit)
+*.local.properties
+application-local.properties
+config/application-local.properties
+.env
+.env.local
+.env.*.local
+

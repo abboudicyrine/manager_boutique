@@ -21,6 +21,28 @@
     "settings": "Paramètres",
     "logout": "Déconnexion"
   },
+  "auth": {
+    "email_label": "Adresse Email",
+    "email_placeholder": "boutique@example.tn",
+    "email_required": "L'adresse email est requise.",
+    "email_invalid": "Format d'adresse email invalide.",
+    "password_label": "Mot de passe",
+    "password_placeholder": "••••••••",
+    "password_required": "Le mot de passe est requis.",
+    "btn_login": "Se connecter",
+    "logging_in": "Connexion en cours...",
+    "access_denied_title": "Accès refusé",
+    "access_denied_desc": "Votre compte ne dispose pas des privilèges nécessaires pour accéder à cet espace boutique.",
+    "btn_back_login": "Retour à la connexion",
+    "invalid_credentials": "Email ou mot de passe incorrect.",
+    "account_suspended": "Ce compte est suspendu. Veuillez contacter l'administrateur.",
+    "tenant_suspended": "Cette boutique est suspendue. Veuillez contacter l'administrateur.",
+    "session_expired": "Votre session a expiré. Veuillez vous reconnecter.",
+    "required_fields": "Tous les champs obligatoires doivent être renseignés.",
+    "network_error": "Impossible de joindre le serveur API (vérifiez que le backend est démarré).",
+    "role_not_allowed": "Accès réservé exclusivement aux comptes commerçants.",
+    "generic_error": "Une erreur est survenue lors de la connexion."
+  },
   "menu": {
     "dashboard": "Tableau de bord",
     "suppliers": "Fournisseurs",

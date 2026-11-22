@@ -131,8 +131,19 @@ Respecter les noms, relations et champs de la **conception complète V1 validée
 
 ## 9. Conventions de développement
 
-- Backend packages recommandés : `config`, `security`, `auth`, `user`, `subscription`, `supplier`, `invoice`, `payment`, `ocr`, `dashboard`, `common`.
-- Organisation simple par fonctionnalité : controller, service, repository, entity, DTO, validation si nécessaires.
+- **Architecture standard obligatoire : Package by Feature + Layered Architecture**
+  Pour chaque module métier sous `com.boutiquemanager` (`auth`, `user`, `subscription`, `supplier`, `invoice`, `ocr`, `payment`, `dashboard`), organiser le code selon les sous-packages dédiés suivants :
+  - `entity` : entités JPA et énumérations de persistance associées (ex: `User`, `Role`, etc.)
+  - `repository` : interfaces Spring Data JPA
+  - `service` : logique métier, règles financières et transactions `@Transactional`
+  - `controller` : contrôleurs REST légers
+  - `dto` : objets de transfert de données (requêtes d'entrée et réponses d'API)
+  - `mapper` : mappeurs / convertisseurs DTO <-> Entités
+  *Règle : Créer uniquement les sous-packages contenant des classes effectives ; ne jamais générer de classes ou sous-packages placeholder vides.*
+- Packages transversaux réservés :
+  - `security` : configuration Spring Security, filtres d'authentification et JWT
+  - `config` : configurations globales Spring Boot (CORS, Web MVC, etc.)
+  - `common` : utilitaires partagés, stockage local (`storage`), entités et services d'audit (`audit.entity`)
 - Les contrôleurs doivent rester légers ; règles métier dans les services ; DTO d'entrée/sortie, validation côté backend.
 - API REST cohérente, réponses d'erreur contrôlées, pagination et recherche serveur dès que pertinent.
 - Les transactions métier sont dans les services ; les dates d'événement en UTC, les dates de facture/abonnement en `LocalDate`.
